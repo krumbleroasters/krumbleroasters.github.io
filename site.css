@@ -146,9 +146,13 @@ button{font-family:inherit}
   box-shadow:inset 0 0 0 1px rgba(247,244,238,.45),0 8px 18px -10px rgba(46,54,70,.95);
 }
 
-/* 메뉴가 여섯 개가 된 뒤: 폴드·태블릿 폭(761~1150px)에서는 알약 버튼을 조금 줄여 한 줄에 담습니다 */
+/* 메뉴가 일곱 개가 된 뒤: 폴드·태블릿 폭(761~1150px)에서는 브랜드·도구를 첫 줄에,
+   메뉴를 둘째 줄에 놓아 마지막 메뉴가 도구 버튼에 가리지 않게 합니다. */
 @media (min-width:761px) and (max-width:1150px){
-  .topbar{padding:10px 16px;gap:12px}
+  .topbar{padding:10px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px}
+  .brand{grid-column:1;grid-row:1}
+  .topbar .topright{grid-column:2;grid-row:1;justify-self:end;margin-left:0}
+  .nav{grid-column:1/-1;grid-row:2;margin-left:0;width:100%;flex-wrap:wrap;overflow:visible}
   .nav a.nav-log,.nav a.nav-comp,.nav a.nav-farm,.nav a.nav-res{
     font-size:13.5px;padding:7px 12px;margin:0 2px;letter-spacing:-.02em;
   }

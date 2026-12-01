@@ -25,6 +25,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://oncoffeelog.com/importers.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://oncoffeelog.com/log.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
