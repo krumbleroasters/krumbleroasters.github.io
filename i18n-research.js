@@ -22,3 +22,19 @@
   Object.keys(add).forEach(function(k){ if(!D.text[k]) D.text[k] = add[k]; });
   D.templ = (D.templ || []).concat([["논문 {#}편","{} coffee papers","論文{}件"],["2026년 12월 2일 기준 · 논문 {#}편 · 무료 원문 {#}편 · 한국어 전문 번역 5편 · DOI는 Crossref로 전건 확인","As of 2 December 2026 · {} papers · {} open access · 5 full Korean translations · every DOI checked against Crossref","2026年12月2日時点・論文{}件・無料全文{}件・韓国語全訳5件・DOIはCrossrefで全件確認"]]);
 })();
+
+(function(){
+  var D = window.CI_I18N || (window.CI_I18N = {});
+  D.html = D.html || {}; D.text = D.text || {};
+  var h = {"커피를 읽는 <em>논문 190편</em>": ["Reading coffee, <em>190 papers</em>", "コーヒーを読む <em>論文190件</em>"]};
+  var t = {"커피를 읽는": ["Reading coffee", "コーヒーを読む"], "인용 1": ["cited once", "被引用1回"]};
+  Object.keys(h).forEach(function(k){ if(!D.html[k]) D.html[k]=h[k]; });
+  Object.keys(t).forEach(function(k){ if(!D.text[k]) D.text[k]=t[k]; });
+})();
+
+(function(){
+  var D = window.CI_I18N || (window.CI_I18N = {});
+  D.html = D.html || {};
+  var h = {"커피를 읽는 논문 190편": ["Reading coffee, <em>190 papers</em>", "コーヒーを読む <em>論文190件</em>"], "커피를 읽는 <em>논문 190편</em>": ["Reading coffee, <em>190 papers</em>", "コーヒーを読む <em>論文190件</em>"]};
+  Object.keys(h).forEach(function(k){ if(!D.html[k]) D.html[k]=h[k]; });
+})();
