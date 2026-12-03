@@ -2723,6 +2723,24 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     toast: toast
   };
 
+  /* 산지·농장 상세에서 넘어올 때(?place=·?country=·?q=) 검색어를 미리 채웁니다 (design-v2-preview) */
+  function applyOriginParams() {
+    var sp;
+    try { sp = new URLSearchParams(location.search); } catch (e) { return; }
+    var q = (sp.get("q") || "").trim();
+    if (!q) return;
+    var country = (sp.get("country") || "").trim();
+    var term = (country && q.indexOf(country) === -1) ? country + " " + q : q;
+    loadCatalog().then(function () {
+      if (!dataReady) return;
+      var inp = $("#q");
+      if (!inp) return;
+      inp.value = term;
+      inp.dispatchEvent(new Event("input"));
+      if (inp.scrollIntoView) { try { inp.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {} }
+    });
+  }
+
   /* ================= boot ================= */
   function boot() {
     loadRecords();
@@ -2733,6 +2751,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     initRank();
     renderAll();
     loadCatalog();
+    applyOriginParams();
     initSync();
     window.addEventListener("storage", function (e) {
       if (e.key === LS_KEY) { loadRecords(); renderAll(); }

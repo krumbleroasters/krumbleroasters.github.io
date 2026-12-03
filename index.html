@@ -32,6 +32,10 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<!-- design-v2-preview: 에디토리얼 세리프(제목·산지명) + 고정폭(수치) 웹폰트 -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
 <style>
   :root{
     --cream:#FBF7F0;
@@ -879,6 +883,153 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .app.mode-browse .results > .sec-h,
     .app.mode-browse .results > p{grid-column:1/-1}
   }
+
+  /* ==========================================================================
+     design-v2-preview — 제미나이 추가 시안 (라이브 반영 전 검토용)
+     ① 가공방식 시맨틱 컬러 + 미니멀 지도  ② 에디토리얼 타이포·질감
+     ③ 농장 상세 요약 뱃지·로그 버튼  ④ 사진 검색 스캔 라인·낱말 제외
+     ========================================================================== */
+  :root{
+    --process-washed:#3B6E8C;    /* 워시드 — 물빛 블루 */
+    --process-natural:#C85A32;   /* 내추럴 — 테라코타 */
+    --process-honey:#D4942A;     /* 허니 — 앰버 골드 */
+    --process-semi:#6B7B63;      /* 세미·웻헐 — 흙빛 올리브 */
+    --process-anaerobic:#7A3E65; /* 무산소·특수 — 자주 */
+    --process-infused:#A34E6A;   /* 공동발효·인퓨즈드 — 베리 */
+    --process-decaf:#5B7A5E;     /* 디카페인 — 세이지 */
+    --process-none:#8C8377;      /* 가공 표기 없음 — 뉴트럴 */
+    --hairline:#E2DDD5;
+    --serif:"Noto Serif KR","Lora","Nanum Myeongjo",Georgia,"Times New Roman",serif;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+
+  /* ---------- ② 에디토리얼 타이포그래피 ---------- */
+  .lede{font-family:var(--serif);font-weight:600;letter-spacing:-.015em}
+  .lede em{font-weight:700}
+  .lede small{font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,sans-serif;font-weight:500;letter-spacing:0}
+  .c-name{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+  .res.places .rn{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
+  .c-region b,.chip .cnt,.cluster span,.coffee-pin i,.psstate .pct,
+  .kspec .kb b,.kspec .kb .k{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+  /* ---------- ② 1px 헤어라인 + 유리(글래스) 컨트롤 ---------- */
+  .search-box{
+    border-color:var(--hairline);background:rgba(255,253,248,.82);
+    -webkit-backdrop-filter:blur(14px) saturate(125%);backdrop-filter:blur(14px) saturate(125%);
+    box-shadow:0 14px 32px -24px rgba(34,30,26,.6),inset 0 1px 0 rgba(255,255,255,.7);
+  }
+  .chip{border-color:var(--hairline);background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .chips{background:rgba(251,247,240,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .chips.detail .chip{background:rgba(255,253,248,.8)}
+  .card,.res,.pspanel,.psmodal,.pmmodal{border-color:var(--hairline)}
+  .map-hint{
+    background:rgba(255,253,248,.74);-webkit-backdrop-filter:blur(12px) saturate(130%);backdrop-filter:blur(12px) saturate(130%);
+    border-color:rgba(226,221,213,.92);
+  }
+  .onboard{border-color:var(--hairline)}
+
+  /* ---------- ① 가공방식 컬러 도트 (필터 칩) ---------- */
+  .process-dot{
+    width:8px;height:8px;border-radius:50%;flex:none;background:var(--process-none);
+    box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 1px 3px rgba(34,30,26,.22);
+    transition:box-shadow .16s ease,transform .16s ease;
+  }
+  .chips.pf .chip .process-dot{width:7px;height:7px}
+  .chips.pf .chip.on .process-dot{box-shadow:0 0 0 1.5px rgba(255,255,255,.62);transform:scale(1.1)}
+  .chips.detail .chip .process-dot{width:6px;height:6px;opacity:.8}
+
+  /* ---------- ① 원형 도트 핀 (가공방식 시맨틱 컬러) ---------- */
+  .coffee-pin{
+    position:relative;width:22px;height:22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--pin-color,var(--process-none));
+    border:2.5px solid #FFFDF8;color:#FFFDF8;
+    box-shadow:0 3px 10px -2px rgba(30,27,24,.45),0 0 0 1px rgba(30,27,24,.12);
+    transition:transform .16s ease,box-shadow .16s ease;
+  }
+  .coffee-pin i{font-style:normal;font-size:9px;font-weight:700;line-height:1;color:#FFFDF8;letter-spacing:-.05em}
+  .coffee-pin.farm{width:24px;height:24px;border-width:3px}
+  .coffee-pin.farm i{font-size:9.5px}
+  /* 세 자리 숫자(100종 이상 산지)도 원 안에 들어가게 */
+  .coffee-pin.n3 i{font-size:7.5px;letter-spacing:-.09em}
+  /* 국가 단위는 '테두리 원'으로 — 점이 아니라 범위라는 느낌 */
+  .coffee-pin.country{width:20px;height:20px;background:#FFFDF8;border:3px solid var(--pin-color,var(--process-none))}
+  .coffee-pin.country i{color:var(--pin-color,var(--process-none));font-size:8.5px}
+  /* 생두도 낙찰 랏도 없는 곳(아카이브에만 있는 농장) — 작은 빈 링으로만 표시 */
+  .coffee-pin.nodata{width:11px;height:11px;background:#FFFDF8;border:2px solid #C9BFB1;box-shadow:0 1px 4px -2px rgba(30,27,24,.3)}
+  .coffee-pin.nodata i{display:none}
+  .coffee-pin.country.nodata{width:11px;height:11px;border:2px solid #C9BFB1}
+  .coffee-pin.sel{transform:scale(1.22);box-shadow:0 8px 20px -6px rgba(30,27,24,.55),0 0 0 3px rgba(226,221,213,.9)}
+  .coffee-pin.sel::after{
+    content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;
+    border-radius:50%;border:2px solid rgba(194,96,60,.5);animation:pulse 1.9s ease-out infinite;pointer-events:none;
+  }
+  .pin-wrap{background:none;border:0}
+
+  /* ---------- ① 클러스터 뱃지 — 짙은 에스프레소 + 흰 고정폭 숫자 ---------- */
+  .cluster{
+    background:#1E1B18;border:2px solid rgba(255,253,248,.94);color:#FFFDF8;
+    font-family:var(--mono);font-weight:700;font-size:11.5px;letter-spacing:-.05em;
+    box-shadow:0 7px 18px -8px rgba(30,27,24,.8),0 0 0 1px rgba(30,27,24,.18);
+  }
+  .cluster.warm{border-color:#D4942A;color:#F6DCA8}
+
+  /* ---------- ① 미니멀 라이트 베이스맵 ----------
+     세피아 톤을 걷어내고 채도·대비를 낮춰 핀 색만 도드라지게. 아래 크림색이 비쳐
+     지도 전체가 종이 빛을 띱니다. */
+  .leaflet-tile-pane{filter:saturate(.35) brightness(1.05) contrast(.94);opacity:.94}
+  .leaflet-container{background:#F6F2EA}
+
+  /* ---------- ③ 농장 상세 — 핵심 스펙 뱃지 + 내 커피 로그 버튼 ---------- */
+  .kspec{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+  .kspec .kb{
+    display:inline-flex;align-items:center;gap:6px;max-width:100%;
+    border:1px solid var(--hairline);background:rgba(255,253,248,.9);border-radius:8px;padding:5px 9px;
+  }
+  .kspec .kb .k{font-size:8.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#A79D8E}
+  .kspec .kb b{font-size:11px;font-weight:700;color:var(--ink);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+  .stat dd.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:12.5px;letter-spacing:-.03em}
+  .klog{
+    display:inline-flex;align-items:center;gap:7px;margin:12px 0 2px;height:38px;padding:0 16px;border-radius:999px;
+    background:#2F5D4A;color:#FBF7F0;font-size:12.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;
+    box-shadow:0 10px 22px -14px rgba(37,75,59,.95);transition:background .16s ease,transform .12s ease;
+  }
+  .klog:hover{background:#254B3B}
+  .klog:active{transform:scale(.98)}
+  .klog svg{flex:none}
+
+  /* ---------- ④ 사진 검색 — 앰버 골드 스캔 라인 ---------- */
+  .psthumb{
+    position:relative;flex:none;width:74px;height:74px;border-radius:11px;overflow:hidden;
+    border:1px solid var(--hairline);background:var(--cream-2);
+  }
+  .psthumb img{width:100%;height:100%;object-fit:contain;display:block;border:0;background:transparent}
+  .psthumb.scanning::before{
+    content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(212,148,42,.14),rgba(212,148,42,0) 60%);
+    pointer-events:none;
+  }
+  .psthumb.scanning::after{
+    content:"";position:absolute;left:-10%;right:-10%;height:3px;top:2%;
+    background:linear-gradient(90deg,rgba(212,148,42,0),#D4942A 16%,#F8D891 50%,#D4942A 84%,rgba(212,148,42,0));
+    box-shadow:0 0 16px 5px rgba(212,148,42,.62),0 0 4px 1px rgba(245,203,121,.9);
+    animation:cisweep 1.6s cubic-bezier(.45,0,.55,1) infinite;pointer-events:none;
+  }
+  @keyframes cisweep{0%{top:3%}50%{top:calc(100% - 5px)}100%{top:3%}}
+
+  /* ---------- ④ 읽은 낱말 칩 — ✕로 빼고 다시 찾기 ---------- */
+  .pskw{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:9px}
+  .pskw .klb{font-size:9.5px;font-weight:800;letter-spacing:.1em;color:#A79D8E;text-transform:uppercase;padding-right:2px}
+  .pskw button{
+    display:inline-flex;align-items:center;gap:4px;height:26px;padding:0 4px 0 9px;border-radius:999px;
+    border:1px solid #EFDFC9;background:#FFFDF6;color:#8A5A2B;font-size:11px;font-weight:700;
+    transition:border-color .16s ease,color .16s ease;
+  }
+  .pskw button:hover{border-color:var(--terra);color:var(--terra)}
+  .pskw button i{
+    font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;
+    border-radius:999px;background:#F5E8D4;font-size:9px;line-height:1;color:#8A5A2B;
+  }
+  .pskw button:hover i{background:var(--terra);color:#FFF8EF}
 </style>
 <script type="application/ld+json">
 {
@@ -1090,6 +1241,7 @@ async function loadCatalog() {
     beansByPlace.get(b.placeId).push(b);
   }
   for (const arr of beansByPlace.values()) arr.sort((a, b) => (b.listingCount || 1) - (a.listingCount || 1));
+  buildPlaceProcGroups();
   state.ready = true;
 }
 
@@ -1133,6 +1285,9 @@ const map = L.map("map", {
   maxZoom: 15
 }).setView([12, 20], 2);
 
+/* design-v2-preview: 지도 타일은 채도를 낮춘 라이트 베이스맵.
+   CartoDB Positron은 2026-12 현재 무료 타일에도 API 키를 요구해(타일이 'API KEY REQUIRED' 빈 그림으로 옴)
+   키 없이 쓰는 Esri Light Gray 베이스를 그대로 두고, 타일 색은 CSS에서 빼서 미니멀하게 맞춥니다. */
 L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
   attribution: "지도 © Esri, HERE, Garmin, OpenStreetMap contributors",
   maxZoom: 16
@@ -1192,18 +1347,52 @@ const markers = new Map();
   document.addEventListener("ci:lang", refresh);
 })();
 
+/* ---------- 가공방식 시맨틱 컬러 (design-v2-preview) ----------
+ * 필터 칩 도트와 지도 핀이 같은 색을 쓰도록 한 곳에서 정의합니다. */
+const PROC_HEX = {
+  washed: "#3B6E8C", natural: "#C85A32", honey: "#D4942A", semi: "#6B7B63",
+  anaerobic: "#7A3E65", infused: "#A34E6A", decaf: "#5B7A5E"
+};
+const PROC_NONE_HEX = "#8C8377";
+function procHex(group) { return PROC_HEX[group] || PROC_NONE_HEX; }
+
+/* 산지별 대표 가공방식 — 그곳에서 온 생두가 가장 많은 갈래로 핀 색을 정합니다 */
+const placeProcGroup = new Map();
+function buildPlaceProcGroups() {
+  placeProcGroup.clear();
+  const tally = new Map();
+  for (const b of CAT.beans || []) {
+    const g = b.processGroup;
+    if (!g || !PROC_HEX[g]) continue;
+    let m = tally.get(b.placeId);
+    if (!m) { m = new Map(); tally.set(b.placeId, m); }
+    m.set(g, (m.get(g) || 0) + 1);
+  }
+  tally.forEach((m, id) => {
+    let best = "", n = -1;
+    m.forEach((c, g) => { if (c > n) { n = c; best = g; } });
+    placeProcGroup.set(id, best);
+  });
+}
+
 function pinIcon(item) {
   const t = item.tier;
-  const cls = ["pin"];
+  const cls = ["coffee-pin"];
   if (t === "farm") cls.push("farm");
   if (t === "country") cls.push("country");
   if (state.place && state.place.id === item.id) cls.push("sel");
   const label = item.count > 999 ? "999" : (item.count ? String(item.count) : (item.place && item.place.auctionCount ? "🏆" : ""));
+  if (!label) cls.push("nodata");
+  if (label.length >= 3) cls.push("n3");
+  /* 낙찰 랏만 있는 산지는 가공방식 색 대신 에스프레소 브라운 */
+  const hex = item.count ? procHex(placeProcGroup.get(item.id))
+    : (label === "🏆" ? "#6B4423" : PROC_NONE_HEX);
+  const size = !label ? 11 : (t === "farm" ? 24 : (t === "country" ? 20 : 22));
   return L.divIcon({
     className: "pin-wrap",
-    html: `<div class="${cls.join(" ")}"><i>${esc(label)}</i></div>`,
-    iconSize: [26, 26],
-    iconAnchor: [13, 25]
+    html: `<div class="${cls.join(" ")}" style="--pin-color:${hex}"><i>${esc(label)}</i></div>`,
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2]
   });
 }
 
@@ -1231,7 +1420,9 @@ function drawPins() {
   markers.clear();
   const items = visibleItems();
   for (const item of items) {
-    const m = L.marker([item.lat, item.lon], { icon: pinIcon(item), title: item.name, keyboard: false, beanCount: item.count || 0 });
+    /* 생두·낙찰이 없는 곳은 다른 핀 밑으로 깔아 보이지 않게 */
+    const zOff = (item.count || (item.place && item.place.auctionCount)) ? 0 : -600;
+    const m = L.marker([item.lat, item.lon], { icon: pinIcon(item), title: item.name, keyboard: false, beanCount: item.count || 0, zIndexOffset: zOff });
     m.bindTooltip(`<b>${esc(item.name)}</b><span>${esc(item.sub)}</span>`, { direction: "top", offset: [0, -18], className: "lt-tip" });
     m.on("click", () => selectPlace(item.place));
     m.addTo(clusterLayer);
@@ -1453,7 +1644,7 @@ function renderProcChips() {
     if (c.id === "all") continue;
     const n = counts ? (counts[c.id] || 0)
       : ((PROC.counts && PROC.counts.groups && PROC.counts.groups[c.id]) || 0);
-    out.push(`<button type="button" class="chip ${(!state.procDetail && state.proc === c.id) ? "on" : ""}" data-p="${esc(c.id)}">${esc(tr(c.label))} <span class="cnt">${n.toLocaleString()}</span></button>`);
+    out.push(`<button type="button" class="chip ${(!state.procDetail && state.proc === c.id) ? "on" : ""}" data-p="${esc(c.id)}"><span class="process-dot" style="background:${procHex(c.id)}" aria-hidden="true"></span>${esc(tr(c.label))} <span class="cnt">${n.toLocaleString()}</span></button>`);
   }
   row.hidden = false;
   row.innerHTML = out.join("");
@@ -1481,7 +1672,7 @@ function renderProcChips() {
   const gcount = counts ? (counts[state.proc] || 0) : 0;
   det.innerHTML = [`<span class="plabel">${esc(uiStr("detail") || "세부")}</span>`,
     `<button type="button" class="chip detail ${state.procDetail ? "" : "on"}" data-d="">${esc(uiStr("filterAll") || "전체")} <span class="cnt">${gcount.toLocaleString()}</span></button>`]
-    .concat(subs.map((s) => `<button type="button" class="chip detail ${state.procDetail === s.id ? "on" : ""}" data-d="${esc(s.id)}">${esc(s.label)} <span class="cnt">${s.n.toLocaleString()}</span></button>`))
+    .concat(subs.map((s) => `<button type="button" class="chip detail ${state.procDetail === s.id ? "on" : ""}" data-d="${esc(s.id)}"><span class="process-dot" style="background:${procHex(state.proc)}" aria-hidden="true"></span>${esc(s.label)} <span class="cnt">${s.n.toLocaleString()}</span></button>`))
     .join("");
   det.hidden = false;
   det.querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => {
@@ -1692,12 +1883,49 @@ function photoBlock(p, cls) {
   return window.CI_PHOTO.block(p.photo, label, cls ? { cls } : null);
 }
 
+/* design-v2-preview 화면 문구 — 3개국어(KO/EN/JA) 유지용 */
+const DV2 = {
+  ko: { log: "내 커피 로그에 기록하기", logTitle: "이 산지·농장의 커피를 내 로그에 기록하기",
+        elev: "고도", variety: "품종", process: "가공", kws: "읽은 낱말", kwTitle: "이 낱말을 빼고 다시 찾기",
+        excluded: "제외 → 후보", noCand: "후보를 찾지 못했어요", notFound: "이 낱말을 빼니 맞는 후보가 없어요. 읽은 글자에서 다른 낱말을 지워 보세요." },
+  en: { log: "Log this coffee", logTitle: "Add this origin's coffees to my coffee log",
+        elev: "Altitude", variety: "Variety", process: "Process", kws: "Read words", kwTitle: "Search again without this word",
+        excluded: "removed → candidates", noCand: "No match found", notFound: "No match after removing that word. Try removing another word from the text." },
+  ja: { log: "コーヒー記録に追加", logTitle: "この産地・農園のコーヒーを記録に追加",
+        elev: "標高", variety: "品種", process: "精製", kws: "読み取った語", kwTitle: "この語を外して再検索",
+        excluded: "を除外 → 候補", noCand: "候補が見つかりません", notFound: "この語を外すと候補がありません。読み取った文字から別の語を消してみてください。" }
+};
+function dv(k) { const l = uiLang(); return (DV2[l] || DV2.ko)[k] || DV2.ko[k]; }
+
+/* 상세 카드 맨 위 한 줄 요약 — 고도·품종·가공방식 (design-v2-preview) */
+function firstBit(s) {
+  return String(s || "").split(/[·,]/)[0].replace(/\s*[\(（].*$/, "").trim();
+}
+function placeSpecs(p, beans) {
+  const out = [];
+  const el = String(p.elevation || "").replace(/\s*[\(（].*$/, "").trim();
+  if (el) out.push([dv("elev"), el]);
+  const vars = countField(beans, "variety");
+  const v = vars.length ? vars[0][0] : firstBit(p.varieties);
+  if (v) out.push([dv("variety"), v]);
+  const proc = countProcField(beans);
+  const pr = proc.length ? proc[0][0] : firstBit(p.processes);
+  if (pr) out.push([dv("process"), pr]);
+  return out;
+}
+function logOriginUrl(p) {
+  return "log.html?from=place&place=" + encodeURIComponent(p.id) +
+    "&country=" + encodeURIComponent(p.country || "") +
+    "&q=" + encodeURIComponent(p.name || "");
+}
+
 function cardForPlace(p0) {
   const p = placeView(p0);
   const beans = beansByPlace.get(p.id) || [];
   const notes = countNotes(beans);
   const proc = countProcField(beans);
   const vars = countField(beans, "variety");
+  const specs = placeSpecs(p, beans);
   return `
   <div class="card">
     ${backNav()}
@@ -1707,6 +1935,11 @@ function cardForPlace(p0) {
     <p class="c-en">${esc(p.nameEn || "")}</p>
     <div class="c-region"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
       ${p.lat.toFixed(2)}°, ${p.lon.toFixed(2)}° · 이곳에서 온 생두 <b>${beans.length.toLocaleString()}</b>종</div>
+    ${specs.length ? `<div class="kspec">${specs.map(([k, v]) => `<span class="kb"><span class="k">${esc(k)}</span><b>${esc(v)}</b></span>`).join("")}</div>` : ""}
+    <a class="klog" href="${esc(logOriginUrl(p))}" title="${esc(dv("logTitle"))}">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h11v6.5A4.5 4.5 0 0 1 11.5 19h-2A4.5 4.5 0 0 1 5 14.5V8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M16 9.5h1.6a2.4 2.4 0 0 1 0 4.8H16" stroke="currentColor" stroke-width="1.9"/><path d="M9 4.5v1.8M12 4.5v1.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      ${esc(dv("log"))}
+    </a>
     <dl class="stats">
       <div class="stat"><dt>국가</dt><dd>${esc(p.country)}</dd></div>
       <div class="stat"><dt>지역</dt><dd>${esc(p.kind === "country" ? "—" : p.name)}</dd></div>
@@ -2218,10 +2451,10 @@ function homeSheet() {
     <p class="story">국내에 유통되는 생두에 일본에서 유통되는 생두를 더해 한자리에 모았습니다. 같은 생두는 한 번으로 합쳤고, 일본 쪽에서 새로 들어온 품목에는 <b>일본 내 유통</b> 표시를 붙였습니다.</p>
     <p class="story">${c.countries || 0}개국 ${c.places || 0}곳의 산지·농장이 지도에 표시됩니다. 마시는 원두 이름을 검색하면 그 커피가 시작된 곳으로 지도가 이동합니다.</p>
     <dl class="stats">
-      <div class="stat"><dt>생두</dt><dd>${(c.beans || 0).toLocaleString()}종</dd></div>
-      <div class="stat"><dt>산지·농장</dt><dd>${(c.places || 0).toLocaleString()}곳</dd></div>
-      <div class="stat"><dt>국가</dt><dd>${c.countries || 0}개국</dd></div>
-      <div class="stat"><dt>일본 내 유통</dt><dd>${(c.jpBeans || 0).toLocaleString()}종</dd></div>
+      <div class="stat"><dt>생두</dt><dd class="num">${(c.beans || 0).toLocaleString()}종</dd></div>
+      <div class="stat"><dt>산지·농장</dt><dd class="num">${(c.places || 0).toLocaleString()}곳</dd></div>
+      <div class="stat"><dt>국가</dt><dd class="num">${c.countries || 0}개국</dd></div>
+      <div class="stat"><dt>일본 내 유통</dt><dd class="num">${(c.jpBeans || 0).toLocaleString()}종</dd></div>
     </dl>
     <div class="src">
       <div class="row"><span class="k">좌표</span><span>OpenStreetMap · Photon 지오코딩, 주요 산지는 관리 중심지로 보정</span></div>
@@ -3110,6 +3343,23 @@ function psChips(name, place, t) {
   });
   return out.slice(0, 5);
 }
+/* 사진에서 읽은 글자 중 카탈로그가 아는 낱말만 골라 줍니다 (design-v2-preview: ✕로 빼고 재검색) */
+function psKeywordList(text, limit) {
+  limit = limit || 8;
+  if (!text || !CAT.beans || !CAT.beans.length) return [];
+  const IDX = psBuildIndex();
+  const alias = psAliasMap();
+  const seen = new Set(), out = [];
+  const toks = String(text).split(/[^0-9A-Za-z\uac00-\ud7a3]+/).filter((w) => w.length >= 2);
+  for (const w of toks) {
+    const nk = psNormKo(w);
+    if (!nk || seen.has(nk)) continue;
+    if (IDX.wordSet.has(nk) || alias.has(psNormEn(w))) { seen.add(nk); out.push(w); }
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
 function psFindMatches(raw, limit) {
   limit = limit || 6;
   if (!CAT.beans || !CAT.beans.length) return [];
@@ -3217,7 +3467,7 @@ function psRender() {
   let html = '<div class="psphead"><h2>사진으로 찾기</h2>' +
     '<button class="psx" type="button" data-psclose aria-label="사진 검색 닫기">✕</button></div>' +
     '<div class="psrow">' +
-    (PV.thumb ? '<img src="' + PV.thumb + '" alt="고른 사진 미리보기" />' : "") +
+    (PV.thumb ? '<span class="psthumb' + (PV.mode === "run" ? " scanning" : "") + '"><img src="' + PV.thumb + '" alt="고른 사진 미리보기" /></span>' : "") +
     '<div class="psstate ' + cls + '" id="psState" aria-live="polite">' +
     '<div class="lbl"><span class="spin" id="psSpin"' + (PV.mode === "run" ? "" : ' style="display:none"') + "></span>" +
     '<span id="psLabel">' + esc(PV.label) + '</span><span class="pct" id="psPct">' + pctTxt + "</span></div>" +
@@ -3225,8 +3475,15 @@ function psRender() {
     '<p class="psnote" id="psNote"' + (PV.note ? "" : " hidden") + ">" + esc(PV.note) + "</p>" +
     "</div></div>";
   if (PV.text) {
+    /* 읽은 글자 중 카탈로그가 아는 낱말만 칩으로 — ✕를 누르면 그 낱말을 빼고 다시 찾습니다 */
+    PV.kws = psKeywordList(PV.text, 8);
+    const kwHtml = PV.kws.length
+      ? '<div class="pskw"><span class="klb">' + esc(dv("kws")) + "</span>" +
+        PV.kws.map((w, i) => '<button type="button" data-pskw="' + i + '" title="' + esc(dv("kwTitle")) + '">' + esc(w) + "<i>✕</i></button>").join("") + "</div>"
+      : "";
     html += '<div class="pstext"><label class="lbl" for="psText">사진에서 읽은 글자</label>' +
       '<textarea id="psText" aria-label="사진에서 읽은 글자">' + esc(PV.text) + "</textarea>" +
+      kwHtml +
       '<div class="psacts"><button class="psbtn" type="button" id="psRematch">이 글자로 다시 찾기</button></div></div>';
   }
   if (PV.cands.length) html += '<div class="pscands">' + PV.cands.map(psCandHTML).join("") + "</div>";
@@ -3251,6 +3508,20 @@ function psRender() {
   if (manual) manual.addEventListener("click", () => { psClose(); qEl.focus(); });
   host.querySelectorAll("[data-pscand]").forEach((el) => {
     el.addEventListener("click", () => psChoose(Number(el.dataset.pscand)));
+  });
+  host.querySelectorAll("[data-pskw]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const w = (PV.kws || [])[Number(el.dataset.pskw)];
+      if (!w) return;
+      const re = new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "gi");
+      const txt = String(PV.text || "").replace(re, " ").replace(/[ \t]{2,}/g, " ").replace(/\n{3,}/g, "\n\n").trim();
+      PV.text = txt;
+      const items = psFindMatches(txt, 6);
+      PV.cands = items;
+      if (items.length) { PV.candNote = ""; psSetStatus("ok", "‘" + w + "’ " + dv("excluded") + " " + items.length, 1, ""); }
+      else { PV.candNote = dv("notFound"); psSetStatus("fail", dv("noCand"), 0, ""); }
+      psRender();
+    });
   });
   const rm = host.querySelector("#psRematch");
   if (rm) rm.addEventListener("click", () => {
