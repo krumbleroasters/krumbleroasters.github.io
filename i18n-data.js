@@ -145,8 +145,14 @@ window.CI_I18N = (function () {
     "카탈로그": "Catalog||カタログ",
     "카탈로그를 불러오는 중…": "Loading the catalog…||カタログを読み込んでいます…",
     "카탈로그를 불러오지 못했습니다": "The catalog couldn't be loaded||カタログを読み込めませんでした",
-    "beans.json을 같은 폴더에 두고 웹 서버로 열어 주세요.":
-      "Put beans.json in the same folder and open the page through a web server.||beans.json を同じフォルダに置き、Web サーバー経由で開いてください。",
+    "농장 데이터를 불러오지 못했습니다": "We couldn't load the farm data||農園データを読み込めませんでした",
+    "잠시 후 다시 시도해 주세요.": "Please try again in a moment.||しばらくしてからもう一度お試しください。",
+    "다시 시도": "Try again||もう一度試す",
+    "잠시만 기다려 주세요.": "Just a moment, please.||少々お待ちください。",
+    "라벨을 찍어 원두 농장을 찾고, 나만의 커피 로그에 기록해 보세요":
+      "Shoot a label to find the farm behind your beans, and keep your own coffee log||ラベルを撮って豆の農園を探し、自分だけのコーヒーログに記録してみましょう",
+    "봉투 사진 한 장으로 산지를 찾고, 마신 커피는 내 지도에 차곡차곡 쌓입니다.":
+      "One photo of the bag finds the origin; the coffees you drink stack up on your own map.||袋の写真一枚で産地が分かり、飲んだコーヒーは自分の地図にたまっていきます。",
     "국가": "Country||国",
     "지역": "Region||地域",
     "품종": "Variety||品種",
@@ -288,7 +294,8 @@ window.CI_I18N = (function () {
     "산지 필터": "Origin filter||産地フィルター",
     "커피 산지 지도": "Coffee origin map||コーヒー産地マップ",
     "닫기": "Close||閉じる",
-    "주요 메뉴": "Main menu||メインメニュー",
+    "안내 닫기": "Close this tip||案内を閉じる",
+    "처음 오신 분께": "For first-time visitors||初めての方へ",
     "바닥글 메뉴": "Footer menu||フッターメニュー",
     "목차": "Contents||目次",
     "농장 목록": "Farm list||農園一覧",

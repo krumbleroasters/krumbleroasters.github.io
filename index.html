@@ -133,18 +133,19 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
   /* ---------- 사진(카메라) 검색 ---------- */
   .search-box .cam{
-    flex:none;position:relative;width:36px;height:36px;border-radius:999px;
+    flex:none;position:relative;width:38px;height:38px;border-radius:999px;
     display:inline-flex;align-items:center;justify-content:center;
-    background:#F7EFE4;border:1px solid #EFDFC9;color:#8A5A2B;
-    transition:background .16s ease,border-color .16s ease,transform .12s ease;
+    background:var(--terra);border:1px solid var(--terra);color:#FFF8EF;
+    box-shadow:0 0 0 3px rgba(194,96,60,.14),0 6px 14px -8px rgba(194,96,60,.9);
+    transition:background .16s ease,border-color .16s ease,transform .12s ease,box-shadow .16s ease;
   }
-  /* 보이는 원은 36px, 손가락이 닿는 영역은 44px로 */
+  /* 보이는 원은 38px, 손가락이 닿는 영역은 46px로 */
   .search-box .cam::after{content:"";position:absolute;inset:-4px;border-radius:999px}
   .search-box .cam svg{color:currentColor}
-  .search-box .cam:hover{background:#F1E3CE;border-color:#E3CDAE}
+  .search-box .cam:hover{background:#AD5232;border-color:#AD5232;box-shadow:0 0 0 4px rgba(194,96,60,.18)}
   .search-box .cam:active{transform:scale(.93)}
-  .search-box .cam:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
-  .search-box .cam[aria-expanded="true"]{background:var(--ink);border-color:var(--ink);color:#FFF8EF}
+  .search-box .cam:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .search-box .cam[aria-expanded="true"]{background:var(--ink);border-color:var(--ink);color:#FFF8EF;box-shadow:none}
 
   /* 사진 고르기 모달 */
   html.ps-lock,html.ps-lock body{overflow:hidden}
@@ -272,10 +273,84 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .chips.detail .chip.on{background:#8A5A2B;border-color:#8A5A2B;color:#FFF8EF}
   .chips.detail .chip.on .cnt{color:#F2DEC8}
   .chips[hidden]{display:none}
-  @media(min-width:600px){
+  /* 넓은 데스크톱에서만 여러 줄로 펼칩니다. 폴드 4:3·태블릿까지는 한 줄 가로 스크롤이라
+     가공방식 칩이 세로 공간을 잡아먹지 않습니다. */
+  @media(min-width:1000px){
     .chips.pf,.chips.detail{flex-wrap:wrap;row-gap:6px;overflow-x:visible}
     .chips.pf{padding-bottom:10px}
   }
+
+  /* ---------- 사진 검색 FAB (좁은 화면 전용) ----------
+     현장(카페·로스터리)에서 봉투를 바로 찍을 수 있게 화면 아래에 띄웁니다.
+     검색창이 화면에 보이는 동안은 검색창 안 카메라 버튼이 그 역할을 하므로,
+     검색창이 위로 사라진 뒤에만 나타납니다(.on). */
+  .camfab{display:none}
+  @media(max-width:599px){
+    .camfab{
+      display:inline-flex;align-items:center;gap:7px;position:fixed;
+      right:15px;bottom:calc(15px + env(safe-area-inset-bottom));z-index:45;
+      height:50px;padding:0 17px 0 14px;border-radius:999px;
+      background:var(--terra);color:#FFF8EF;font-size:13px;font-weight:800;letter-spacing:-.01em;
+      border:1px solid rgba(255,248,239,.38);
+      box-shadow:0 14px 28px -12px rgba(194,96,60,.85),0 2px 8px rgba(34,30,26,.16);
+      opacity:0;transform:translateY(10px);pointer-events:none;
+      transition:opacity .2s ease,transform .2s ease;
+    }
+    .camfab.on{opacity:1;transform:none;pointer-events:auto}
+    .camfab:active{transform:scale(.96)}
+    .camfab svg{flex:none}
+    /* FAB이 화면 맨 아래 문장을 가리지 않게 */
+    .app.mode-browse .pagefoot{padding-bottom:64px}
+  }
+
+  /* ---------- 첫 방문 안내 (한 번만 보이고 닫으면 다시 뜨지 않음) ---------- */
+  .onboard{
+    position:relative;display:flex;gap:10px;margin:11px 0 0;padding:11px 34px 11px 12px;
+    background:#FFFDF6;border:1px solid #EFDFC9;border-radius:14px;
+    box-shadow:0 10px 24px -20px rgba(34,30,26,.5);animation:rise .3s cubic-bezier(.2,.7,.3,1) both;
+  }
+  .onboard[hidden]{display:none}
+  .onboard .ob-txt{min-width:0;flex:1}
+  .onboard .ob-txt b{display:block;font-size:12.5px;font-weight:800;line-height:1.45;letter-spacing:-.01em;word-break:keep-all}
+  .onboard .ob-txt span{display:block;margin-top:3px;font-size:11px;line-height:1.5;color:var(--ink-soft);word-break:keep-all}
+  .onboard .ob-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .onboard .ob-btn{
+    display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;border-radius:999px;
+    font-size:11.5px;font-weight:800;letter-spacing:-.01em;text-decoration:none;
+    background:#fff;border:1px solid var(--line);color:var(--ink);
+    transition:background .16s ease,border-color .16s ease,color .16s ease;
+  }
+  .onboard .ob-btn svg{flex:none}
+  .onboard .ob-btn:hover{border-color:var(--terra);color:var(--terra)}
+  .onboard .ob-btn.primary{background:var(--terra);border-color:var(--terra);color:#FFF8EF}
+  .onboard .ob-btn.primary:hover{background:#AD5232;border-color:#AD5232;color:#FFF8EF}
+  .onboard .ob-x{
+    position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:999px;
+    display:inline-flex;align-items:center;justify-content:center;
+    color:var(--ink-soft);font-size:12px;line-height:1;
+  }
+  .onboard .ob-x:hover{background:var(--cream-2);color:var(--ink)}
+  @media(max-width:599px){
+    .onboard{margin:9px 0 0;padding:10px 30px 10px 11px}
+    .onboard .ob-txt b{font-size:12px}
+  }
+
+  /* 데이터가 아직 없거나 불러오지 못했을 때는 필터 줄과 지도 안내를 감춥니다
+     (.app.mode-browse .flt-label 이 나중에 display:block 을 걸기 때문에 !important) */
+  .app.no-data .flt-label,.app.no-data .map-label{display:none!important}
+  .app.no-data #chips,.app.no-data #procChips,.app.no-data #procDetail{display:none}
+
+  /* ---------- 불러오기 실패 ---------- */
+  .loadfail{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;text-align:center;box-shadow:var(--shadow)}
+  .loadfail h3{margin:0 0 7px;font-size:15px;font-weight:800;letter-spacing:-.02em}
+  .loadfail p{margin:0;font-size:12.5px;line-height:1.65;color:var(--ink-soft)}
+  .loadfail .retry{
+    margin-top:14px;height:38px;padding:0 18px;border-radius:999px;
+    background:var(--terra);color:#FFF8EF;font-size:12.5px;font-weight:800;
+  }
+  .loadfail .retry:active{transform:scale(.97)}
+  .loadfail .retry[disabled]{opacity:.6}
+  .loadfail .retry .spin{border-color:rgba(255,248,239,.4);border-top-color:#FFF8EF}
 
   /* 원두 목록·카드 안의 가공방식 배지 — 누르면 설명이 뜹니다 */
   .proc{
@@ -366,6 +441,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     box-shadow:var(--shadow);pointer-events:none;max-width:calc(100% - 28px);
   }
   .map-hint b{color:var(--terra);font-weight:800}
+  .map-hint[hidden]{display:none}
   /* 좁은 지도(1단·폴드 2단)에서는 지도 저작자 표기 위로 올려 겹치지 않게 */
   @media(max-width:899px){
     .map-hint{bottom:23px;font-size:10px;padding:5px 9px;max-width:calc(100% - 20px);line-height:1.55}
@@ -683,18 +759,25 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     html,body{height:auto;min-height:100%}
     body{overflow-x:hidden;overflow-y:auto}
     .app{display:block;height:auto;min-height:100dvh}
-    .head{padding:12px 16px 8px}
-    .brand{gap:8px}
-    .brand-txt{font-size:10.8px;letter-spacing:.18em}
-    .sitelinks{margin-top:5px}
-    .sitelinks a{font-size:11px}
+    .head{padding:10px 16px 6px}
+    .headtop{gap:2px 8px}
+    .brand{gap:7px}
+    .brand-txt{font-size:10.4px;letter-spacing:.15em}
+    /* 언어·농장 요청·홈 화면 추가를 한 줄로 — 줄바꿈으로 헤더가 높아지지 않게
+       (site-tools.css가 나중에 불러와 .topright를 덮으므로 .headtop으로 특이성을 올립니다) */
+    .headtop .topright{width:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:3px 0 0;gap:4px;max-width:none}
+    .headtop .topright::-webkit-scrollbar{display:none}
+    /* 메뉴도 한 줄 가로 스크롤 — 첫 화면에서 검색창과 목록이 더 빨리 보입니다 */
+    .sitelinks{margin-top:5px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+    .sitelinks::-webkit-scrollbar{display:none}
+    .sitelinks a{font-size:11px;flex:none}
     .sitelinks a.nav-log{font-size:12.5px;padding:5px 12px;margin:2px 4px}
     .sitelinks a.nav-comp{font-size:12.5px;padding:5px 12px;margin:2px 4px}
     .sitelinks a.nav-farm{font-size:12.5px;padding:5px 12px;margin:2px 4px}
     .sitelinks a.nav-res{font-size:12.5px;padding:5px 12px;margin:2px 4px}
-    .lede{margin:7px 0 0;font-size:20px}
-    .lede small{margin-top:4px;font-size:12px}
-    .search{margin:10px 0 0}
+    .lede{margin:6px 0 0;font-size:18px;line-height:1.24}
+    .lede small{margin-top:3px;font-size:11.5px;line-height:1.45}
+    .search{margin:8px 0 0}
     .search-box{height:44px}
     .chips{padding:9px 16px}
     .chip{height:30px;padding:0 11px;font-size:12px}
@@ -863,6 +946,23 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       </div>
       <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
     </form>
+
+    <!-- 첫 방문 1회 안내 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
+    <aside class="onboard" id="onboard" hidden aria-label="처음 오신 분께">
+      <div class="ob-txt">
+        <b>라벨을 찍어 원두 농장을 찾고, 나만의 커피 로그에 기록해 보세요</b>
+        <span>봉투 사진 한 장으로 산지를 찾고, 마신 커피는 내 지도에 차곡차곡 쌓입니다.</span>
+        <div class="ob-acts">
+          <button type="button" class="ob-btn primary" id="obCam" data-ob-cam>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.8"/></svg>
+            사진으로 찾기
+          </button>
+          <a class="ob-btn" href="log.html">내 커피 기록</a>
+          <button type="button" class="ob-btn" data-install>홈 화면 추가</button>
+        </div>
+      </div>
+      <button type="button" class="ob-x" id="obClose" aria-label="안내 닫기" title="안내 닫기">✕</button>
+    </aside>
   </header>
 
   <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
@@ -883,6 +983,12 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   </p>
 
   <main class="sheet" id="sheet"></main>
+
+  <!-- 사진으로 찾기 — 좁은 화면에서 바로 찍을 수 있는 플로팅 버튼 -->
+  <button type="button" class="camfab" id="camFab" aria-haspopup="dialog" aria-controls="psBack" title="사진으로 찾기">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.8"/></svg>
+    <span>사진으로 찾기</span>
+  </button>
 </div>
 
 <!-- 사진으로 찾기: 찍기 / 보관함 고르기 -->
@@ -946,7 +1052,8 @@ const state = {
   proc: "all",          // 가공방식 상위 갈래 (CI_PROCESS.chips)
   procDetail: "",       // 세부 가공방식 id (비어 있으면 갈래 전체)
   _back: null,          // 상세에서 '목록으로' 돌아갈 때 복원할 목록 상태
-  ready: false
+  ready: false,
+  error: false          // 카탈로그를 불러오지 못한 상태
 };
 var PS_ON = false;      // 사진 검색 패널이 시트에 붙어 있는지
 
@@ -1144,6 +1251,9 @@ function fitVisible() {
 
 function updateHint() {
   const el = $("#mapHint");
+  if (!el) return;
+  if (state.error) { el.hidden = true; return; }
+  el.hidden = false;
   if (!state.ready) { el.innerHTML = `<span class="spin"></span>카탈로그를 불러오는 중…`; return; }
   const n = markers.size;
   const c = CAT.meta?.counts || {};
@@ -1215,12 +1325,67 @@ function uiStr(k) { return PROC && PROC.ui && PROC.ui[k] ? tr(PROC.ui[k]) : ""; 
 function procFilterOn() { return !!(state.procDetail || (state.proc && state.proc !== "all")); }
 function procIdOf(b) { return (b && b.processId) || (b && b.processUnverified ? "__unverified" : ""); }
 
+/* ---------- 가공 표기 한 언어 원칙 ----------
+ * 판매처 원문에는 'Washed'·'워시드 Washed'·'내추럴 Natural'·'honey'처럼 영어와 한국어가
+ * 섞여 들어옵니다. 화면에서는 선택한 언어(KO/EN/JA)의 사전(CI_PROCESS) 라벨 하나만 보여 주도록
+ * 원문 대신 사전 라벨을 씁니다. 사전에 없는 자유 서술만 원문을 다듬어 쓰고, 라틴 문자만으로
+ * 적힌 대문자 표기(WASHED)는 첫 글자만 대문자로 맞춥니다. */
+function canonProcLabel(id) {
+  const p = id && PROC && PROC.processes[id] ? PROC.processes[id] : null;
+  return p ? tr(p.label) : "";
+}
+function tidyProcText(s) {
+  let t = String(s == null ? "" : s).replace(/[\u200b\u00a0]/g, " ").replace(/\s+/g, " ").trim();
+  if (!t) return "";
+  /* 전부 대문자로 적힌 낱말(WASHED·NATURAL)만 첫 글자만 대문자로. ASD·CO2 같은 약어는 그대로 둡니다. */
+  t = t.split(/(\s+|\/|&|\+|,)/).map((w) => (/^[A-Z]{4,}$/.test(w) ? w.charAt(0) + w.slice(1).toLowerCase() : w)).join("");
+  return t;
+}
+/* 경매 결과표처럼 자유롭게 적힌 가공 표기를 사전 id로 옮깁니다. 모르는 표기는 그대로 둡니다. */
+const PROC_ALIAS = {
+  "natural": "natural", "washed": "washed", "honey": "honey", "decaf": "decaf",
+  "anaerobic": "anaerobic", "anaerobic washed": "anaerobic-washed", "anaerobic natural": "anaerobic-natural",
+  "natural anaerobic": "anaerobic-natural", "anaerobic honey": "anaerobic-honey",
+  "honey anaerobic": "anaerobic-honey", "washed anaerobic": "anaerobic-washed",
+  "pulped natural": "pulped-natural", "pulped": "washed", "semi-washed": "semi-washed",
+  "semi washed": "semi-washed", "wet hulled": "wet-hulled", "wet-hulled": "wet-hulled",
+  "giling basah": "wet-hulled", "experimental": "experimental-other",
+  "fermentation": "anaerobic", "fermented": "anaerobic", "anaerobic fermentation": "anaerobic",
+  "lavado": "washed", "double washed": "kenya-double-washed", "red honey": "red-honey",
+  "black honey": "black-honey", "white honey": "white-honey", "yellow honey": "yellow-honey",
+  "light honey": "light-honey", "dry/natural": "natural", "oxi natural": "natural",
+  "natural anaerobico": "anaerobic-natural",
+  "natural + fermentación (o natural anaeróbico)": "anaerobic-natural",
+  "honey (perfil en taza natural)": "honey"
+};
+function procTextLabel(s) {
+  const raw = tidyProcText(s);
+  if (!raw) return "";
+  const key = raw.toLowerCase().replace(/[.!。]+$/, "").trim();
+  if (PROC_ALIAS[key]) { const c = canonProcLabel(PROC_ALIAS[key]); if (c) return c; }
+  if (PROC) {
+    for (const pid of PROC.order || []) {
+      const p = PROC.processes[pid];
+      if (!p) continue;
+      if (String((p.label && p.label.en) || "").toLowerCase() === key) {
+        const c = canonProcLabel(pid);
+        if (c) return c;
+      }
+    }
+  }
+  return raw;
+}
+/* 생두 하나의 화면 표기 (모든 가공 배지·목록·카드가 이 함수를 씁니다) */
+function procLabelOf(b) {
+  if (!b) return "";
+  return canonProcLabel(procIdOf(b)) || tidyProcText(b.process);
+}
+
 /* 목록·카드의 가공방식 값. 누르면명 모달이 열립니다. */
 function processBadge(b, cls) {
   if (!b) return "";
   const id = procIdOf(b);
-  const p = id && PROC && PROC.processes[id] ? PROC.processes[id] : null;
-  const label = p ? (uiLang() === "ko" ? (b.process || tr(p.label)) : tr(p.label)) : (b.process || "");
+  const label = procLabelOf(b);
   if (!label) return "";
   if (!id) return esc(label);
   return `<span class="proc${cls ? " " + cls : ""}" role="button" tabindex="0" data-proc="${esc(id)}" data-ci-skip aria-label="${esc(label)}">${esc(label)}</span>`;
@@ -1504,7 +1669,7 @@ function auctionsBlock(p) {
   const items = a.map((x) => {
     const rank = rankLabel(x.rank);
     const score = typeof x.score === "number" ? x.score.toFixed(2) : (x.score || "");
-    const meta = [x.farm, [x.variety, x.process].filter(Boolean).join(" · ")].filter(Boolean).join(" — ");
+    const meta = [x.farm, [x.variety, procTextLabel(x.process)].filter(Boolean).join(" · ")].filter(Boolean).join(" — ");
     const names = uiLang() === "ko" ? x.buyers : ((x.buyersEn && x.buyersEn.length) ? x.buyersEn : x.buyers);
     const buyers = (names || []).join(" · ");
     return `<li class="aucrow">
@@ -1531,7 +1696,7 @@ function cardForPlace(p0) {
   const p = placeView(p0);
   const beans = beansByPlace.get(p.id) || [];
   const notes = countNotes(beans);
-  const proc = countField(beans, "process");
+  const proc = countProcField(beans);
   const vars = countField(beans, "variety");
   return `
   <div class="card">
@@ -1621,7 +1786,7 @@ function cardForBean(b) {
       <div class="stat"><dt>국가</dt><dd>${esc(b.country)}</dd></div>
       <div class="stat"><dt>지역</dt><dd>${esc(b.region || "—")}</dd></div>
       <div class="stat"><dt>품종</dt><dd>${esc(b.variety || "—")}</dd></div>
-      <div class="stat"><dt>가공</dt><dd>${processBadge(b, "lg") || esc(b.process || "—")}</dd></div>
+      <div class="stat"><dt>가공</dt><dd>${processBadge(b, "lg") || esc(procLabelOf(b) || "—")}</dd></div>
       ${b.farm ? `<div class="stat wide"><dt>농장 · 워싱스테이션</dt><dd>${esc(b.farm)}</dd></div>` : ""}
       ${p && p.kind === "farm" ? `<div class="stat wide"><dt>지도 위치</dt><dd>${esc(p.name)} · ${p.precision === "farm" ? "농장 좌표" : p.precision === "village" ? "마을 단위" : "산지 단위"}</dd></div>` : ""}
     </dl>
@@ -1966,12 +2131,38 @@ function countField(beans, f) {
   for (const b of beans) { const v = b[f]; if (v) m.set(v, (m.get(v) || 0) + 1); }
   return [...m.entries()].sort((a, b) => b[1] - a[1]);
 }
+/* 가공은 원문 문자열이 아니라 화면 표기(한 언어)로 묶어 셉니다. 'Washed'와 '워시드'가
+   따로 세어져 같은 방식이 두 번 나오는 일을 막습니다. */
+function countProcField(beans) {
+  const m = new Map();
+  for (const b of beans) { const v = procLabelOf(b); if (v) m.set(v, (m.get(v) || 0) + 1); }
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+}
 
 /* ---------- 시트 ---------- */
+/* 불러오는 중 — 흰 화면이나 0종 숫자 대신 무엇을 기다리는지 보여 줍니다. */
+function loadingSheet() {
+  return `<div class="card" aria-busy="true" aria-live="polite">
+    <div class="eyebrow">CATALOG</div>
+    <h2 class="c-name">카탈로그를 불러오는 중…</h2>
+    <p class="story"><span class="spin"></span>잠시만 기다려 주세요.</p>
+  </div>`;
+}
+/* 불러오기 실패 — 개발자용 오류 문구 대신 안내와 다시 시도 버튼만 보여 줍니다.
+   (실제 오류 내용은 콘솔에만 남깁니다) */
+function errorSheet() {
+  return `<div class="loadfail" role="alert">
+    <h3>농장 데이터를 불러오지 못했습니다</h3>
+    <p>잠시 후 다시 시도해 주세요.</p>
+    <button class="retry" type="button" data-retry>다시 시도</button>
+  </div>`;
+}
 function renderSheet() {
   let html = "";
-  if (state.bean) html = cardForBean(state.bean);
+  if (state.error) html = errorSheet();
+  else if (state.bean) html = cardForBean(state.bean);
   else if (state.place) html = cardForPlace(state.place);
+  else if (!state.ready) html = loadingSheet();
   else if (state.results) {
     const r = state.results;
     const ps = searchPlaces(state.query).slice(0, 6);
@@ -1991,6 +2182,7 @@ function renderSheet() {
   sheetEl.innerHTML = html;
   sheetEl.scrollTop = 0;
   const detailMode = !!(state.bean || state.place);
+  appEl.classList.toggle("no-data", !state.ready || state.error);
   appEl.classList.toggle("mode-browse", !detailMode);
   appEl.classList.toggle("has-sel", detailMode);
   // 좁은 화면(1단·폴드 2단)은 문서 전체가 스크롤되므로, 시트 위쪽이 화면 밖으로 올라가 있으면 시트 머리로 되돌립니다.
@@ -2082,6 +2274,11 @@ function bindSheet() {
   if (window.CI_PHOTO) window.CI_PHOTO.bind(sheetEl);
   bindReviews(sheetEl);
   hydrateReviews(sheetEl);
+  /* 불러오기 실패 화면의 [다시 시도] — 처음부터 다시 불러옵니다 */
+  sheetEl.querySelectorAll("[data-retry]").forEach((b) => b.addEventListener("click", () => {
+    b.disabled = true;
+    boot();
+  }));
 }
 
 /* ---------- 선택 ---------- */
@@ -2223,7 +2420,7 @@ function suggest(q) {
     <span><span class="nm">${esc(p.country)} · ${esc(p.name)}</span><span class="mt">${p.kind === "farm" ? "농장" : p.kind === "country" ? "국가" : "산지"} · ${(p.beanCount || 0) ? (p.beanCount).toLocaleString() + "종" : "카탈로그 미수록"}</span></span>
   </button>`).join("") + r.map((b) => `<button type="button" data-sb="${esc(b.id)}">
     <span class="dot" style="background:#2F4636"></span>
-    <span><span class="nm">${esc(beanName(b))}</span><span class="mt">${esc([b.country, b.region, b.process].filter(Boolean).join(" · "))}</span></span>
+    <span><span class="nm">${esc(beanName(b))}</span><span class="mt">${esc([b.country, b.region, procLabelOf(b)].filter(Boolean).join(" · "))}</span></span>
   </button>`).join("");
   sugEl.querySelectorAll("[data-sb]").forEach((el) => el.addEventListener("click", () => {
     const b = CAT.beans.find((x) => x.id === el.dataset.sb);
@@ -2259,6 +2456,7 @@ const LEGACY_QR = {
 };
 
 async function boot() {
+  state.error = false;
   renderChips();
   renderSheet();
   drawPins();
@@ -2270,8 +2468,12 @@ async function boot() {
     const c = CAT.meta.counts;
     setLede(c);
   } catch (e) {
-    sheetEl.innerHTML = `<div class="empty"><h3>카탈로그를 불러오지 못했습니다</h3>
-      <p>beans.json을 같은 폴더에 두고 웹 서버로 열어 주세요.<br><small>${esc(e.message)}</small></p></div>`;
+    state.error = true;
+    try { console.warn("[온커피로그] 농장 데이터를 불러오지 못했습니다:", e && e.message); } catch (_) {}
+    renderSheet();
+    updateHint();
+    const rb = sheetEl.querySelector("[data-retry]");
+    if (rb) setTimeout(() => { try { rb.focus({ preventScroll: true }); } catch (_) {} }, 60);
     return;
   }
   renderChips();
@@ -2324,6 +2526,30 @@ document.addEventListener("ci:siteconfig", () => {
 /* 상단 로고(ONCOFFEELOG · 온커피로그)를 누르면 첫 화면으로 */
 const brandHome = $("#brandHome");
 if (brandHome) brandHome.addEventListener("click", goHome);
+
+/* ---------- 첫 방문 안내 ----------
+ * 사진 검색과 내 커피 기록(log.html)을 처음 온 사람이 바로 알 수 있게 한 번만 보여 줍니다.
+ * 닫으면 localStorage에 기억해 다시 뜨지 않습니다. (저장이 막힌 환경에서는 이번 방문만) */
+const ONBOARD_KEY = "oncoffeelog.onboard.v1";
+function onboardSeen() {
+  try { return localStorage.getItem(ONBOARD_KEY) === "1"; } catch (e) { return false; }
+}
+function rememberOnboard() {
+  try { localStorage.setItem(ONBOARD_KEY, "1"); } catch (e) {}
+}
+(function onboardWire() {
+  const el = $("#onboard");
+  if (!el) return;
+  if (onboardSeen()) { el.hidden = true; return; }
+  el.hidden = false;
+  const close = () => { el.hidden = true; rememberOnboard(); };
+  const x = $("#obClose");
+  if (x) x.addEventListener("click", close);
+  const cam = $("#obCam");
+  if (cam) cam.addEventListener("click", () => { close(); psOpenModal(); });
+  /* 기록·홈 화면 추가로 이어지면 안내는 닫고 기억합니다 */
+  el.querySelectorAll("a.ob-btn, [data-install]").forEach((b) => b.addEventListener("click", rememberOnboard));
+})();
 
 /* =========================================================
    사진으로 찾기 — 라벨·메뉴판 사진에서 글자를 읽어 카탈로그와 맞춰 봅니다
@@ -3185,6 +3411,23 @@ async function psHandleFile(file) {
   const inpCam = $("#psInpCam"), inpLib = $("#psInpLib");
   if (!camBtn || !back || !inpCam || !inpLib) return;
   camBtn.addEventListener("click", () => psOpenModal());
+  const camFab = $("#camFab");
+  if (camFab) {
+    camFab.addEventListener("click", () => psOpenModal());
+    /* 검색창이 화면 밖으로 올라간 뒤에만 FAB을 띄웁니다 (첫 화면에서는 검색창 안 카메라 버튼). */
+    const searchForm = $("#searchForm");
+    if (searchForm) {
+      let tick = false;
+      const sync = () => {
+        tick = false;
+        camFab.classList.toggle("on", searchForm.getBoundingClientRect().bottom < 0);
+      };
+      const onScroll = () => { if (!tick) { tick = true; requestAnimationFrame(sync); } };
+      addEventListener("scroll", onScroll, { passive: true });
+      addEventListener("resize", onScroll, { passive: true });
+      sync();
+    }
+  }
   $("#psOptCam").addEventListener("click", () => { psCloseModal(); inpCam.click(); });
   $("#psOptLib").addEventListener("click", () => { psCloseModal(); inpLib.click(); });
   $("#psCloseBtn").addEventListener("click", () => psCloseModal());
