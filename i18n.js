@@ -183,6 +183,8 @@
 
   function doHtmlEl(el) {
     if (!el || el.nodeType !== 1) return;
+    /* 로고 이미지가 들어 있는 브랜드 표기처럼, 통째로 바꾸면 안 되는 곳은 건드리지 않습니다 */
+    if (el.closest && el.closest("[data-ci-skip]")) return;
     var rec = origHtml.get(el);
     if (!rec) {
       if (!KO_RE.test(el.textContent || "")) return;

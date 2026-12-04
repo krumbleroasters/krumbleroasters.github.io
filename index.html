@@ -342,7 +342,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   /* 데이터가 아직 없거나 불러오지 못했을 때는 필터 줄과 지도 안내를 감춥니다
      (.app.mode-browse .flt-label 이 나중에 display:block 을 걸기 때문에 !important) */
   .app.no-data .flt-label,.app.no-data .map-label{display:none!important}
-  .app.no-data #chips,.app.no-data #procChips,.app.no-data #procDetail{display:none}
+  .app.no-data #chips,.app.no-data #procFilter,.app.no-data #procChips,.app.no-data #procDetail{display:none}
 
   /* ---------- 불러오기 실패 ---------- */
   .loadfail{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 18px;text-align:center;box-shadow:var(--shadow)}
@@ -697,73 +697,146 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .foot b{color:#8A8074;font-weight:700}
   .foot a{color:#8A8074;text-decoration:none;font-weight:700;border-bottom:1px solid #E2D8C9}
   .foot a:hover{color:var(--terra);border-bottom-color:var(--terra-soft)}
+  .foot .footbrand{display:inline-flex;align-items:center;gap:7px;vertical-align:middle}
+  .foot .footbrand img{width:24px;height:24px;border-radius:7px;display:block}
+  .foot .footmeta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;margin-top:8px}
+  .foot .ig{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;color:#8A5A2B;border-bottom:0}
+  .foot .ig:hover{color:var(--terra)}
+  .foot .footinstall{
+    display:inline-flex;align-items:center;border:1px solid var(--line);background:#fff;color:#6B6259;
+    font:inherit;font-size:10.5px;font-weight:700;line-height:1;padding:6px 10px;border-radius:999px;cursor:pointer;
+  }
+  .foot .footinstall:hover{border-color:var(--terra);color:var(--terra)}
+  .foot .footinstall{font-size:10.5px}
 
-  /* ---------- site links (guide · farms · about · privacy) ---------- */
-  .sitelinks{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;margin:7px 0 0}
-  .sitelinks a{
-    font-size:11.5px;font-weight:700;color:var(--ink-soft);text-decoration:none;
-    letter-spacing:-.01em;padding:2px 0;transition:color .16s ease;
+  /* ---------- 상단 핵심 메뉴 (2026-12-05 간소화) ----------
+     QR 만들기(전용 테라코타 알약) · 내 커피 기록 · 농장 아카이브 · 아카이브 ▾ 만 남깁니다. */
+  .mainnav{display:flex;align-items:center;gap:2px;margin:9px 0 0;overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap}
+  .mainnav::-webkit-scrollbar{display:none}
+  .mainnav a{
+    flex:none;font-size:12.5px;font-weight:700;color:var(--ink-soft);text-decoration:none;
+    letter-spacing:-.01em;padding:6px 9px;border-radius:999px;white-space:nowrap;
+    transition:background .16s ease,color .16s ease;
   }
-  .sitelinks a:hover,.sitelinks a:focus-visible{color:var(--terra)}
-  .sitelinks .sep{color:#CBBFAE;font-weight:600;font-size:11.5px}
-  .sitelinks a[aria-current="page"]{color:var(--terra)}
-  /* 내 커피 기록 — 크림 배경에 어울리는 그린 알약 버튼 */
-  .sitelinks a.nav-log,.sitelinks a.nav-log:visited{
-    background:var(--navlog);color:#FBF7F0;font-weight:800;
-    font-size:13.5px;line-height:1.35;letter-spacing:-.02em;
-    padding:6px 14px;margin:3px 5px;border-radius:999px;
-    box-shadow:0 8px 18px -10px rgba(37,75,59,.9);
+  .mainnav a:hover,.mainnav a:focus-visible{background:var(--cream-2);color:var(--ink)}
+  .mainnav a[aria-current="page"]{background:var(--ink);color:#FFF8EF}
+  /* QR 만들기 — 헤더에서 유일한 컬러 알약 (#C85A32) */
+  .mainnav a.nav-qr,.mainnav a.nav-qr:visited{
+    background:#C85A32;color:#FFF8EF;font-weight:800;font-size:13px;
+    padding:7px 13px;margin-right:5px;border-radius:999px;
+    box-shadow:0 8px 18px -10px rgba(200,90,50,.95);
   }
-  .sitelinks a.nav-log:hover,.sitelinks a.nav-log:focus-visible{
-    background:var(--navlog-deep);color:#FFFDF8;
+  .mainnav a.nav-qr:hover,.mainnav a.nav-qr:focus-visible{background:#A94A28;color:#FFF8EF}
+  .mainnav a.nav-qr:focus-visible{outline:2px solid #C85A32;outline-offset:2px}
+  .mainnav a.nav-qr[aria-current="page"]{background:#A94A28;color:#FFF8EF}
+
+  /* 아카이브 ▾ — 가이드·커피대회·학술자료·핫이슈·수입사 안내 */
+  .navdrop{position:relative;flex:none}
+  .navdrop-btn{
+    display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;color:var(--ink-soft);
+    padding:6px 9px;border-radius:999px;white-space:nowrap;line-height:1.3;
   }
-  .sitelinks a.nav-log:focus-visible{outline:2px solid var(--navlog);outline-offset:2px}
-  /* 커피대회 — 내 커피 기록(그린)과 구분되는 앰버·브론즈 알약 버튼 */
-  .sitelinks a.nav-comp,.sitelinks a.nav-comp:visited{
-    background:var(--navcomp);color:#FFFFFF;font-weight:800;
-    font-size:13.5px;line-height:1.35;letter-spacing:-.02em;
-    padding:6px 14px;margin:3px 5px;border-radius:999px;
-    box-shadow:0 8px 18px -10px rgba(122,72,14,.8);
+  .navdrop-btn .car{font-size:9px;transform:translateY(1px);transition:transform .16s ease}
+  .navdrop-btn:hover,.navdrop.open .navdrop-btn{background:var(--cream-2);color:var(--ink)}
+  .navdrop.on .navdrop-btn{background:var(--ink);color:#FFF8EF}
+  .navdrop.open .car{transform:translateY(1px) rotate(180deg)}
+  /* 메뉴는 가로 스크롤(.mainnav)에 잘리지 않게 화면 기준(fixed)으로 띄우고 JS가 자리를 잡습니다 */
+  .navdrop-menu{
+    position:fixed;z-index:80;min-width:190px;
+    background:#FFFDF9;border:1px solid var(--line);border-radius:14px;padding:6px;
+    box-shadow:0 22px 48px -20px rgba(34,30,26,.45);
   }
-  .sitelinks a.nav-comp:hover,.sitelinks a.nav-comp:focus-visible{
-    background:var(--navcomp-deep);color:#FFFFFF;
+  .navdrop-menu[hidden]{display:none}
+  .navdrop-menu a{
+    display:flex;align-items:center;padding:9px 11px;border-radius:9px;
+    font-size:13px;font-weight:700;color:#5A5148;text-decoration:none;white-space:nowrap;
   }
-  .sitelinks a.nav-comp:focus-visible{outline:2px solid var(--navcomp);outline-offset:2px}
-  .sitelinks a.nav-comp[aria-current="page"]{
-    background:var(--navcomp-deep);color:#FFFFFF;
-    box-shadow:inset 0 0 0 1px rgba(255,246,232,.4),0 8px 18px -10px rgba(122,72,14,.9);
+  .navdrop-menu a:hover,.navdrop-menu a:focus-visible{background:var(--cream-2);color:var(--ink)}
+  .navdrop-menu a[aria-current="page"]{background:var(--ink);color:#FFF8EF}
+
+  /* 브랜드 OCL 마크 (인스타 프로필 로고) */
+  .brand .oclmark{width:26px;height:26px;border-radius:7px;flex:none;display:block;box-shadow:0 3px 8px -3px rgba(42,27,18,.55)}
+
+  /* ---------- 사장님·로스터리 1줄 진입 배너 (검색창 아래, 필터 위) ---------- */
+  .qrband{
+    position:relative;margin:10px 0 0;
+    background:linear-gradient(92deg,#FFF3EA 0%,#FFF8EF 62%,#FDF4E8 100%);
+    border:1px solid #EFD9C6;border-radius:12px;color:#6B3B21;
+    box-shadow:0 10px 24px -22px rgba(34,30,26,.7);
   }
-  /* 농장 아카이브 — 로스트·에스프레소 브라운 알약 버튼 */
-  .sitelinks a.nav-farm,.sitelinks a.nav-farm:visited{
-    background:var(--navfarm);color:#FFFFFF;font-weight:800;
-    font-size:13.5px;line-height:1.35;letter-spacing:-.02em;
-    padding:6px 14px;margin:3px 5px;border-radius:999px;
-    box-shadow:0 8px 18px -10px rgba(87,54,26,.85);
+  .qrband[hidden]{display:none}
+  .qrband:hover{border-color:#E2BFA6}
+  .qrband-in{display:flex;align-items:center;gap:8px;padding:7px 30px 7px 11px;text-decoration:none;color:inherit}
+  .qrband .ic{flex:none;font-size:13px;line-height:1}
+  .qrband .tx{min-width:0;font-size:11.8px;font-weight:800;line-height:1.4;letter-spacing:-.015em;word-break:keep-all}
+  .qrband .tx b{color:#C85A32;font-weight:800}
+  .qrband .arw{flex:none;margin-left:auto;font-weight:800;color:#C85A32;font-size:13px}
+  .qrband .x{
+    position:absolute;top:50%;right:4px;transform:translateY(-50%);
+    width:24px;height:24px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;
+    color:#A08468;font-size:11px;line-height:1;
   }
-  .sitelinks a.nav-farm:hover,.sitelinks a.nav-farm:focus-visible{
-    background:var(--navfarm-deep);color:#FFFFFF;
+  .qrband .x:hover{background:#F6E7DA;color:#6B3B21}
+
+  /* ---------- 중앙 520px 기둥: 검색 · 배너 · 가공방식 5칩 ---------- */
+  /* 좌우 여백은 .app의 --stack-pad 하나로 맞춥니다 (검색창·배너·칩이 같은 선에 서도록) */
+  .app{--stack-pad:16px}
+  @media(min-width:900px){.app{--stack-pad:26px}}
+  @media(min-width:600px){.app.mode-browse{--stack-pad:0px}}
+  .topstack{width:100%;max-width:520px;margin:0 auto}
+  .app > .topstack{padding:0 var(--stack-pad)}
+  @media(max-width:599px){
+    .qrband{margin-top:8px}
+    .qrband-in{padding:6px 28px 6px 10px}
+    .qrband .tx{font-size:11.2px}
+    .qrband .arw{display:none}
   }
-  .sitelinks a.nav-farm:focus-visible{outline:2px solid var(--navfarm);outline-offset:2px}
-  .sitelinks a.nav-farm[aria-current="page"]{
-    background:var(--navfarm-deep);color:#FFFFFF;
-    box-shadow:inset 0 0 0 1px rgba(255,246,232,.45),0 8px 18px -10px rgba(87,54,26,.9);
+
+  /* 가공방식 5칩 + 특수·기타 ▾ */
+  .pfilter{position:relative;flex:none;z-index:6;padding:0 0 10px}
+  .pfilter .chips{padding:0}
+  .pchip{
+    flex:none;height:30px;padding:0 11px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:12px;font-weight:700;color:#5A5148;white-space:nowrap;
+    display:inline-flex;align-items:center;gap:5px;transition:background .16s ease,border-color .16s ease,color .16s ease;
   }
-  /* 학술자료 — 슬레이트 네이비 알약 버튼 (농장·기록·대회 버튼과 같은 크기) */
-  .sitelinks a.nav-res,.sitelinks a.nav-res:visited{
-    background:var(--navres);color:#F7F4EE;font-weight:800;
-    font-size:13.5px;line-height:1.35;letter-spacing:-.02em;
-    padding:6px 14px;margin:3px 5px;border-radius:999px;
-    box-shadow:0 8px 18px -10px rgba(46,54,70,.85);
+  .pchip:hover{border-color:#CBBFAE}
+  .pchip.on{background:#1E1B18;border-color:#1E1B18;color:#FFF8EF}
+  .pchip .pdot{width:7px;height:7px;border-radius:50%;flex:none;background:var(--c,#8C8377)}
+  .pchip.on .pdot{box-shadow:0 0 0 1.5px rgba(255,255,255,.55)}
+  .pchip .car{font-size:8.5px;margin-left:2px;transform:translateY(.5px)}
+  .pchip:focus-visible{outline:2px solid #C85A32;outline-offset:2px}
+  .pmenu-item:focus-visible{outline:2px solid #C85A32;outline-offset:-2px}
+  .pchip.pmore[aria-expanded="true"]{border-color:#1E1B18}
+  .pmcount{display:none}   /* 메인 칩의 숫자는 숨깁니다 */
+  /* 메뉴는 화면 기준(fixed)으로 띄우고 JS가 칩 아래(자리가 없으면 위)에 붙입니다 */
+  .pmenu{
+    position:fixed;right:16px;top:0;z-index:70;min-width:212px;
+    background:#FFFDF9;border:1px solid var(--line);border-radius:14px;padding:6px;
+    box-shadow:0 22px 48px -20px rgba(34,30,26,.42);
   }
-  .sitelinks a.nav-res:hover,.sitelinks a.nav-res:focus-visible{
-    background:var(--navres-deep);color:#F7F4EE;
+  .pmenu[hidden]{display:none}
+  .pmenu-item{
+    display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border-radius:9px;
+    font-size:12.5px;font-weight:700;color:#4A423A;text-align:left;white-space:nowrap;
   }
-  .sitelinks a.nav-res:focus-visible{outline:2px solid var(--navres);outline-offset:2px}
-  /* 모바일: 구분점 없이 넉넉한 간격으로 — 좁은 화면에서 줄바꿈될 때 점이 줄 끝에 남지 않게 */
-  @media(max-width:899px){
-    .sitelinks{gap:7px 9px}
-    .sitelinks .sep{display:none}
+  .pmenu-item:hover,.pmenu-item:focus-visible{background:var(--cream-2)}
+  .pmenu-item .pdot{width:8px;height:8px;border-radius:50%;flex:none;background:var(--c,#8C8377)}
+  .pmenu-item .pl{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .pmenu-item .pn{
+    flex:none;min-width:38px;text-align:right;font-size:11px;font-weight:800;color:#9A8F80;
+    font-variant-numeric:tabular-nums;
   }
+  .pmenu-item[aria-checked="true"]{background:#1E1B18;color:#FFF8EF}
+  .pmenu-item[aria-checked="true"] .pn{color:#D8CFC3}
+  @media(max-width:599px){
+    .pfilter{padding:0 0 9px}
+    .pmenu{right:12px;min-width:206px}
+  }
+
+  /* 상세(세부 가공) 칩 — 설명 모달에서 좁혀 들어왔을 때만 5칩 뒤에 붙습니다 */
+  .pchip.pdetail{background:#8A5A2B;border-color:#8A5A2B;color:#FFF8EF;font-size:11.5px;height:28px}
+  .pchip.pdetail .x{font-size:10px;opacity:.85}
 
   /* ---------- 1단 세로 스택 (≤599px): 페이지 전체가 스크롤 ---------- */
   @media(max-width:599px){
@@ -776,21 +849,22 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .brand-txt{font-size:10.4px;letter-spacing:.15em}
     /* 언어·농장 요청·홈 화면 추가를 한 줄로 — 줄바꿈으로 헤더가 높아지지 않게
        (site-tools.css가 나중에 불러와 .topright를 덮으므로 .headtop으로 특이성을 올립니다) */
-    .headtop .topright{width:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:3px 0 0;gap:4px;max-width:none}
+    .headtop .topright{width:auto;justify-content:flex-end;flex-wrap:nowrap;overflow:visible;margin:0 0 0 auto;gap:4px;max-width:none}
+    .headtop .topright .tbtn-t{display:none}
+    .headtop .topright .tbtn{padding:6px 9px;font-size:11px}
     .headtop .topright::-webkit-scrollbar{display:none}
     /* 메뉴도 한 줄 가로 스크롤 — 첫 화면에서 검색창과 목록이 더 빨리 보입니다 */
-    .sitelinks{margin-top:5px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-    .sitelinks::-webkit-scrollbar{display:none}
-    .sitelinks a{font-size:11px;flex:none}
-    .sitelinks a.nav-log{font-size:12.5px;padding:5px 12px;margin:2px 4px}
-    .sitelinks a.nav-comp{font-size:12.5px;padding:5px 12px;margin:2px 4px}
-    .sitelinks a.nav-farm{font-size:12.5px;padding:5px 12px;margin:2px 4px}
-    .sitelinks a.nav-res{font-size:12.5px;padding:5px 12px;margin:2px 4px}
+    .mainnav{margin-top:6px;padding-bottom:1px}
+    .mainnav a{font-size:11.8px;padding:5px 8px}
+    .mainnav a.nav-qr{font-size:12.2px;padding:6px 11px;margin-right:3px}
+    .navdrop-btn{font-size:11.8px;padding:5px 8px}
+    .brand .oclmark{width:23px;height:23px;border-radius:6px}
     .lede{margin:6px 0 0;font-size:18px;line-height:1.24}
     .lede small{margin-top:3px;font-size:11.5px;line-height:1.45}
     .search{margin:8px 0 0}
     .search-box{height:44px}
     .chips{padding:9px 16px}
+    .topstack > .chips{padding:9px 0}
     .chip{height:30px;padding:0 11px;font-size:12px}
     .mapwrap{height:40dvh;min-height:240px}
     .app.has-sel .mapwrap{height:30dvh;transition:height .3s ease}
@@ -808,8 +882,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     }
     .head{padding:16px 16px 10px}
     .brand-txt{font-size:11px;letter-spacing:.18em}
-    .sitelinks{margin-top:6px}
-    .sitelinks a{font-size:11px}
+    .mainnav{margin-top:7px}
+    .mainnav a{font-size:12px}
     .lede{margin:8px 0 0;font-size:20px}
     .lede small{margin-top:4px;font-size:12px}
     .search{margin:11px 0 0}
@@ -847,12 +921,13 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
      검색창 → 결과 목록 → 카테고리(산지·가공) → 지도 순으로 놓습니다.
      산지·농장을 하나 고르면(has-sel) 예전처럼 카드+지도 화면으로 돌아갑니다. */
   .app.mode-browse{display:flex;flex-direction:column;height:auto;min-height:100dvh}
+  /* 순서: 검색·배너 → 산지 칩 → 가공방식 5칩 → 결과 → 지도 (2026-12-05 개편) */
   .app.mode-browse .head{order:0}
-  .app.mode-browse .sheet{order:1;flex:none;height:auto;overflow:visible;overscroll-behavior:auto;padding:12px 16px 4px}
-  .app.mode-browse .flt-label{order:2}
-  .app.mode-browse #chips{order:3}
-  .app.mode-browse #procChips{order:4}
-  .app.mode-browse #procDetail{order:5}
+  .app.mode-browse .flt-label{order:1}
+  .app.mode-browse > .topstack{order:2}
+  .app.mode-browse #procFilter{order:3}
+  .app.mode-browse #procDetail{order:4}
+  .app.mode-browse .sheet{order:5;flex:none;height:auto;overflow:visible;overscroll-behavior:auto;padding:12px 16px 4px}
   .app.mode-browse .map-label{order:6}
   .app.mode-browse .mapwrap{order:7;position:relative;inset:auto;width:auto;height:46dvh;min-height:300px;max-height:600px;border:0;border-top:1px solid var(--line)}
   .flt-label,.map-label{display:none}
@@ -860,7 +935,11 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     display:block;margin:0;padding:15px 16px 6px;font-size:10.5px;font-weight:800;
     letter-spacing:.14em;color:#9A8F80;
   }
-  .app.mode-browse .chips{padding:0 16px 11px}
+  /* 필터 이름표는 5칩과 같은 520px 기둥에 맞춥니다 */
+  .app.mode-browse .flt-label{width:100%;max-width:520px;margin-left:auto;margin-right:auto}
+  .app.mode-browse .topstack > .chips{padding:0 0 11px}
+  .app.mode-browse .pfilter{padding:0 0 11px}
+  .app.mode-browse > .topstack{padding:0 var(--stack-pad)}
   .app.mode-browse .pagefoot{order:8;margin:14px 16px 22px}
   .app.has-sel .pagefoot{display:none}
   .app.mode-browse .sheet > .results:first-child{padding-top:2px}
@@ -878,7 +957,6 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .app.mode-browse .head{padding:30px 0 8px}
     .app.mode-browse .sheet{padding:16px 0 4px}
     .app.mode-browse .flt-label,.app.mode-browse .map-label{padding:18px 0 7px}
-    .app.mode-browse .chips{padding:0 0 11px}
     .app.mode-browse .pagefoot{margin:16px 0 4px}
     .app.mode-browse .mapwrap{border:1px solid var(--line);border-radius:16px;height:min(58vh,560px);min-height:360px}
     .app.mode-browse .sheet > .card{max-width:720px;margin-left:auto;margin-right:auto}
@@ -1057,9 +1135,11 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 }
 </script>
 <link rel="manifest" href="manifest.webmanifest" />
-<link rel="icon" href="icon-192.png" />
-<link rel="apple-touch-icon" href="icon-192.png" />
-<link rel="stylesheet" href="site-tools.css?v=20261127a" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/ocl-fav-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/ocl-fav-16.png" />
+<link rel="apple-touch-icon" href="assets/ocl-touch-180.png" />
+<link rel="stylesheet" href="site-tools.css?v=20261205a" />
 <link rel="alternate" hreflang="ko" href="https://oncoffeelog.com/" />
 <link rel="alternate" hreflang="en" href="https://oncoffeelog.com/?lang=en" />
 <link rel="alternate" hreflang="ja" href="https://oncoffeelog.com/?lang=ja" />
@@ -1069,28 +1149,29 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <div class="app mode-browse" id="app">
   <header class="head">
     <div class="headtop">
-      <button type="button" class="brand" id="brandHome" aria-label="처음 화면으로" title="처음 화면으로">
-        <svg class="bean" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <ellipse cx="12" cy="12" rx="7.4" ry="10" transform="rotate(35 12 12)" fill="#C2603C"/>
-          <path d="M7.4 16.6C10.6 14.4 11 9.6 16.6 7.4" stroke="#FBF7F0" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
+      <button type="button" class="brand" id="brandHome" data-ci-skip aria-label="처음 화면으로" title="처음 화면으로">
+        <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
         <span class="brand-txt">ONCOFFEELOG <span>·</span> 온커피로그</span>
       </button>
       <div class="topright">
         <span class="ci-langslot" data-cilang></span>
-        <button type="button" class="tbtn" data-farmreq>＋ 농장 추가 요청</button>
-        <button type="button" class="tbtn ghost" data-install>홈 화면 추가</button>
+        <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
       </div>
     </div>
-    <nav class="sitelinks" aria-label="사이트 안내">
-      <a href="guide.html">가이드</a><span class="sep" aria-hidden="true">·</span>
-      <a href="farms.html" class="nav-farm">농장 아카이브</a><span class="sep" aria-hidden="true">·</span>
-      <a href="log.html" class="nav-log">내 커피 기록</a><span class="sep" aria-hidden="true">·</span>
-      <a href="competitions.html" class="nav-comp">커피대회</a><span class="sep" aria-hidden="true">·</span>
-      <a href="research.html" class="nav-res">학술자료</a><span class="sep" aria-hidden="true">·</span>
-      <a href="hotissues.html">핫이슈</a><span class="sep" aria-hidden="true">·</span>
-      <a href="importers.html">수입사 안내</a><span class="sep" aria-hidden="true">·</span>
-      <a href="qr.html">QR 만들기</a>
+    <nav class="mainnav" aria-label="주요 메뉴">
+      <a href="qr.html" class="nav-qr">QR 만들기</a>
+      <a href="log.html">내 커피 기록</a>
+      <a href="farms.html">농장 아카이브</a>
+      <div class="navdrop" data-navdrop>
+        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
+        <div class="navdrop-menu" role="menu" hidden>
+          <a role="menuitem" href="guide.html">가이드</a>
+          <a role="menuitem" href="competitions.html">커피대회</a>
+          <a role="menuitem" href="research.html">학술자료</a>
+          <a role="menuitem" href="hotissues.html">핫이슈</a>
+          <a role="menuitem" href="importers.html">수입사 안내</a>
+        </div>
+      </div>
     </nav>
     <p class="lede">한 잔이 시작된 곳<em>.</em>
       <small id="ledeSub">마시거나 사 간 원두의 산지·농장을 지도에서 만나보세요.</small>
@@ -1101,6 +1182,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       <span><b data-from-name></b><span>에서 소개하는 농장입니다</span></span>
     </div>
 
+    <div class="topstack">
     <form class="search" id="searchForm" autocomplete="off">
       <div class="search-box">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -1112,6 +1194,17 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       </div>
       <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
     </form>
+
+    <!-- 사장님·로스터리 1줄 진입 배너 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
+    <div class="qrband" id="qrBand">
+      <a class="qrband-in" href="qr.html">
+        <span class="ic" aria-hidden="true">☕</span>
+        <span class="tx">카페·로스터리 운영 중이신가요? <b>우리 매장 로고 넣은 산지 QR</b> 무료로 만들기</span>
+        <span class="arw" aria-hidden="true">→</span>
+      </a>
+      <button type="button" class="x" id="qrBandX" aria-label="배너 닫기" title="배너 닫기">✕</button>
+    </div>
+    </div>
 
     <!-- 첫 방문 1회 안내 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
     <aside class="onboard" id="onboard" hidden aria-label="처음 오신 분께">
@@ -1132,8 +1225,13 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   </header>
 
   <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
-  <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
-  <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터" hidden></div>
+  <div class="topstack">
+    <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
+  </div>
+  <div class="pfilter topstack" id="procFilter" hidden>
+    <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터"></div>
+    <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
+  </div>
   <div class="chips detail" id="procDetail" role="tablist" aria-label="세부 가공방식" hidden></div>
 
   <p class="map-label">지도에서 보기</p>
@@ -1144,9 +1242,16 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     </div>
   </div>
 
-  <p class="foot pagefoot"><b>ONCOFFEELOG</b> · 온커피로그 · 손님용 산지 지도 · KRUMBLE ROASTERS<br>
+  <div class="foot pagefoot">
+    <span class="footbrand" data-ci-skip><img src="assets/ocl-mark-64.png" width="24" height="24" alt="ONCOFFEELOG OCL 로고" /> <b>ONCOFFEELOG</b> · 온커피로그 · 손님용 산지 지도 · KRUMBLE ROASTERS</span><br>
     <a href="guide.html">산지 가이드</a> · <a href="farms.html">농장 아카이브</a> · <a href="log.html">내 커피 기록</a> · <a href="competitions.html">커피대회</a> · <a href="research.html">학술자료</a> · <a href="hotissues.html">핫이슈</a> · <a href="importers.html">수입사 안내</a> · <a href="qr.html">QR 만들기</a> · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a>
-  </p>
+    <span class="footmeta">
+      <a class="ig" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener" aria-label="온커피로그 인스타그램 @oncoffeelog (새 창)">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg>
+        @oncoffeelog</a>
+      <button type="button" class="footinstall" data-install>홈 화면 추가</button>
+    </span>
+  </div>
 
   <main class="sheet" id="sheet"></main>
 
@@ -1365,8 +1470,8 @@ const markers = new Map();
 /* ---------- 가공방식 시맨틱 컬러 (design-v2-preview) ----------
  * 필터 칩 도트와 지도 핀이 같은 색을 쓰도록 한 곳에서 정의합니다. */
 const PROC_HEX = {
-  washed: "#3B6E8C", natural: "#C85A32", honey: "#D4942A", semi: "#6B7B63",
-  anaerobic: "#7A3E65", infused: "#A34E6A", decaf: "#5B7A5E"
+  washed: "#3B6E8C", natural: "#C85A32", honey: "#D4942A", semi: "#2E7D7B",
+  anaerobic: "#7A3E65", infused: "#5E4378", decaf: "#5B7A5E"
 };
 const PROC_NONE_HEX = "#8C8377";
 function procHex(group) { return PROC_HEX[group] || PROC_NONE_HEX; }
@@ -1647,56 +1752,151 @@ function procSubCounts() {
   return m;
 }
 
+/* ---------- 가공방식 5칩 + 특수·기타 ▾ (2026-12-05 개편) ----------
+ * 한 줄에 전체 · 워시드 · 내추럴 · 허니 · 특수·기타 ▾ 만 놓고, 숫자는 메인 칩에서 숨깁니다.
+ * 특수·기타를 열면 무산소·특수 / 공동발효·인퓨즈드 / 세미·웻헐 / 디카페인 네 갈래가
+ * 오른쪽 고정폭 숫자와 함께 나오고, 고르면 5번째 칩이 그 이름의 활성 칩으로 바뀝니다.
+ * 라벨은 KO/EN/JA 모두 한 곳(PROC 칩 라벨 + L10N)에서 가져와 소문자 혼재가 없습니다. */
+const PROC_MAIN = ["washed", "natural", "honey"];
+const PROC_MORE = ["anaerobic", "infused", "semi", "decaf"];
+const L10N = {
+  ko: { more: "특수·기타", moreAria: "특수·기타 가공방식", detail: "세부", clear: "세부 필터 해제" },
+  en: { more: "More", moreAria: "More processes", detail: "Detail", clear: "Clear detail filter" },
+  ja: { more: "その他", moreAria: "その他の精製方法", detail: "詳細", clear: "詳細フィルターを解除" }
+};
+function l10n(k) { const l = L10N[uiLang()] || L10N.ko; return l[k]; }
+function procChipLabel(id) {
+  const c = PROC && PROC.chips ? PROC.chips.find((x) => x.id === id) : null;
+  return c ? tr(c.label) : id;
+}
+
+let procMenuOpen = false;
+function procMoreBtn() { return procMoreBtnEl || (procMoreBtnEl = $("#procMoreBtn")); }
+let procMoreBtnEl = null;
+
+/* 메뉴 위치 — 칩 아래로 열고, 화면 아래에 자리가 없으면 칩 위로 올립니다 (폴드 4:3) */
+function placeProcMenu() {
+  const menu = $("#procMoreMenu"), btn = $("#procMoreBtn");
+  if (!menu || !btn) return;
+  const r = btn.getBoundingClientRect();
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const mw = Math.min(232, Math.max(212, menu.offsetWidth || 212));
+  menu.style.width = mw + "px";
+  menu.style.left = Math.round(Math.max(12, Math.min(r.right - mw, vw - mw - 12))) + "px";
+  const mh = menu.offsetHeight || 170;
+  let top = r.bottom + 6;
+  if (top + mh > vh - 10) top = Math.max(10, r.top - mh - 6);
+  menu.style.top = Math.round(top) + "px";
+}
+
+function setProcMenu(open) {
+  const menu = $("#procMoreMenu"), btn = $("#procMoreBtn");
+  procMenuOpen = !!open;
+  if (!menu || !btn) return;
+  if (open) {
+    menu.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    placeProcMenu();
+    const first = menu.querySelector('[aria-checked="true"]') || menu.querySelector("[data-p]");
+    if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+  } else {
+    menu.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+  }
+}
+function closeProcMenu() { if (procMenuOpen) setProcMenu(false); }
+
+function pickProcGroup(id) {
+  state.proc = id; state.procDetail = "";
+  state.bean = null; state.place = null; state.results = null; state._back = null;
+  state.query = ""; qEl.value = "";
+  closeProcMenu();
+  renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
+}
+
 function renderProcChips() {
-  const row = $("#procChips"), det = $("#procDetail");
-  if (!row || !det) return;
-  if (!PROC) { row.hidden = true; det.hidden = true; return; }
+  const row = $("#procChips"), wrap = $("#procFilter"), menu = $("#procMoreMenu"), det = $("#procDetail");
+  if (!row || !wrap || !menu) return;
+  if (det) { det.hidden = true; det.innerHTML = ""; }
+  if (!PROC) { wrap.hidden = true; return; }
   const counts = procGroupCounts();
   const total = counts ? procScopeBeans().length : ((PROC.counts && PROC.counts.beans) || 0);
-  const out = [`<span class="plabel">${esc(uiStr("filterTitle") || "가공방식")}</span>`];
-  out.push(`<button type="button" class="chip ${(!state.procDetail && state.proc === "all") ? "on" : ""}" data-p="all">${esc(uiStr("filterAll") || "전체")} <span class="cnt">${total.toLocaleString()}</span></button>`);
-  for (const c of PROC.chips) {
-    if (c.id === "all") continue;
-    const n = counts ? (counts[c.id] || 0)
-      : ((PROC.counts && PROC.counts.groups && PROC.counts.groups[c.id]) || 0);
-    out.push(`<button type="button" class="chip ${(!state.procDetail && state.proc === c.id) ? "on" : ""}" data-p="${esc(c.id)}"><span class="process-dot" style="background:${procHex(c.id)}" aria-hidden="true"></span>${esc(tr(c.label))} <span class="cnt">${n.toLocaleString()}</span></button>`);
+  const specOn = PROC_MORE.indexOf(state.proc) >= 0;
+  const allOn = !state.procDetail && (!state.proc || state.proc === "all");
+  const out = [];
+  out.push(`<button type="button" class="pchip${allOn ? " on" : ""}" data-p="all" role="tab" aria-selected="${allOn}">${esc(uiStr("filterAll") || "전체")}</button>`);
+  for (const id of PROC_MAIN) {
+    const on = !state.procDetail && state.proc === id;
+    out.push(`<button type="button" class="pchip${on ? " on" : ""}" data-p="${id}" role="tab" aria-selected="${on}">` +
+      `<span class="pdot" style="--c:${procHex(id)}" aria-hidden="true"></span>${esc(procChipLabel(id))}</button>`);
   }
-  row.hidden = false;
+  const fifth = specOn ? procChipLabel(state.proc) : l10n("more");
+  const dot = specOn ? `<span class="pdot" style="--c:${procHex(state.proc)}" aria-hidden="true"></span>` : "";
+  out.push(`<button type="button" class="pchip pmore${specOn ? " on" : ""}" id="procMoreBtn" data-more="1" ` +
+    `aria-expanded="${procMenuOpen ? "true" : "false"}" aria-haspopup="menu" aria-label="${esc(l10n("moreAria"))}">` +
+    `${dot}${esc(fifth)} <span class="car" aria-hidden="true">▾</span></button>`);
+  if (state.procDetail && PROC.processes[state.procDetail]) {
+    const p = PROC.processes[state.procDetail];
+    out.push(`<button type="button" class="pchip pdetail" data-clear-detail="1" title="${esc(l10n("clear"))}">` +
+      `${esc(l10n("detail"))} · ${esc(tr(p.label))} <span class="x" aria-hidden="true">✕</span></button>`);
+  }
   row.innerHTML = out.join("");
-  row.querySelectorAll("[data-p]").forEach((b) => b.addEventListener("click", () => {
-    state.proc = b.dataset.p; state.procDetail = "";
-    state.bean = null; state.place = null; state.results = null; state._back = null;
-    state.query = ""; qEl.value = "";
-    renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
-  }));
+  procMoreBtnEl = null;
 
-  /* 갈래를 고르면 그 안의 세부 가공방식을 한 줄 더 보여 줍니다 (CM·ASD·써멀쇼크 등) */
-  const subs = [];
-  if (state.proc && state.proc !== "all") {
-    const m = procSubCounts();
-    for (const pid of PROC.order) {
-      const p = PROC.processes[pid];
-      if (!p) continue;
-      if (p.chip !== state.proc) continue;
-      if (state.ready && !(m[pid] > 0)) continue;
-      subs.push({ id: pid, label: tr(p.label), n: m[pid] || 0 });
-    }
-    subs.sort((a, b) => b.n - a.n);
-  }
-  if (!subs.length) { det.hidden = true; det.innerHTML = ""; return; }
-  const gcount = counts ? (counts[state.proc] || 0) : 0;
-  det.innerHTML = [`<span class="plabel">${esc(uiStr("detail") || "세부")}</span>`,
-    `<button type="button" class="chip detail ${state.procDetail ? "" : "on"}" data-d="">${esc(uiStr("filterAll") || "전체")} <span class="cnt">${gcount.toLocaleString()}</span></button>`]
-    .concat(subs.map((s) => `<button type="button" class="chip detail ${state.procDetail === s.id ? "on" : ""}" data-d="${esc(s.id)}"><span class="process-dot" style="background:${procHex(state.proc)}" aria-hidden="true"></span>${esc(s.label)} <span class="cnt">${s.n.toLocaleString()}</span></button>`))
-    .join("");
-  det.hidden = false;
-  det.querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => {
-    state.procDetail = b.dataset.d || "";
-    state.bean = null; state.place = null; state.results = null; state._back = null;
-    state.query = ""; qEl.value = "";
-    renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
-  }));
+  /* 특수·기타 메뉴 — 오른쪽 숫자 폭을 고정해 자리를 맞춥니다 */
+  menu.innerHTML = PROC_MORE.map((id) => {
+    const n = counts ? (counts[id] || 0) : ((PROC.counts && PROC.counts.groups && PROC.counts.groups[id]) || 0);
+    const on = !state.procDetail && state.proc === id;
+    return `<button type="button" class="pmenu-item" role="menuitemradio" aria-checked="${on}" data-p="${id}">` +
+      `<span class="pdot" style="--c:${procHex(id)}" aria-hidden="true"></span>` +
+      `<span class="pl">${esc(procChipLabel(id))}</span>` +
+      `<span class="pn">${n.toLocaleString()}</span></button>`;
+  }).join("");
+
+  wrap.hidden = false;
+  if (!procMenuOpen) menu.hidden = true;
+  if (procMenuOpen) setProcMenu(true);
 }
+
+/* 칩 · 메뉴 클릭은 한 번만 위임해 두고, 다시 그려도 그대로 동작하게 합니다 */
+(function bindProcFilter() {
+  const row = $("#procChips"), menu = $("#procMoreMenu");
+  if (!row || !menu) return;
+  row.addEventListener("click", (e) => {
+    const more = e.target.closest("[data-more]");
+    if (more) { setProcMenu(!procMenuOpen); return; }
+    const clr = e.target.closest("[data-clear-detail]");
+    if (clr) {
+      state.procDetail = "";
+      state.bean = null; state.place = null; state.results = null; state._back = null;
+      state.query = ""; qEl.value = "";
+      renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
+      return;
+    }
+    const b = e.target.closest("[data-p]");
+    if (b) pickProcGroup(b.dataset.p);
+  });
+  menu.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-p]");
+    if (b) pickProcGroup(b.dataset.p);
+  });
+  menu.addEventListener("keydown", (e) => {
+    const items = Array.prototype.slice.call(menu.querySelectorAll("[data-p]"));
+    const i = items.indexOf(document.activeElement);
+    if (e.key === "ArrowDown" && items.length) { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+    else if (e.key === "ArrowUp" && items.length) { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+    else if (e.key === "Escape") { e.preventDefault(); closeProcMenu(); const btn = $("#procMoreBtn"); if (btn) { try { btn.focus({ preventScroll: true }); } catch (err) {} } }
+    else if (e.key === "Tab") closeProcMenu();
+  });
+  document.addEventListener("click", (e) => {
+    if (!procMenuOpen) return;
+    if (e.target.closest("#procFilter")) return;
+    closeProcMenu();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeProcMenu(); });
+  window.addEventListener("resize", closeProcMenu, { passive: true });
+  window.addEventListener("scroll", closeProcMenu, { passive: true });
+})();
 
 /* 세부 가공으로 좁혔을 때: 그 방식만 골라 보여 주는 목록 */
 function procSheet() {
@@ -1808,7 +2008,7 @@ const SITE_URL = "https://oncoffeelog.com/";
 function deepUrl(key, id) { return SITE_URL + "?" + key + "=" + encodeURIComponent(id); }
 
 function qrButton(url, title, sub, name, hint) {
-  return `<button class="copy qrbtn" type="button" data-qr data-qr-url="${esc(url)}" data-qr-title="${esc(title)}" data-qr-sub="${esc(sub || "")}" data-qr-name="${esc(name || title)}" data-qr-hint="${esc(hint || "스캔하면 이 산지의 페이지가 열립니다")}"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.5v3.5H14zM21 14v3.5M14 21h3.5M21 21h.01"/></svg>QR 만들기</button>`;
+  return `<button class="copy qrbtn" type="button" data-qr data-qr-url="${esc(url)}" data-qr-title="${esc(title)}" data-qr-sub="${esc(sub || "")}" data-qr-name="${esc(name || title)}" data-qr-hint="${esc(hint || "스캔하면 이 산지의 페이지가 열립니다")}"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.5v3.5H14zM21 14v3.5M14 21h3.5M21 21h.01"/></svg>이 농장 매장용 QR 만들기</button>`;
 }
 
 function auctionBadge(p) {
@@ -2765,6 +2965,7 @@ document.addEventListener("click", (e) => {
 document.addEventListener("ci:lang", () => {
   if (!state.ready) return;
   renderChips();
+  renderProcChips();
   drawPins();
   renderSheet();
   setLede(CAT.meta && CAT.meta.counts);
@@ -2801,6 +3002,25 @@ function rememberOnboard() {
   if (cam) cam.addEventListener("click", () => { close(); psOpenModal(); });
   /* 기록·홈 화면 추가로 이어지면 안내는 닫고 기억합니다 */
   el.querySelectorAll("a.ob-btn, [data-install]").forEach((b) => b.addEventListener("click", rememberOnboard));
+})();
+
+/* ---------- 사장님·로스터리 QR 진입 배너 ----------
+ * 검색창 아래 한 줄 띠. 닫으면 localStorage에 기억해 다시 뜨지 않습니다.
+ * (저장이 막힌 브라우저에서는 이번 방문에만 닫힘) */
+const QRBAND_KEY = "oncoffeelog.qrband.off.v1";
+(function qrBandWire() {
+  const band = $("#qrBand");
+  if (!band) return;
+  let off = false;
+  try { off = localStorage.getItem(QRBAND_KEY) === "1"; } catch (e) { off = false; }
+  if (off) { band.hidden = true; return; }
+  band.hidden = false;
+  const x = $("#qrBandX");
+  if (x) x.addEventListener("click", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    band.hidden = true;
+    try { localStorage.setItem(QRBAND_KEY, "1"); } catch (err) {}
+  });
 })();
 
 /* =========================================================
@@ -3730,13 +3950,13 @@ async function psHandleFile(file) {
 boot();
 </script>
 <script src="qrcode.min.js?v=20261122e"></script>
-<script src="qr-tools.js?v=20261204a"></script>
-<script src="site-tools.js?v=20261204a"></script>
+<script src="qr-tools.js?v=20261205a"></script>
+<script src="site-tools.js?v=20261205a"></script>
 <script src="site-notice.js?v=20261130a"></script>
-<script src="i18n-data.js?v=20261204b"></script>
+<script src="i18n-data.js?v=20261205c"></script>
 <script src="i18n-pages.js?v=20261205a"></script>
 <script src="i18n-places.js?v=20261201b"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>
-<script src="i18n.js?v=20261127a"></script>
+<script src="i18n.js?v=20261205a"></script>
 </body>
 </html>

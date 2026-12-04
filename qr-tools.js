@@ -304,9 +304,9 @@
     back = document.createElement("div");
     back.className = "qrback";
     back.innerHTML =
-      '<div class="qrmodal" role="dialog" aria-modal="true" aria-label="QR 만들기">' +
+      '<div class="qrmodal" role="dialog" aria-modal="true" aria-label="매장용 QR 만들기">' +
         '<div class="qrhead">' +
-          "<div><h2>QR 만들기</h2><p>" + esc(title) + "</p></div>" +
+          "<div><h2>매장용 QR 만들기</h2><p>" + esc(title) + "</p></div>" +
           '<button type="button" class="qrx" data-qr-close aria-label="닫기">✕</button>' +
         "</div>" +
         '<div class="qrbody">' +
@@ -320,7 +320,7 @@
           '<p class="qrurl"><code>' + esc(url) + "</code></p>" +
           '<a class="qrbtn-custom" data-qr-custom href="' + esc(studioUrl(url, String(title).replace(/\s*·\s*/g, " ").trim(), readCafe())) + '">' +
             '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 4.1 4.6.5-3.4 3.1.9 4.5L12 13.6 8 15.7l.9-4.5L5.5 8.1l4.6-.5z"/></svg>' +
-            "로고·색상으로 꾸민 커스텀 QR 만들기" +
+            "로고·색상 넣어 이 농장 매장용 QR 만들기" +
           "</a>" +
           '<div class="qrbtns">' +
             '<button type="button" class="qrbtn-save" data-qr-save>사진으로 저장</button>' +

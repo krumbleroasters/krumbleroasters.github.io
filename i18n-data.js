@@ -1348,6 +1348,34 @@ window.CI_I18N = (function () {
     ]
   });
 
+  /* ═════════ 2026-12-05 상단 메뉴 간소화 · 가공방식 5칩 · OCL 로고 ═════════ */
+  addPage({
+    text: {
+      "아카이브": "Archive||アーカイブ",
+      "특수·기타": "More||その他",
+      "세부": "Detail||詳細",
+      "이 농장 매장용 QR 만들기": "Shop QR for this farm||この農園の店頭QRを作る",
+      "로고·색상 넣어 이 농장 매장용 QR 만들기": "Design a shop QR with your logo & colors||ロゴと色を入れて店頭QRを作る",
+      "매장용 QR 만들기": "Shop QR maker||店頭QR作成",
+      "배너 닫기": "Close this banner||バナーを閉じる",
+      "학술자료": "Research||学術資料",
+      "핫이슈": "Hot issues||ホットイシュー",
+      "수입사 안내": "Importers||輸入業者ガイド",
+      "기본값으로": "Reset||初期値に戻す",
+      "가공방식": "Process||精製方法",
+      "산지 · 가공방식으로 좁혀 보기": "Narrow by origin or process||産地・精製方法で絞り込む"
+    },
+    html: {
+      "카페·로스터리 운영 중이신가요? 우리 매장 로고 넣은 산지 QR 무료로 만들기":
+        "Running a café or roastery? <b>Make a free origin QR with your shop logo</b>||カフェ・ロースタリーを運営中ですか？ <b>店のロゴ入り産地QRを無料で作成</b>"
+    },
+    attr: {
+      "농장 추가 요청": "Request a farm||農園の追加リクエスト",
+      "배너 닫기": "Close this banner||バナーを閉じる",
+      "특수·기타 가공방식": "More processes||その他の精製方法"
+    }
+  });
+
   merge(A, A0);
   var out = { text: T, html: H, templ: M, gloss: G, attr: A };
   return out;
