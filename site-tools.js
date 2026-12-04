@@ -305,8 +305,89 @@
     badge.hidden = false;
   }
 
+  /* ── 상단 메뉴 '아카이브 ▾' 드롭다운 ───────────────────────────────
+   * 메뉴 막대(.nav)는 좁은 화면에서 가로 스크롤이라 안쪽에 absolute 메뉴를 두면 잘립니다.
+   * 그래서 메뉴는 position:fixed로 화면에 띄우고, 버튼 위치를 재서 오른쪽 끝에 맞춥니다.
+   * 바깥 클릭 · ESC · 스크롤 · 화면 크기 변경에서 닫힙니다. */
+  var openDrop = null;
+
+  function closeDrop() {
+    if (!openDrop) return;
+    var menu = openDrop.querySelector(".navdrop-menu");
+    var btn = openDrop.querySelector(".navdrop-btn");
+    if (menu) menu.hidden = true;
+    if (btn) btn.setAttribute("aria-expanded", "false");
+    openDrop.classList.remove("open");
+    openDrop = null;
+  }
+
+  function placeDrop(drop) {
+    var btn = drop.querySelector(".navdrop-btn");
+    var menu = drop.querySelector(".navdrop-menu");
+    if (!btn || !menu) return;
+    var r = btn.getBoundingClientRect();
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var mw = Math.min(240, Math.max(190, Math.round(menu.offsetWidth || 190)));
+    var left = Math.max(12, Math.min(r.right - mw, vw - mw - 12));
+    menu.style.width = mw + "px";
+    menu.style.left = Math.round(left) + "px";
+    menu.style.right = "auto";
+    var top = r.bottom + 8;
+    var mh = menu.offsetHeight || 200;
+    if (top + mh > vh - 10) top = Math.max(10, r.top - mh - 8);
+    menu.style.top = Math.round(top) + "px";
+  }
+
+  function showDrop(drop) {
+    closeDrop();
+    var menu = drop.querySelector(".navdrop-menu");
+    var btn = drop.querySelector(".navdrop-btn");
+    if (!menu || !btn) return;
+    menu.hidden = false;
+    drop.classList.add("open");
+    btn.setAttribute("aria-expanded", "true");
+    openDrop = drop;
+    placeDrop(drop);
+    var first = menu.querySelector("a");
+    if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+  }
+
+  function initNavDrops() {
+    var drops = document.querySelectorAll("[data-navdrop]");
+    if (!drops.length) return;
+    Array.prototype.forEach.call(drops, function (drop) {
+      var btn = drop.querySelector(".navdrop-btn");
+      var menu = drop.querySelector(".navdrop-menu");
+      if (!btn || !menu) return;
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        if (openDrop === drop) closeDrop(); else showDrop(drop);
+      });
+      btn.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowDown") { e.preventDefault(); showDrop(drop); }
+      });
+      menu.addEventListener("click", function (e) {
+        if (e.target.closest("a")) closeDrop();
+      });
+      menu.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") { closeDrop(); try { btn.focus({ preventScroll: true }); } catch (err) {} }
+      });
+    });
+    document.addEventListener("click", function (e) {
+      if (openDrop && !e.target.closest("[data-navdrop]")) closeDrop();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeDrop();
+    });
+    window.addEventListener("resize", closeDrop, { passive: true });
+    window.addEventListener("orientationchange", closeDrop, { passive: true });
+    window.addEventListener("scroll", closeDrop, { passive: true });
+  }
+
   ready(function () {
     bindFromBadge();
+    initNavDrops();
     document.addEventListener("click", function (e) {
       var req = e.target.closest("[data-farmreq]");
       if (req) { e.preventDefault(); openFarmRequest(); return; }

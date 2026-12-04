@@ -22,11 +22,13 @@
 <meta property="og:url" content="https://oncoffeelog.com/qr.html" />
 <meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="site.css?v=20261205c" />
-<link rel="stylesheet" href="site-tools.css?v=20261127a" />
+<link rel="stylesheet" href="site.css?v=20261205d" />
+<link rel="stylesheet" href="site-tools.css?v=20261205a" />
 <link rel="manifest" href="manifest.webmanifest" />
-<link rel="icon" href="icon-192.png" />
-<link rel="apple-touch-icon" href="icon-192.png" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/ocl-fav-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/ocl-fav-16.png" />
+<link rel="apple-touch-icon" href="assets/ocl-touch-180.png" />
 <style>
   /* ── QR 스튜디오 ────────────────────────────────────────────────────
      시안 그대로: 크림 바탕 · 흰 카드 · 잉크 #1E1B18 · 포인트 #C85A32
@@ -48,6 +50,40 @@
   .step{margin:0 0 23px}
   .step-h{display:flex;align-items:baseline;gap:6px;margin:0 0 10px;font-size:13.5px;font-weight:800;letter-spacing:-.01em;color:#1E1B18}
   .step-h em{font-style:normal;font-weight:600;color:#94897B;font-size:11.5px;letter-spacing:0}
+
+  /* 0. 인쇄 용도별 프리셋 */
+  .presetrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .preset{
+    display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;
+    font:inherit;padding:10px 11px;border:1px solid #E0D6C7;border-radius:11px;background:#fff;
+    cursor:pointer;transition:border-color .14s,background .14s,box-shadow .14s;min-height:60px;
+  }
+  .preset b{font-size:12.5px;font-weight:800;line-height:1.3;letter-spacing:-.01em;color:#1E1B18}
+  .preset small{font-size:10.5px;font-weight:600;line-height:1.35;color:#94897B}
+  .preset:hover{border-color:#C9B9A2;background:#FDFBF6}
+  .preset[aria-pressed=true]{border-color:#C85A32;background:#FFF4EC;box-shadow:0 0 0 2px rgba(200,90,50,.12)}
+  .preset[aria-pressed=true] small{color:#A97355}
+  .presettip{margin:9px 0 0;font-size:11px;line-height:1.6;color:#6B6156;background:#F7F2E9;border-radius:8px;padding:8px 10px;word-break:keep-all}
+  .presettip[hidden]{display:none}
+  .presettip b{color:#A9542F}
+
+  /* 매장 설정 기억 안내 · 초기화 */
+  .mem{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:8px 11px;
+    background:#F3F6F2;border:1px solid #DCE6D9;border-radius:10px;font-size:11px;line-height:1.5;color:#4E6350;
+  }
+  .mem svg{flex:none;color:#6F8A72}
+  .mem .tx{min-width:0;flex:1 1 auto;word-break:keep-all}
+  .mem .tx b{color:#3C5740}
+  .memreset{
+    flex:none;font:inherit;font-size:10.5px;font-weight:800;line-height:1;color:#5A5148;
+    background:#fff;border:1px solid #D6CDBF;border-radius:999px;padding:6px 10px;cursor:pointer;
+  }
+  .memreset:hover{border-color:#C85A32;color:#A9542F}
+  @media(max-width:520px){
+    .presetrow{grid-template-columns:1fr}
+    .preset{min-height:0;padding:9px 11px}
+  }
 
   /* 1. 로고 업로드 */
   .drop{
@@ -233,27 +269,27 @@
 <body class="qrpage">
 
 <header class="topbar">
-  <a class="brand" href="./">
-    <svg class="bean" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-      <ellipse cx="12" cy="12" rx="7.4" ry="10" transform="rotate(35 12 12)" fill="#C2603C"/>
-      <path d="M7.4 16.6C10.6 14.4 11 9.6 16.6 7.4" stroke="#FBF7F0" stroke-width="1.5" stroke-linecap="round"/>
-    </svg>
+  <a class="brand" href="./" data-ci-skip>
+    <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
     <b>ONCOFFEELOG <i>·</i> 온커피로그</b>
   </a>
   <nav class="nav" aria-label="주요 메뉴">
-    <a href="./">지도</a>
-    <a href="guide.html">가이드</a>
-    <a href="farms.html" class="nav-farm">농장 아카이브</a>
-    <a href="log.html" class="nav-log">내 커피 기록</a>
-    <a href="competitions.html" class="nav-comp">커피대회</a>
-    <a href="research.html" class="nav-res">학술자료</a>
-    <a href="hotissues.html" class="nav-hot">핫이슈</a>
-    <a href="importers.html" class="nav-imp">수입사</a>
-    <a href="qr.html" aria-current="page" aria-label="QR 만들기" title="QR 만들기">QR</a>
-  </nav>
+      <a href="qr.html" class="nav-qr" aria-current="page">QR 만들기</a>
+      <a href="log.html">내 커피 기록</a>
+      <a href="farms.html">농장 아카이브</a>
+      <div class="navdrop" data-navdrop>
+        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
+        <div class="navdrop-menu" role="menu" hidden>
+          <a role="menuitem" href="guide.html">가이드</a>
+          <a role="menuitem" href="competitions.html">커피대회</a>
+          <a role="menuitem" href="research.html">학술자료</a>
+          <a role="menuitem" href="hotissues.html">핫이슈</a>
+          <a role="menuitem" href="importers.html">수입사 안내</a>
+        </div>
+      </div>
+    </nav>
   <div class="topright">
-    <button type="button" class="tbtn" data-farmreq>＋ 농장 추가 요청</button>
-    <button type="button" class="tbtn ghost" data-install>홈 화면 추가</button>
+    <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
   </div>
 </header>
 
@@ -270,6 +306,24 @@
     <!-- ── 왼쪽: 옵션 ─────────────────────────────────────────────── -->
     <section class="panel" aria-labelledby="panelTitle">
       <h2 id="panelTitle">QR 코드 커스텀</h2>
+
+      <!-- 매장 설정 기억 — 마지막에 쓴 로고·색·매장명을 이 브라우저에 저장합니다 -->
+      <div class="mem" id="memBar">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.6a8.4 8.4 0 1 0 8.4 8.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M12 7.6V12l3 1.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.4 4.2v4h-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="tx" id="memTx"><b>매장 설정을 기억합니다.</b> 마지막 로고·색·매장명은 이 브라우저에만 저장돼요.</span>
+        <button type="button" class="memreset" id="memReset" title="저장한 매장 설정을 지우고 기본값으로">기본값으로</button>
+      </div>
+
+      <!-- 0. 인쇄 용도별 프리셋 -->
+      <div class="step">
+        <h3 class="step-h"><span>0.</span> 인쇄 용도 고르기 <em>(Preset)</em></h3>
+        <div class="presetrow" id="presets" role="group" aria-label="인쇄 용도별 프리셋">
+          <button type="button" class="preset" data-preset="sticker" aria-pressed="false"><b>봉투 스티커용</b><small>2~3cm · 진한 도트</small></button>
+          <button type="button" class="preset" data-preset="tent" aria-pressed="false"><b>테이블 텐트·메뉴판용</b><small>8cm 이상 · 로고 + 캡션</small></button>
+          <button type="button" class="preset" data-preset="share" aria-pressed="false"><b>인스타·웹 공유용</b><small>정사각 PNG · 테라코타</small></button>
+        </div>
+        <p class="presettip" id="presetTip" hidden></p>
+      </div>
 
       <!-- 1. 로고 -->
       <div class="step">
@@ -384,13 +438,13 @@
       <li><b>스캔 테스트</b>인쇄하기 전에 휴대폰 카메라로 미리보기를 한 번 찍어 보세요. 스티커·봉투처럼 작게 붙일 때는 2cm 이상으로 인쇄하는 편이 안전합니다.</li>
       <li><b>로고와 오류 복원</b>로고를 넣으면 오류 복원이 Level H(30%)로 자동 전환됩니다. 로고가 클수록 가려지는 영역이 늘어나므로 25%를 넘기지 않도록 막아 두었습니다.</li>
       <li><b>투명 배경</b>투명 PNG·SVG는 크라프트지·컬러 용지에 얹을 때 씁니다. 배경이 어두운 종이라면 도트를 밝게 바꾸고 반드시 스캔을 확인하세요.</li>
-      <li><b>개인정보</b>올린 로고와 링크는 브라우저 안에서만 QR로 만들어지고, 어디에도 전송되거나 저장되지 않습니다.</li>
+      <li><b>개인정보</b>올린 로고와 링크는 브라우저 안에서만 QR로 만들어지고 어디로도 전송되지 않습니다. 마지막에 쓴 매장 설정(로고·색·매장명)은 다음 방문에 되살리도록 이 브라우저에만 저장되며, <b>기본값으로</b>를 누르면 바로 지워집니다.</li>
     </ul>
   </section>
 </main>
 
 <footer class="pagefoot">
-  <b>ONCOFFEELOG · 온커피로그</b>
+  <span class="footbrand" data-ci-skip><img src="assets/ocl-mark-64.png" width="26" height="26" alt="ONCOFFEELOG OCL 로고" /> <b>ONCOFFEELOG · 온커피로그</b></span>
   <nav aria-label="바닥글 메뉴">
     <a href="./">지도</a>
     <a href="guide.html">가이드</a>
@@ -404,6 +458,12 @@
     <a href="about.html">소개</a>
     <a href="privacy.html">개인정보처리방침</a>
   </nav>
+  <div class="footmeta">
+    <a class="ig" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener" aria-label="온커피로그 인스타그램 @oncoffeelog (새 창)">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg>
+      @oncoffeelog</a>
+    <button type="button" class="footinstall" data-install>홈 화면 추가</button>
+  </div>
   손님용 산지 지도 · 운영 크럼블로스터스(KRUMBLE ROASTERS) · 가격과 매입 정보는 싣지 않습니다.
 </footer>
 
@@ -457,6 +517,7 @@
     dot: $("dotColor"), dotHex: $("dotHex"), bg: $("bgColor"), bgHex: $("bgHex"),
     trans: $("transBtn"), transSt: $("transSt"),
     cap: $("capBtn"), capSt: $("capSt"), capText: $("capText"),
+    presets: $("presets"), presetTip: $("presetTip"), memReset: $("memReset"), memTx: $("memTx"),
     placeQ: $("placeQ"), placeList: $("placeList"),
     url: $("url"), from: $("from"), fromEx: $("fromEx"),
     preview: $("preview"), pcard: $("pcard"),
@@ -746,7 +807,7 @@
   var raf = 0;
   function schedule() {
     if (raf) return;
-    raf = requestAnimationFrame(function () { raf = 0; paint(); });
+    raf = requestAnimationFrame(function () { raf = 0; paint(); savePrefsSoon(); });
   }
 
   var lastPngDims = "";
@@ -882,7 +943,7 @@
     EL.chipName.title = state.logoName || "";
   }
   function clearLogo() {
-    state.logo = null; state.logoName = "";
+    state.logo = null; state.logoName = ""; logoData = "";
     EL.file.value = "";
     EL.chip.hidden = true;
     EL.dropCta.hidden = false;
@@ -921,13 +982,14 @@
             for (var i = 3; i < px.length; i += 4) { if (px[i] < 250) { alpha = true; break; } }
           } catch (e) { alpha = true; }
           var small = new Image();
-          small.onload = function () { state.logo = small; state.logoName = file.name || "logo"; showLogo(); schedule(); };
-          small.onerror = function () { state.logo = img; state.logoName = file.name || "logo"; showLogo(); schedule(); };
+          small.onload = function () { state.logo = small; state.logoName = file.name || "logo"; logoData = logoForStore(small); showLogo(); schedule(); };
+          small.onerror = function () { state.logo = img; state.logoName = file.name || "logo"; logoData = logoForStore(img); showLogo(); schedule(); };
           small.src = c.toDataURL(alpha ? "image/png" : "image/jpeg", 0.9);
           return;
         }
         state.logo = img;
         state.logoName = file.name || "logo";
+        logoData = logoForStore(img);
         showLogo();
         schedule();
       };
@@ -1128,8 +1190,174 @@
     schedule();
   });
 
+  /* ── 매장 설정 기억 (로고 · 스타일 · 색 · 투명 · 캡션 · 매장명) ──────
+   * 마지막으로 쓴 설정을 이 브라우저(localStorage)에만 저장합니다. 서버로 보내지 않습니다.
+   * 로고는 256px PNG로 줄여 담고, 저장 용량이 커지면(≈220KB 초과) 로고만 건너뜁니다. */
+  var PREF_KEY = "oncoffeelog.qr.prefs.v1";
+  var PREF_LOGO_MAX = 300000;
+  var prefsTimer = 0;
+  var logoData = "";
+
+  function prefsSnapshot() {
+    return {
+      v: 1,
+      style: state.style, dot: state.dot, bg: state.bg,
+      transparent: !!state.transparent, caption: !!state.caption,
+      captionText: state.captionText || "", logoSize: state.logoSize,
+      from: (EL.from.value || "").trim(), logo: logoData || ""
+    };
+  }
+  function savePrefs() {
+    try { localStorage.setItem(PREF_KEY, JSON.stringify(prefsSnapshot())); } catch (e) {}
+  }
+  function savePrefsSoon() {
+    clearTimeout(prefsTimer);
+    prefsTimer = setTimeout(savePrefs, 500);
+  }
+  function readPrefs() {
+    try { return JSON.parse(localStorage.getItem(PREF_KEY) || "null"); } catch (e) { return null; }
+  }
+
+  /* 화면 컨트롤을 state에 맞춥니다 (복원·프리셋·초기화가 모두 이 함수를 씁니다) */
+  function syncControls() {
+    EL.dot.value = String(state.dot).toLowerCase();
+    EL.dotHex.value = state.dot;
+    EL.bg.value = String(state.bg).toLowerCase();
+    EL.bgHex.value = state.bg;
+    EL.trans.setAttribute("aria-checked", state.transparent ? "true" : "false");
+    EL.transSt.textContent = state.transparent ? "ON" : "OFF";
+    EL.cap.setAttribute("aria-checked", state.caption ? "true" : "false");
+    EL.capSt.textContent = state.caption ? "ON" : "OFF";
+    EL.capText.disabled = !state.caption;
+    EL.capText.value = state.captionText || "";
+    EL.size.value = state.logoSize;
+    EL.sizeVal.textContent = state.logoSize + "%";
+    Array.prototype.forEach.call(EL.styles.querySelectorAll(".pill"), function (p) {
+      p.setAttribute("aria-pressed", p.dataset.style === state.style ? "true" : "false");
+    });
+  }
+
+  function restoreLogo(dataUrl, name) {
+    if (!dataUrl) return;
+    var img = new Image();
+    img.onload = function () {
+      state.logo = img;
+      state.logoName = name || "logo";
+      logoData = dataUrl;
+      showLogo();
+      schedule();
+    };
+    img.src = dataUrl;
+  }
+
+  function logoForStore(img) {
+    try {
+      var mw = img.naturalWidth || img.width, mh = img.naturalHeight || img.height;
+      if (!mw || !mh) return "";
+      var k = Math.min(1, 256 / Math.max(mw, mh));
+      var c = document.createElement("canvas");
+      c.width = Math.max(1, Math.round(mw * k));
+      c.height = Math.max(1, Math.round(mh * k));
+      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      var d = c.toDataURL("image/png");
+      return d.length <= PREF_LOGO_MAX ? d : "";
+    } catch (e) { return ""; }
+  }
+
+  function applyPrefs(p) {
+    if (!p || typeof p !== "object") return;
+    if (STYLES[p.style]) state.style = p.style;
+    state.dot = normHex(p.dot, state.dot);
+    state.bg = normHex(p.bg, state.bg);
+    state.transparent = !!p.transparent;
+    state.caption = p.caption !== false;
+    state.captionText = String(p.captionText || "").slice(0, 48);
+    state.captionTouched = !!state.captionText;
+    state.logoSize = Math.max(10, Math.min(25, parseInt(p.logoSize, 10) || 15));
+    if (p.from) {
+      EL.from.value = String(p.from).slice(0, 40);
+      EL.fromEx.textContent = EL.from.value;
+    }
+    if (p.logo) restoreLogo(p.logo, "logo.png");
+  }
+
+  /* ── 인쇄 용도별 프리셋 ──────────────────────────────────────────── */
+  var PRESETS = {
+    sticker: {
+      style: "classic", dot: "#1E1B18", bg: "#FFFFFF", transparent: false, caption: true, logoSize: 12,
+      tip: "<b>봉투 스티커</b> — QR 한 변 2.5~3cm 이상, 둘레에 2mm 여백을 남기세요. 잉크 번짐이 적은 라벨지가 잘 읽힙니다."
+    },
+    tent: {
+      style: "eye", dot: "#2F4636", bg: "#FBF7F0", transparent: false, caption: true, logoSize: 18,
+      tip: "<b>테이블 텐트·메뉴판</b> — 한 변 8cm 이상으로 크게 인쇄하세요. 캡션에 산지·농장 이름을 넣으면 손님이 바로 알아봅니다."
+    },
+    share: {
+      style: "dots", dot: "#C85A32", bg: "#FFFFFF", transparent: false, caption: true, logoSize: 15,
+      tip: "<b>인스타·웹 공유</b> — 정사각 PNG(1,600px)로 저장해 스토리·게시물에 올리세요. 화면에서는 둥근 점이 부드럽게 보입니다."
+    }
+  };
+  function markPreset(key) {
+    Array.prototype.forEach.call(EL.presets.querySelectorAll("[data-preset]"), function (b) {
+      b.setAttribute("aria-pressed", b.dataset.preset === key ? "true" : "false");
+    });
+  }
+  function usePreset(key) {
+    var p = PRESETS[key];
+    if (!p) return;
+    state.style = p.style;
+    state.dot = p.dot;
+    state.bg = p.bg;
+    state.transparent = p.transparent;
+    state.caption = p.caption;
+    state.logoSize = p.logoSize;
+    syncControls();
+    EL.presetTip.hidden = false;
+    EL.presetTip.innerHTML = p.tip;
+    markPreset(key);
+    schedule();
+  }
+  EL.presets.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-preset]");
+    if (!b) return;
+    /* 같은 프리셋을 다시 누르면 해제하고 안내만 접습니다 */
+    if (b.getAttribute("aria-pressed") === "true") {
+      markPreset("");
+      EL.presetTip.hidden = true;
+      return;
+    }
+    usePreset(b.dataset.preset);
+    try { window.gtag && window.gtag("event", "qr_studio_preset", { preset: b.dataset.preset }); } catch (err) {}
+  });
+
+  /* ── 기본값으로 되돌리기 ─────────────────────────────────────────── */
+  function resetAll() {
+    try { localStorage.removeItem(PREF_KEY); } catch (e) {}
+    logoData = "";
+    state.style = "dots"; state.dot = "#1E1B18"; state.bg = "#FFFFFF";
+    state.transparent = false; state.caption = true; state.captionText = ""; state.captionTouched = false;
+    state.logoSize = 15; state.label = ""; state.url = SITE; state.from = "";
+    EL.url.value = SITE;
+    EL.placeQ.value = "";
+    EL.from.value = "";
+    EL.fromEx.textContent = "크럼블로스터스";
+    EL.capText.value = "";
+    clearLogo();
+    markPreset("");
+    EL.presetTip.hidden = true;
+    syncControls();
+    schedule();
+    if (EL.memTx) EL.memTx.innerHTML = "<b>기본값으로 되돌렸습니다.</b> 저장해 둔 매장 설정을 지웠어요.";
+    setTimeout(function () {
+      if (EL.memTx) EL.memTx.innerHTML = "<b>매장 설정을 기억합니다.</b> 마지막 로고·색·매장명은 이 브라우저에만 저장돼요.";
+    }, 3200);
+  }
+  if (EL.memReset) EL.memReset.addEventListener("click", resetAll);
+
   /* ── 시작 ──────────────────────────────────────────────────────── */
   function init() {
+    /* 지난번 매장 설정을 먼저 되살립니다. 주소(?url=·?label=·?from=)로 들어온 값이 있으면 그 값이 이깁니다. */
+    applyPrefs(readPrefs());
+
     var sp = new URLSearchParams(location.search);
     var qUrl = (sp.get("url") || "").trim();
     var qLabel = (sp.get("label") || "").trim();
@@ -1185,8 +1413,7 @@
       } catch (e) {}
     }
 
-    EL.size.value = state.logoSize;
-    EL.sizeVal.textContent = state.logoSize + "%";
+    syncControls();
     paint();
 
     if (document.fonts && document.fonts.ready) {
@@ -1197,7 +1424,7 @@
   init();
 })();
 </script>
-<script src="site-tools.js?v=20261204a"></script>
+<script src="site-tools.js?v=20261205a"></script>
 <script src="site-notice.js?v=20261130a"></script>
 </body>
 </html>
