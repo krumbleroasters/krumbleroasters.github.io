@@ -242,6 +242,14 @@
     return (cafe ? fileSafe(cafe) + "-qr-" : "oncoffeelog-qr-") + fileSafe(name) + ".png";
   }
 
+  /* 커스텀 QR 스튜디오(qr.html)로 넘길 주소 — 대상 링크·산지/농장 이름·매장명을 함께 넘깁니다 */
+  function studioUrl(url, label, cafe) {
+    var q = "qr.html?url=" + encodeURIComponent(url) + "&label=" + encodeURIComponent(label || "");
+    var c = cleanCafe(cafe);
+    if (c) q += "&from=" + encodeURIComponent(c);
+    return q;
+  }
+
   function makeQR(text) {
     if (typeof qrcode !== "function") throw new Error("QR 라이브러리를 불러오지 못했습니다.");
     var qr = qrcode(0, "M");
@@ -310,6 +318,10 @@
           '<div class="qrprev"><img alt="QR 카드 미리보기" decoding="async"></div>' +
           '<p class="qrlong">휴대폰에서는 이 사진을 길게 눌러 저장할 수도 있어요.</p>' +
           '<p class="qrurl"><code>' + esc(url) + "</code></p>" +
+          '<a class="qrbtn-custom" data-qr-custom href="' + esc(studioUrl(url, String(title).replace(/\s*·\s*/g, " ").trim(), readCafe())) + '">' +
+            '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 4.1 4.6.5-3.4 3.1.9 4.5L12 13.6 8 15.7l.9-4.5L5.5 8.1l4.6-.5z"/></svg>' +
+            "로고·색상으로 꾸민 커스텀 QR 만들기" +
+          "</a>" +
           '<div class="qrbtns">' +
             '<button type="button" class="qrbtn-save" data-qr-save>사진으로 저장</button>' +
             '<button type="button" class="qrbtn-copy" data-qr-copy>링크 복사</button>' +
@@ -327,6 +339,12 @@
     var img = back.querySelector(".qrprev img");
     var input = back.querySelector(".qrfield-in");
     var saveBtn = back.querySelector("[data-qr-save]");
+    var customLink = back.querySelector("[data-qr-custom]");
+    var customLabel = String(title).replace(/\s*·\s*/g, " ").trim();
+    function syncCustom() {
+      if (customLink) customLink.href = studioUrl(url, customLabel, card.cafe);
+    }
+    syncCustom();
     if (input) input.value = card.cafe;
 
     /* 미리보기: 저장할 이미지와 같은 고해상도 PNG를 <img>로 보여 줍니다.
@@ -377,6 +395,7 @@
         var v = cleanCafe(input.value);
         card.cafe = v;
         writeCafe(v);
+        syncCustom();
         queuePaint();
       });
       input.addEventListener("change", function () {
@@ -384,6 +403,7 @@
         if (input.value !== v) input.value = v;
         card.cafe = v;
         writeCafe(v);
+        syncCustom();
         queuePaint();
       });
     }

@@ -291,7 +291,22 @@
     else fn();
   }
 
+  /* ?from=매장명 — QR을 찍고 들어온 손님에게 어느 매장이 소개한 농장인지 알려 줍니다.
+     주소의 값을 그대로 쓰지 않고 textContent로만 넣습니다(XSS 방지). */
+  function bindFromBadge() {
+    var badge = document.getElementById("fromBadge");
+    if (!badge) return;
+    var name = "";
+    try { name = new URLSearchParams(location.search).get("from") || ""; } catch (e) { name = ""; }
+    name = String(name).replace(/\s+/g, " ").trim().slice(0, 40);
+    if (!name) return;
+    var slot = badge.querySelector("[data-from-name]");
+    if (slot) slot.textContent = name;
+    badge.hidden = false;
+  }
+
   ready(function () {
+    bindFromBadge();
     document.addEventListener("click", function (e) {
       var req = e.target.closest("[data-farmreq]");
       if (req) { e.preventDefault(); openFarmRequest(); return; }

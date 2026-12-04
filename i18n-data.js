@@ -22,6 +22,7 @@ window.CI_I18N = (function () {
     "목록으로": "Back to list||一覧へ",
     "처음으로": "Start over||最初へ",
     "카탈로그 미수록": "Not in the catalog||カタログ未収録",
+    "에서 소개하는 농장입니다": " introduces this farm.|| が紹介する農園です。",
     "지도": "Map||地図",
     "가이드": "Guide||ガイド",
     "커피대회": "Competitions||大会",
