@@ -228,6 +228,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
   /* ---------- 비교 표 · 기준 ---------- */
   .cmp th:first-child,.cmp td:first-child{width:92px}
+  .cmpwrap{position:relative}
+  .swipehint{display:none;margin:8px 2px 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
   .cmp th{font-family:var(--mono);font-size:10px;letter-spacing:.06em}
   .cmp td b{font-weight:800;color:var(--ink)}
   .cmp .c1{color:var(--i1)} .cmp .c2{color:var(--i2)} .cmp .c3{color:var(--i3)}
@@ -266,6 +268,12 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .issue td:first-child{width:74px;font-size:12px}
     .issue table{font-size:12.5px}
     .issue th,.issue td{padding:8px 9px}
+    /* 비교표는 폭이 모자라므로 첫 열을 붙여 두고 옆으로 밀어 봅니다 */
+    .cmpwrap .cmp th:first-child,.cmpwrap .cmp td:first-child{
+      position:sticky;left:0;z-index:1;background:var(--paper);box-shadow:1px 0 0 var(--line);
+    }
+    .cmpwrap .cmp th:first-child{background:#FCF8F1}
+    .swipehint{display:block}
   }
   @media (max-width:400px){
     .dcard h3{font-size:18.5px}
@@ -641,7 +649,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   <section id="compare">
     <h2><span class="n">3</span> 한눈에 비교</h2>
     <p class="sub">셋 다 “더 굵게 갈고, 물을 더 많이” 쪽으로 움직였습니다. 다만 걸리는 시간은 3분 30초, 15초, 10분으로 제각각이고, 그렇게 하는 이유도 정반대에 가깝습니다.</p>
-    <div class="tablewrap">
+    <div class="tablewrap cmpwrap">
       <table class="cmp">
         <thead>
           <tr><th>항목</th><th class="c1">① 10-Pours V60</th><th class="c2">② 90g SOUP</th><th class="c3">③ 카우보이 커피</th></tr>
@@ -657,6 +665,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         </tbody>
       </table>
     </div>
+    <p class="swipehint">표는 옆으로 밀어 볼 수 있습니다. 첫 열은 그대로 붙어 있습니다.</p>
   </section>
 
   <section id="how">
