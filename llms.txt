@@ -10,6 +10,7 @@
 - [농장 아카이브](https://oncoffeelog.com/farms.html): 농장별 연혁·수상·좌표 근거.
 - [커피대회 일정](https://oncoffeelog.com/competitions.html): 국내 커피대회 일정과 접수 기간.
 - [커피 학술자료](https://oncoffeelog.com/research.html): 논문 190편 정리. 2022~2026 최신 논문 최신순 배치, 로스팅 4단계 분류, 한국어 요약.
+- [핫이슈](https://oncoffeelog.com/hotissues.html): 최근 30일 레딧·유튜브·웹·인스타그램 반응으로 고른 커피 추출 이야기 3건. 10-Pours V60, 90g SOUP 에스프레소, 카우보이 커피를 카드뉴스·레시피 표·원문 출처와 함께 정리.
 - [국내 생두 수입사 안내](https://oncoffeelog.com/importers.html): 생두를 살 수 있는 국내 수입사·유통사·온라인몰 91곳. 산지·지역·온라인 판매 여부 필터.
 - [내 커피 기록](https://oncoffeelog.com/log.html): 개인 커피 기록.
 
