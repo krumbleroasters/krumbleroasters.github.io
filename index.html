@@ -59,7 +59,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     --r:18px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{margin:0;padding:0;height:100%}
+  html,body{margin:0;padding:0;height:auto;min-height:100%}
   html.pm-lock,html.pm-lock body{overflow:hidden}
   body{
     background:var(--cream);
@@ -67,12 +67,12 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
     font-size:15px;line-height:1.5;
     -webkit-font-smoothing:antialiased;
-    overflow:hidden;
+    overflow-x:hidden;overflow-y:auto;
   }
   button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
   input{font-family:inherit}
 
-  .app{display:flex;flex-direction:column;height:100dvh}
+  .app{display:flex;flex-direction:column;min-height:100dvh}
 
   /* ---------- header ---------- */
   .head{padding:18px 18px 12px;flex:none;background:var(--cream);position:relative;z-index:5}
@@ -411,7 +411,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .leaflet-tile-pane{filter:sepia(.12) saturate(.9) brightness(1.02)}
   .leaflet-control-attribution{font-size:9.5px!important;background:rgba(251,247,240,.86)!important;color:#6B6259!important}
   .leaflet-control-attribution a{color:#6B6259!important}
-  .leaflet-control-zoom{border:0!important;box-shadow:var(--shadow)!important;margin:10px 10px 0 0!important}
+  .leaflet-control-zoom{border:0!important;box-shadow:var(--shadow)!important;margin:0 12px 24px 0!important}
   .leaflet-control-zoom a{background:#fff!important;color:var(--ink)!important;border-color:var(--line)!important;width:30px!important;height:30px!important;line-height:28px!important;font-size:16px!important}
 
   .pin{
@@ -866,8 +866,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .chips{padding:9px 16px}
     .topstack > .chips{padding:9px 0}
     .chip{height:30px;padding:0 11px;font-size:12px}
-    .mapwrap{height:40dvh;min-height:240px}
-    .app.has-sel .mapwrap{height:30dvh;transition:height .3s ease}
+    .hero{height:78dvh;min-height:430px}
+    .app.has-sel .hero{height:46dvh;min-height:330px}
     .sheet{flex:none;height:auto;overflow:visible;overscroll-behavior:auto;padding:12px 16px 36px}
   }
 
@@ -875,11 +875,9 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   @media(min-width:600px) and (max-width:899px){
     html,body{height:auto;min-height:100%}
     body{overflow-x:hidden;overflow-y:auto}
-    .app{display:block;width:58%;height:auto;min-height:100dvh}
-    .mapwrap{
-      position:fixed;top:0;right:0;width:42%;height:100dvh;
-      border-left:1px solid var(--line);
-    }
+    .app{display:block;width:auto;height:auto;min-height:100dvh}
+    .hero{height:min(72dvh,560px);min-height:360px}
+    .app.has-sel .hero{height:min(48dvh,360px);min-height:290px}
     .head{padding:16px 16px 10px}
     .brand-txt{font-size:11px;letter-spacing:.18em}
     .mainnav{margin-top:7px}
@@ -899,14 +897,9 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   @media(min-width:900px){
     html,body{height:auto;min-height:100%}
     body{overflow-x:hidden;overflow-y:auto}
-    .app{display:block;width:470px;height:auto;min-height:100dvh}
-    .head{padding:26px 26px 14px}
-    .chips{padding:14px 26px 14px}
-    .sheet{height:auto;overflow:visible;overscroll-behavior:auto;padding:16px 26px 40px;background:var(--cream)}
-    .mapwrap{
-      position:fixed;top:0;right:0;left:470px;
-      height:100dvh;border-left:1px solid var(--line);
-    }
+    .app{display:block;width:auto;height:auto;min-height:100dvh}
+    .hero{height:85dvh;min-height:520px;max-height:1040px}
+    .app.has-sel .hero{height:58vh;min-height:400px}
     .lede{font-size:25px}
     .card{padding:20px}
     .c-name{font-size:22px}
@@ -916,31 +909,126 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     .stat dd{font-size:12.5px}
   }
 
-  /* ---------- 검색 중심 모드 ----------
-     초기 화면과 검색 결과 목록에서는 위에서 아래로
-     검색창 → 결과 목록 → 카테고리(산지·가공) → 지도 순으로 놓습니다.
-     산지·농장을 하나 고르면(has-sel) 예전처럼 카드+지도 화면으로 돌아갑니다. */
-  .app.mode-browse{display:flex;flex-direction:column;height:auto;min-height:100dvh}
-  /* 순서: 검색·배너 → 산지 칩 → 가공방식 5칩 → 결과 → 지도 (2026-12-05 개편) */
-  .app.mode-browse .head{order:0}
-  .app.mode-browse .flt-label{order:1}
-  .app.mode-browse > .topstack{order:2}
-  .app.mode-browse #procFilter{order:3}
-  .app.mode-browse #procDetail{order:4}
-  .app.mode-browse .sheet{order:5;flex:none;height:auto;overflow:visible;overscroll-behavior:auto;padding:12px 16px 4px}
-  .app.mode-browse .map-label{order:6}
-  .app.mode-browse .mapwrap{order:7;position:relative;inset:auto;width:auto;height:46dvh;min-height:300px;max-height:600px;border:0;border-top:1px solid var(--line)}
-  .flt-label,.map-label{display:none}
-  .app.mode-browse .flt-label,.app.mode-browse .map-label{
-    display:block;margin:0;padding:15px 16px 6px;font-size:10.5px;font-weight:800;
-    letter-spacing:.14em;color:#9A8F80;
+  /* ---------- 풀스크린 지도 첫 화면 (2026-12-05 개편) ----------
+     첫 화면은 세계 지도가 화면을 채우고, 그 위에 검색창과 가공방식 5칩이 떠 있습니다.
+     QR 배너·첫 방문 안내·산지 칩·카탈로그 목록은 지도 아래로 내려 문서 스크롤로 봅니다. */
+  .app,.app.mode-browse{display:flex;flex-direction:column;height:auto;min-height:100dvh}
+  .head{order:0}
+  .hero{order:1}
+  .browse{order:2}
+
+  /* 상단 헤더 — 데스크톱은 한 줄, 좁은 화면은 로고·언어 / 메뉴 두 줄 */
+  .head{
+    padding:12px 16px;flex:none;background:rgba(251,247,240,.96);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    position:relative;z-index:30;border-bottom:1px solid var(--line);
   }
-  /* 필터 이름표는 5칩과 같은 520px 기둥에 맞춥니다 */
-  .app.mode-browse .flt-label{width:100%;max-width:520px;margin-left:auto;margin-right:auto}
-  .app.mode-browse .topstack > .chips{padding:0 0 11px}
-  .app.mode-browse .pfilter{padding:0 0 11px}
-  .app.mode-browse > .topstack{padding:0 var(--stack-pad)}
-  .app.mode-browse .pagefoot{order:8;margin:14px 16px 22px}
+  .headtop{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+  .headtop .mainnav{margin:0 0 0 auto}
+  .headtop .topright{margin:0}
+  @media(max-width:599px){
+    .head{padding:9px 14px 7px}
+    .headtop{gap:6px 10px}
+    .headtop .mainnav{order:3;width:100%;margin:6px 0 0;padding-bottom:1px;overflow-x:auto;overflow-y:hidden}
+    .headtop .topright{order:2;margin-left:auto}
+  }
+  @media(min-width:600px) and (max-width:899px){
+    .head{padding:10px 16px}
+    .headtop{gap:12px;flex-wrap:nowrap}
+    .headtop .mainnav{margin-left:auto;overflow:visible}
+    .mainnav a{font-size:12px;padding:5px 7px}
+    .mainnav a.nav-qr{font-size:12.5px;padding:6px 11px;margin-right:3px}
+    .navdrop-btn{font-size:12px;padding:5px 7px}
+    .headtop .topright .tbtn-t{display:none}
+    .brand-txt{font-size:10.6px;letter-spacing:.14em}
+  }
+  @media(min-width:900px){
+    .head{padding:13px 26px}
+    .headtop{gap:24px;flex-wrap:nowrap}
+    .brand-txt{font-size:12px;letter-spacing:.2em}
+  }
+
+  /* 첫 화면 지도 — 화면을 꽉 채웁니다 (데스크톱 85vh · 폴드 72 · 모바일 78) */
+  .hero{position:relative;flex:none;background:var(--cream-2);z-index:5}
+  .hero > .mapwrap{
+    position:absolute;inset:0;width:auto;height:auto;min-height:0;max-height:none;
+    border:0;border-radius:0;z-index:1;
+  }
+  .hero .map-hint{bottom:14px}
+  @media(max-width:899px){.hero .map-hint{bottom:26px}}
+
+  /* 지도 위에 떠 있는 검색창·가공방식 5칩 */
+  .herofloat{
+    position:absolute;left:0;right:0;top:12px;z-index:520;
+    display:flex;flex-direction:column;align-items:center;gap:9px;
+    padding:0 12px;pointer-events:none;
+  }
+  .herofloat > *{pointer-events:auto}
+  .herofloat .search{width:100%;max-width:540px;margin:0}
+  .herofloat .pfilter{width:100%;max-width:540px;padding:0;flex:none;pointer-events:none}
+  .herofloat .pfilter .pmenu{pointer-events:auto}
+  .herofloat .pfilter .chips{padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:auto}
+  .herofloat .chips.detail{padding:0;background:none;gap:5px}
+  .herofloat .pchip{
+    background:rgba(255,253,248,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    border-color:rgba(226,221,213,.95);box-shadow:0 6px 16px -11px rgba(34,30,26,.6);
+  }
+  .herofloat .pchip:hover{border-color:#CBBFAE}
+  .herofloat .pchip.on{
+    background:#1E1B18;border-color:#1E1B18;box-shadow:0 8px 18px -10px rgba(30,27,24,.85);
+  }
+  .herofloat .search-box{
+    height:48px;background:rgba(255,253,248,.97);
+    -webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);
+    box-shadow:0 20px 44px -26px rgba(34,30,26,.7),0 2px 10px -5px rgba(34,30,26,.16),inset 0 1px 0 rgba(255,255,255,.85);
+  }
+  /* 오른쪽 카메라 알약은 제미나이 목업처럼 짙은 잉크색 원으로, 입력하기 전에는 이것만 둡니다 */
+  .herofloat .search-box .cam{
+    background:var(--ink);border-color:var(--ink);
+    box-shadow:0 6px 16px -9px rgba(34,30,26,.95);
+  }
+  .herofloat .search-box .cam:hover{background:#0E0C0A;border-color:#0E0C0A;box-shadow:0 0 0 4px rgba(34,30,26,.10)}
+  .herofloat .sugg{top:54px}
+  .search .go{display:none}
+  .search.has-q .go{display:inline-flex;align-items:center;height:34px;padding:0 13px;font-size:12px}
+  @media(min-width:600px){
+    .herofloat{top:16px;gap:10px}
+    .herofloat .search-box{height:52px}
+    .herofloat .sugg{top:58px}
+    .herofloat .pchip{height:32px;font-size:12.5px}
+  }
+  @media(min-width:900px){
+    .herofloat{top:clamp(20px,13vh,150px);gap:12px;padding:0 20px}
+    .herofloat .pchip{height:34px;padding:0 14px;font-size:13px}
+    .herofloat .search-box{height:56px;padding:0 8px 0 18px}
+    .herofloat #q{font-size:16px}
+  }
+
+  /* 지도 아래 본문 — 배너·산지 칩·카탈로그 목록 */
+  .browse{
+    position:relative;z-index:1;background:var(--cream);
+    width:100%;max-width:1000px;margin:0 auto;padding:20px 16px 0;
+  }
+  @media(min-width:600px){.browse{padding:24px 22px 0}}
+  .browse > .topstack{max-width:none;padding:0}
+  .browse .lede{margin:0 0 15px;font-size:20px;line-height:1.28}
+  .browse .lede small{margin-top:5px;font-size:12px;line-height:1.5}
+  @media(min-width:900px){.browse .lede{font-size:24px;margin-bottom:18px}}
+  .browse .onboard{margin:0 0 10px}
+  .browse .qrband{margin:0 0 6px}
+  .browse .flt-label{
+    display:block;width:auto;max-width:none;margin:0;padding:20px 0 8px;
+    font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#9A8F80;
+  }
+  .browse .topstack > .chips{padding:0 0 14px}
+  .browse .sheet{
+    flex:none;height:auto;overflow:visible;overscroll-behavior:auto;
+    padding:2px 0 4px;background:transparent;
+  }
+  .browse .sheet > .card{max-width:760px}
+  .browse .pagefoot{margin:22px 0 26px}
+  @media(max-width:599px){.browse .pagefoot{padding-bottom:64px}}
+  .map-label{display:none}
   .app.has-sel .pagefoot{display:none}
   .app.mode-browse .sheet > .results:first-child{padding-top:2px}
   /* 상세 카드 위의 '목록으로 / 처음으로' */
@@ -952,15 +1040,6 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   }
   .backnav button:hover{border-color:var(--terra-soft);color:var(--terra)}
   .backnav button i{font-style:normal;color:var(--terra);font-weight:800}
-  @media(min-width:600px){
-    .app.mode-browse{width:min(100%,920px);margin:0 auto;padding:0 22px 34px}
-    .app.mode-browse .head{padding:30px 0 8px}
-    .app.mode-browse .sheet{padding:16px 0 4px}
-    .app.mode-browse .flt-label,.app.mode-browse .map-label{padding:18px 0 7px}
-    .app.mode-browse .pagefoot{margin:16px 0 4px}
-    .app.mode-browse .mapwrap{border:1px solid var(--line);border-radius:16px;height:min(58vh,560px);min-height:360px}
-    .app.mode-browse .sheet > .card{max-width:720px;margin-left:auto;margin-right:auto}
-  }
   @media(min-width:820px){
     .app.mode-browse .results{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}
     .app.mode-browse .results > .res{margin-bottom:0}
@@ -1062,7 +1141,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   /* ---------- ① 미니멀 라이트 베이스맵 ----------
      세피아 톤을 걷어내고 채도·대비를 낮춰 핀 색만 도드라지게. 아래 크림색이 비쳐
      지도 전체가 종이 빛을 띱니다. */
-  .leaflet-tile-pane{filter:saturate(.35) brightness(1.05) contrast(.94);opacity:.94}
+  .leaflet-tile-pane{filter:sepia(.42) saturate(.62) brightness(1.04) contrast(.93);opacity:.96}
   .leaflet-container{background:#F6F2EA}
 
   /* ---------- ③ 농장 상세 — 핵심 스펙 뱃지 + 내 커피 로그 버튼 ---------- */
@@ -1147,64 +1226,71 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 </head>
 <body>
 <div class="app mode-browse" id="app">
-  <header class="head">
+  <header class="head" id="sitehead">
     <div class="headtop">
       <button type="button" class="brand" id="brandHome" data-ci-skip aria-label="처음 화면으로" title="처음 화면으로">
         <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
         <span class="brand-txt">ONCOFFEELOG <span>·</span> 온커피로그</span>
       </button>
+      <nav class="mainnav" aria-label="주요 메뉴">
+        <a href="qr.html" class="nav-qr">QR 만들기</a>
+        <a href="log.html">내 커피 기록</a>
+        <a href="farms.html">농장 아카이브</a>
+        <div class="navdrop" data-navdrop>
+          <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
+          <div class="navdrop-menu" role="menu" hidden>
+            <a role="menuitem" href="guide.html">가이드</a>
+            <a role="menuitem" href="competitions.html">커피대회</a>
+            <a role="menuitem" href="research.html">학술자료</a>
+            <a role="menuitem" href="hotissues.html">핫이슈</a>
+            <a role="menuitem" href="importers.html">수입사 안내</a>
+          </div>
+        </div>
+      </nav>
       <div class="topright">
         <span class="ci-langslot" data-cilang></span>
         <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
       </div>
     </div>
-    <nav class="mainnav" aria-label="주요 메뉴">
-      <a href="qr.html" class="nav-qr">QR 만들기</a>
-      <a href="log.html">내 커피 기록</a>
-      <a href="farms.html">농장 아카이브</a>
-      <div class="navdrop" data-navdrop>
-        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
-        <div class="navdrop-menu" role="menu" hidden>
-          <a role="menuitem" href="guide.html">가이드</a>
-          <a role="menuitem" href="competitions.html">커피대회</a>
-          <a role="menuitem" href="research.html">학술자료</a>
-          <a role="menuitem" href="hotissues.html">핫이슈</a>
-          <a role="menuitem" href="importers.html">수입사 안내</a>
-        </div>
-      </div>
-    </nav>
-    <p class="lede">한 잔이 시작된 곳<em>.</em>
-      <small id="ledeSub">마시거나 사 간 원두의 산지·농장을 지도에서 만나보세요.</small>
-    </p>
 
     <div class="frombadge" id="fromBadge" hidden>
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="12" rx="7.4" ry="10" transform="rotate(35 12 12)" fill="#C2603C"/><path d="M7.4 16.6C10.6 14.4 11 9.6 16.6 7.4" stroke="#FBF7F0" stroke-width="1.6" stroke-linecap="round"/></svg>
       <span><b data-from-name></b><span>에서 소개하는 농장입니다</span></span>
     </div>
+  </header>
 
-    <div class="topstack">
-    <form class="search" id="searchForm" autocomplete="off">
-      <div class="search-box">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        <input id="q" type="search" enterkeyhint="search" placeholder="원두·산지·농장·컵노트 검색" aria-label="커피 검색" />
-        <button class="cam" type="button" id="camBtn" aria-label="사진으로 검색" aria-haspopup="dialog" aria-expanded="false" title="사진으로 검색">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg>
-        </button>
-        <button class="go" type="submit">검색</button>
+  <!-- 첫 화면 — 세계 지도가 화면을 채우고, 검색창과 가공방식 5칩이 그 위에 떠 있습니다 -->
+  <section class="hero" id="hero" aria-label="커피 산지 지도">
+    <div class="mapwrap">
+      <div id="map" aria-label="커피 산지 지도"></div>
+      <div class="map-hint" id="mapHint">
+        <b>핀</b>을 눌러 산지를, 검색으로 원두를 찾아보세요
       </div>
-      <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
-    </form>
+    </div>
+    <div class="herofloat">
+      <form class="search" id="searchForm" autocomplete="off">
+        <div class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" enterkeyhint="search" placeholder="원두·산지·농장·컵노트 검색" aria-label="커피 검색" />
+          <button class="cam" type="button" id="camBtn" aria-label="사진으로 검색" aria-haspopup="dialog" aria-expanded="false" title="사진으로 검색">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg>
+          </button>
+          <button class="go" type="submit">검색</button>
+        </div>
+        <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
+      </form>
+      <div class="pfilter" id="procFilter" hidden>
+        <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터"></div>
+        <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
+      </div>
+      <div class="chips detail" id="procDetail" role="tablist" aria-label="세부 가공방식" hidden></div>
+    </div>
+  </section>
 
-    <!-- 사장님·로스터리 1줄 진입 배너 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
-    <div class="qrband" id="qrBand">
-      <a class="qrband-in" href="qr.html">
-        <span class="ic" aria-hidden="true">☕</span>
-        <span class="tx">카페·로스터리 운영 중이신가요? <b>우리 매장 로고 넣은 산지 QR</b> 무료로 만들기</span>
-        <span class="arw" aria-hidden="true">→</span>
-      </a>
-      <button type="button" class="x" id="qrBandX" aria-label="배너 닫기" title="배너 닫기">✕</button>
-    </div>
-    </div>
+  <div class="browse" id="browse">
+    <p class="lede">한 잔이 시작된 곳<em>.</em>
+      <small id="ledeSub">마시거나 사 간 원두의 산지·농장을 지도에서 만나보세요.</small>
+    </p>
 
     <!-- 첫 방문 1회 안내 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
     <aside class="onboard" id="onboard" hidden aria-label="처음 오신 분께">
@@ -1222,27 +1308,25 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       </div>
       <button type="button" class="ob-x" id="obClose" aria-label="안내 닫기" title="안내 닫기">✕</button>
     </aside>
-  </header>
 
-  <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
-  <div class="topstack">
-    <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
-  </div>
-  <div class="pfilter topstack" id="procFilter" hidden>
-    <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터"></div>
-    <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
-  </div>
-  <div class="chips detail" id="procDetail" role="tablist" aria-label="세부 가공방식" hidden></div>
-
-  <p class="map-label">지도에서 보기</p>
-  <div class="mapwrap">
-    <div id="map" aria-label="커피 산지 지도"></div>
-    <div class="map-hint" id="mapHint">
-      <b>핀</b>을 눌러 산지를, 검색으로 원두를 찾아보세요
+    <!-- 사장님·로스터리 1줄 진입 배너 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
+    <div class="qrband" id="qrBand">
+      <a class="qrband-in" href="qr.html">
+        <span class="ic" aria-hidden="true">☕</span>
+        <span class="tx">카페·로스터리 운영 중이신가요? <b>우리 매장 로고 넣은 산지 QR</b> 무료로 만들기</span>
+        <span class="arw" aria-hidden="true">→</span>
+      </a>
+      <button type="button" class="x" id="qrBandX" aria-label="배너 닫기" title="배너 닫기">✕</button>
     </div>
-  </div>
 
-  <div class="foot pagefoot">
+    <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
+    <div class="topstack">
+      <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
+    </div>
+
+    <main class="sheet" id="sheet"></main>
+
+    <div class="foot pagefoot">
     <span class="footbrand" data-ci-skip><img src="assets/ocl-mark-64.png" width="24" height="24" alt="ONCOFFEELOG OCL 로고" /> <b>ONCOFFEELOG</b> · 온커피로그 · 손님용 산지 지도 · KRUMBLE ROASTERS</span><br>
     <a href="guide.html">산지 가이드</a> · <a href="farms.html">농장 아카이브</a> · <a href="log.html">내 커피 기록</a> · <a href="competitions.html">커피대회</a> · <a href="research.html">학술자료</a> · <a href="hotissues.html">핫이슈</a> · <a href="importers.html">수입사 안내</a> · <a href="qr.html">QR 만들기</a> · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a>
     <span class="footmeta">
@@ -1251,9 +1335,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         @oncoffeelog</a>
       <button type="button" class="footinstall" data-install>홈 화면 추가</button>
     </span>
-  </div>
-
-  <main class="sheet" id="sheet"></main>
+    </div>
+  </div><!-- /.browse -->
 
   <!-- 사진으로 찾기 — 좁은 화면에서 바로 찍을 수 있는 플로팅 버튼 -->
   <button type="button" class="camfab" id="camFab" aria-haspopup="dialog" aria-controls="psBack" title="사진으로 찾기">
@@ -1404,6 +1487,8 @@ const map = L.map("map", {
   minZoom: 2,
   maxZoom: 15
 }).setView([12, 20], 2);
+/* 확대·축소 단추는 지도 오른쪽 아래로 — 첫 화면 위쪽은 검색창이 쓰기 때문입니다. */
+if (map.zoomControl) map.zoomControl.setPosition("bottomright");
 
 /* design-v2-preview: 지도 타일은 채도를 낮춘 라이트 베이스맵.
    CartoDB Positron은 2026-12 현재 무료 타일에도 API 키를 요구해(타일이 'API KEY REQUIRED' 빈 그림으로 옴)
@@ -1557,7 +1642,11 @@ function fitVisible() {
   const pts = items.map((i) => [i.lat, i.lon]);
   if (!pts.length) return;
   if (pts.length === 1) { map.flyTo(pts[0], 7, { duration: .8 }); return; }
-  map.flyToBounds(pts, { padding: [34, 34], duration: .8, maxZoom: 7 });
+  /* 첫 화면에서는 검색창·가공방식 칩이 지도 위쪽을 덮으므로 그 높이만큼 비워 두고 핀을 맞춥니다. */
+  const box = $("#map");
+  const fh = ($(".herofloat")?.getBoundingClientRect().height) || 96;
+  const topPad = Math.round(Math.min((box ? box.clientHeight : 600) * 0.36, fh + 26));
+  map.flyToBounds(pts, { paddingTopLeft: [34, Math.max(30, topPad)], paddingBottomRight: [34, 44], duration: .8, maxZoom: 7 });
 }
 
 function updateHint() {
@@ -1616,6 +1705,7 @@ function renderChips() {
     state.filter = b.dataset.f;
     state.bean = null; state.place = null; state.results = null; state._back = null;
     state.query = ""; qEl.value = "";
+    /* 산지 칩은 지도 자체가 결과라서 목록으로 내려가지 않고, 지도를 그 산지에 맞춰 날려 보여 줍니다. */
     renderChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
   }));
   renderProcChips();
@@ -1811,6 +1901,7 @@ function pickProcGroup(id) {
   state.bean = null; state.place = null; state.results = null; state._back = null;
   state.query = ""; qEl.value = "";
   closeProcMenu();
+  REVEAL_NEXT = "results";
   renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
 }
 
@@ -1870,6 +1961,7 @@ function renderProcChips() {
       state.procDetail = "";
       state.bean = null; state.place = null; state.results = null; state._back = null;
       state.query = ""; qEl.value = "";
+      REVEAL_NEXT = "results";
       renderProcChips(); renderSheet(); drawPins(); fitVisible(); syncUrl();
       return;
     }
@@ -2629,23 +2721,27 @@ function renderSheet() {
   }
   sheetEl.innerHTML = html;
   sheetEl.scrollTop = 0;
+  const searchFormEl = $("#searchForm");
+  if (searchFormEl) searchFormEl.classList.toggle("has-q", !!(qEl.value || "").trim());
   const detailMode = !!(state.bean || state.place);
   appEl.classList.toggle("no-data", !state.ready || state.error);
   appEl.classList.toggle("mode-browse", !detailMode);
   appEl.classList.toggle("has-sel", detailMode);
-  // 좁은 화면(1단·폴드 2단)은 문서 전체가 스크롤되므로, 시트 위쪽이 화면 밖으로 올라가 있으면 시트 머리로 되돌립니다.
+  // 문서 전체가 스크롤되는 화면이므로, 검색·필터·선택 뒤에는 결과(카드) 머리로 자연스럽게 내려 줍니다.
   if (getComputedStyle(sheetEl).overflowY === "visible") {
+    const want = REVEAL_NEXT;
+    REVEAL_NEXT = null;
     const alignSheetTop = () => {
-      if (Date.now() < SKIP_ALIGN) return;
-      /* 검색 중심 화면에서는 결과 위에 검색창이 남도록 검색창 자리를 기준으로 맞춥니다. */
-      const anchor = appEl.classList.contains("mode-browse") ? $("#searchForm") : sheetEl;
-      if (!anchor) return;
-      const r = anchor.getBoundingClientRect();
-      if (r.top < -4) window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 10), behavior: "auto" });
+      if (Date.now() < SKIP_ALIGN || !want) return false;
+      const r = sheetEl.getBoundingClientRect();
+      window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 8), behavior: "smooth" });
+      return true;
     };
     alignSheetTop();
-    // 선택 시 지도 높이 전환(.3s)으로 시트가 위로 밀리므로 한 번 더 맞춰 줍니다.
-    setTimeout(alignSheetTop, 380);
+    // 선택하면 첫 화면 지도가 줄어들어(.3s) 시트가 위로 밀리므로 한 번 더 맞춰 줍니다.
+    if (want) {
+      setTimeout(() => { if (Date.now() >= SKIP_ALIGN) window.scrollTo({ top: Math.max(0, window.scrollY + sheetEl.getBoundingClientRect().top - 8), behavior: "auto" }); }, 420);
+    }
   }
   bindSheet();
   if (PS_ON) psMount();
@@ -2751,6 +2847,7 @@ function backNav() {
   return `<div class="backnav"><button type="button" data-back><i aria-hidden="true">←</i> <span>${toList ? "목록으로" : "처음으로"}</span></button></div>`;
 }
 let SKIP_ALIGN = 0;   // 뒤로 가기 직전에는 화면 자동 맞춤(alignSheetTop)을 잠시 멈춥니다
+let REVEAL_NEXT = null;   // 다음 renderSheet에서 결과(카드) 쪽으로 스크롤할지 — "results" | "detail"
 function goBackToList() {
   const b = state._back;
   state.bean = null; state.place = null;
@@ -2779,6 +2876,7 @@ function selectPlace(p) {
   rememberBrowse();
   state.place = p; state.bean = null; state.results = null;
   map.flyTo([p.lat, p.lon], zoomFor(p), { duration: 1.1 });
+  REVEAL_NEXT = "detail";
   drawPins(); renderSheet(); syncUrl();
 }
 
@@ -2811,6 +2909,7 @@ function selectBean(b) {
   const p = placeById.get(b.placeId);
   state.place = p || null;
   if (p) map.flyTo([p.lat, p.lon], zoomFor(p), { duration: 1.1 });
+  REVEAL_NEXT = "detail";
   drawPins(); renderSheet(); syncUrl();
 }
 
@@ -2947,10 +3046,12 @@ $("#searchForm").addEventListener("submit", (e) => {
   state.query = q; state.bean = null; state.place = null; state._back = null;
   state.results = searchBeans(q);
   sugEl.classList.remove("on");
+  REVEAL_NEXT = "results";
   renderSheet(); syncUrl();
 });
 qEl.addEventListener("input", () => {
   const q = qEl.value.trim();
+  $("#searchForm").classList.toggle("has-q", !!q);
   if (q.length < 1) { sugEl.classList.remove("on"); return; }
   if (!state.ready) return;
   suggest(q);
