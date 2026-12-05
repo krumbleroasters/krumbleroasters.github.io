@@ -106,10 +106,10 @@ window.CI_I18N = (function () {
     /* ───────── index.html ───────── */
     "온커피로그 ONCOFFEELOG": "ONCOFFEELOG||ONCOFFEELOG（オンコーヒーログ）",
     "온커피로그 ONCOFFEELOG · 커피 산지·농장 지도": "ONCOFFEELOG · Coffee Origin & Farm Map||ONCOFFEELOG · コーヒー産地・農園マップ",
-    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내에 들어온 생두 2,800여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.":
-      "ONCOFFEELOG — a coffee origin and farm map showing where the roughly 2,800 green beans sold in Korea were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国に入ってきた生豆約2,800種がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
-    "국내에 유통되는 생두 2,846종이 어디서 자랐는지 지도에서 보여줍니다.":
-      "A map of where the 2,846 green beans sold in Korea were grown.||韓国に流通する生豆2,846種がどこで育ったかを地図で示します。",
+    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.":
+      "ONCOFFEELOG — a coffee origin and farm map showing where the over 3,000 green beans traded in Korea and Japan were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国と日本に流通する生豆3,000種以上がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
+    "국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다.":
+      "A map of where the over 3,000 green beans traded in Korea and Japan were grown.||韓国と日本に流通する生豆3,000種以上がどこで育ったかを地図で示します。",
     "온커피로그": "ONCOFFEELOG||オンコーヒーログ",
     "종": " beans|| 種",
     "지도 ©": "Map ©||地図 ©",
@@ -302,8 +302,8 @@ window.CI_I18N = (function () {
     "농장 목록": "Farm list||農園一覧",
     "온커피로그 ONCOFFEELOG": "ONCOFFEELOG||ONCOFFEELOG（オンコーヒーログ）",
     "온커피로그 ONCOFFEELOG · 커피 산지·농장 지도": "ONCOFFEELOG · Coffee Origin & Farm Map||ONCOFFEELOG · コーヒー産地・農園マップ",
-    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내에 들어온 생두 2,800여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.":
-      "ONCOFFEELOG — a coffee origin and farm map showing where the roughly 2,800 green beans sold in Korea were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国に入ってきた生豆約2,800種がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
+    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.":
+      "ONCOFFEELOG — a coffee origin and farm map showing where the over 3,000 green beans traded in Korea and Japan were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国と日本に流通する生豆3,000種以上がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
     "국내에 유통되는 생두 2,846종이 어디서 자랐는지 지도에서 보여줍니다.":
       "A map of where the 2,846 green beans sold in Korea were grown.||韓国に流通する生豆2,846種がどこで育ったかを地図で示します。"
   };
@@ -324,9 +324,9 @@ window.CI_I18N = (function () {
     "국내와 일본에 유통되는 생두 {#}종이 자란 곳||{} green coffees traded in Korea and Japan grew here||韓国と日本に流通する生豆{}種が育った場所",
     "{}개국 {}곳의 산지·농장이 지도에 표시됩니다. 마시는 원두 이름을 검색하면 그 커피가 시작된 곳으로 지도가 이동합니다.||{} countries · {} origins and farms appear on the map. Search a coffee name and the map moves to where it began.||{}か国{}か所の産地・農園が地図に表示されます。飲んでいる豆の名前を検索すると、そのコーヒーが始まった場所へ地図が動きます。",
     
-    "국내에 유통되는 생두 {#}종이 어디서 자랐는지 산지·농장 지도로 보여주는 손님용 화면입니다.||A customer-facing map of where the {} green beans sold in Korea were grown.||韓国に流通する生豆{}種がどこで育ったかを、産地・農園マップで見せるお客さま向けの画面です。",
-    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내에 들어온 생두 2,800여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.||ONCOFFEELOG — a coffee origin and farm map showing where the roughly 2,800 green beans sold in Korea were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国に入ってきた生豆約2,800種がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
-    "국내에 유통되는 생두 {#}종이 어디서 자랐는지 지도에서 보여줍니다.||A map of where the {} green beans sold in Korea were grown.||韓国に流通する生豆{}種がどこで育ったかを地図で示します。",
+    "국내와 일본에 유통되는 생두 {#}종이 어디서 자랐는지 산지·농장 지도로 보여주는 손님용 화면입니다.||A customer-facing map of where the {} green beans traded in Korea and Japan were grown.||韓国と日本に流通する生豆{}種がどこで育ったかを、産地・農園マップで見せるお客さま向けの画面です。",
+    "온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다.||ONCOFFEELOG — a coffee origin and farm map showing where the over 3,000 green beans traded in Korea and Japan were grown. Operated by KRUMBLE ROASTERS.||ONCOFFEELOG コーヒー産地・農園マップ — 韓国と日本に流通する生豆3,000種以上がどこで育ったかを地図で示します。運営は KRUMBLE ROASTERS。",
+    "국내와 일본에 유통되는 생두 {#}종이 어디서 자랐는지 지도에서 보여줍니다.||A map of where the {} green beans traded in Korea and Japan were grown.||韓国と日本に流通する生豆{}種がどこで育ったかを地図で示します。",
     "국내에 들어온 생두 {#}종 · {#}곳의 산지와 농장||{} green beans sold in Korea · {} origins and farms||韓国に入ってきた生豆{}種 · {}か所の産地と農園",
     "국내에 들어온 생두 {#}종이 자란 곳||Where the {} green beans sold in Korea were grown||韓国に入ってきた生豆{}種が育った場所",
     "국내에 유통되는 생두를 한자리에 모아, 같은 생두는 한 번으로 합쳤습니다. {#}개국 {#}곳의 산지·농장이 지도에 표시됩니다. 마시는 원두 이름을 검색하면 그 커피가 시작된 곳으로 지도가 이동합니다.||Every green bean sold in Korea in one place—deduplicated across sellers. Origins and farms in {} countries and {} places appear on the map. Search the name of the beans you're drinking and the map moves to where that coffee began.||韓国に流通する生豆を一か所に集め、同じ生豆は一度だけ数えています。{}か国{}か所の産地・農園が地図に表示されます。飲んでいる豆の名前を検索すると、そのコーヒーが始まった場所へ地図が動きます。",
