@@ -3,7 +3,7 @@
 
 /* ── Apple + 그린 시안 (feat/apple-green-preview) ───────────────────────
    canvas #ffffff · parchment #f5f5f7 · hairline #e0e0e0 · ink #1d1d1f
-   액션은 단일 포레스트 그린 #1f6e43 (filled #227a4b, 다크 바 위 #4cc380).
+   액션은 단일 다크 포레스트 그린 #14452b (filled #185234 · hover #1f6340 · 다크 바 위 #43a871).
    세리프 없이 산세리프 하나, 그림자 대신 헤어라인. */
 :root{
   --serif:var(--sans);
@@ -14,9 +14,9 @@
   --hairline:#e0e0e0;
   --ink-strong:#1d1d1f;
   --ink-48:#7a7a7a;
-  --primary:#1f6e43;
-  --primary-focus:#227a4b;
-  --primary-on-dark:#4cc380;
+  --primary:#14452b;
+  --primary-focus:#185234;
+  --primary-on-dark:#43a871;
 
   --cream:#ffffff;
   --cream-2:#f5f5f7;
@@ -25,8 +25,8 @@
   --ink-mid:#333333;
   --ink-soft:#7a7a7a;
   --line:#e0e0e0;
-  --terra:#1f6e43;
-  --terra-soft:#b7ddc6;
+  --terra:#14452b;
+  --terra-soft:#b3d1be;
   --green:#1d1d1f;
   --green-soft:#7a7a7a;
   --muted:#7a7a7a;
@@ -99,7 +99,7 @@ button{font-family:inherit}
   font-size:13px;line-height:1.25;padding:7px 15px;margin:0 6px 0 0;border-radius:999px;
   box-shadow:none;
 }
-.nav a.nav-qr:hover,.nav a.nav-qr:focus-visible{background:#2a8552;color:#fff}
+.nav a.nav-qr:hover,.nav a.nav-qr:focus-visible{background:#1f6340;color:#fff}
 .nav a.nav-qr:focus-visible{outline:2px solid var(--primary-on-dark);outline-offset:2px}
 .nav a.nav-qr[aria-current="page"]{background:var(--primary-focus);color:#fff;box-shadow:none}
 
@@ -180,7 +180,7 @@ em{font-style:normal;color:var(--ink);font-weight:500}
 ul,ol{margin:0 0 14px;padding-left:1.15em}
 li{margin:0 0 6px;font-size:15px;line-height:1.8;color:var(--ink-mid);word-break:keep-all}
 li::marker{color:var(--hairline)}
-a.link{color:var(--primary);text-decoration:none;border-bottom:1px solid rgba(31,110,67,.3);font-weight:400}
+a.link{color:var(--primary);text-decoration:none;border-bottom:1px solid rgba(20,69,43,.3);font-weight:400}
 a.link:hover{border-bottom-color:var(--primary)}
 
 /* ---------- origin cards ---------- */
@@ -214,7 +214,7 @@ html[lang="en"] .facts,html[lang="ja"] .facts{grid-template-columns:max-content 
   display:inline-flex;align-items:center;font-size:9.5px;font-weight:500;letter-spacing:.02em;
   padding:3px 8px;border-radius:999px;background:var(--parchment);color:var(--ink-mid);white-space:nowrap;
 }
-.badge.ok{background:#eaf5ee;color:#1f6e43}
+.badge.ok{background:#eef5f0;color:#14452b}
 .badge.region{background:var(--parchment);color:var(--ink-mid)}
 .badge.sample{background:var(--parchment);color:var(--ink-mid)}
 
@@ -317,7 +317,7 @@ td a{color:var(--primary);font-weight:400;text-decoration:none}
 .pagefoot .footbrand b{color:var(--ink)}
 .pagefoot .ig{display:inline-flex;align-items:center;gap:5px;font-weight:500;color:var(--primary)}
 .pagefoot .ig svg{flex:none}
-.pagefoot .ig:hover{color:#2a8552}
+.pagefoot .ig:hover{color:#1f6340}
 .pagefoot .footmeta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;margin:8px 0 2px}
 .pagefoot .footinstall{
   display:inline-flex;align-items:center;gap:4px;border:1px solid #d2d2d7;background:transparent;
