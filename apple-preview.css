@@ -555,8 +555,8 @@ h1 em{color:var(--primary)}
   border-radius:18px;box-shadow:none;
 }
 .method .mk{
-  font-family:var(--apple-sans);color:var(--primary);background:var(--parchment);
-  border:1px solid var(--hairline);border-radius:999px;letter-spacing:.06em;font-weight:500;
+  font-family:var(--apple-sans);color:#f5f5f7;background:var(--tile-1);
+  border:1px solid var(--tile-1);border-radius:999px;letter-spacing:.08em;font-weight:500;
 }
 .method p{color:#333}
 .method p b{color:#1d1d1f;font-weight:600}
