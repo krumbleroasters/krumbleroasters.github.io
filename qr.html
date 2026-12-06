@@ -128,8 +128,34 @@
   .pill[aria-pressed=true]{background:#1E1B18;color:#FFF8EF;border-color:#1E1B18}
   .pill[aria-pressed=true]:hover{background:#1E1B18}
 
-  /* 3. 컬러 & 배경 */
-  .colors{display:flex;flex-wrap:wrap;align-items:center;gap:11px 16px}
+  /* 3. 컬러 & 배경 — 추천 배색 세트 · 원클릭 스와치 · 스캔 안전 배지 */
+  .csect{display:flex;flex-direction:column;gap:9px}
+  .setrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .sets{display:contents}
+  .setpill{
+    display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:11.5px;font-weight:700;line-height:1;
+    padding:7px 11px 7px 8px;border-radius:999px;border:1px solid #E0D6C7;background:#fff;color:#3B352E;
+    cursor:pointer;transition:border-color .12s,background .12s,box-shadow .12s;white-space:nowrap;
+  }
+  .setpill .sw{
+    width:13px;height:13px;border-radius:50%;flex:none;border:1px solid rgba(30,27,24,.2);
+    background:linear-gradient(135deg,var(--a) 0 50%,var(--b) 50% 100%);
+  }
+  .setpill:hover{border-color:#C9B9A2;background:#FDFBF6}
+  .setpill[aria-pressed=true]{border-color:#C85A32;background:#FFF4EC;color:#8A3A1E;box-shadow:0 0 0 2px rgba(200,90,50,.10)}
+  .flipbtn{
+    display:inline-flex;align-items:center;gap:5px;margin-left:auto;font:inherit;font-size:11.5px;font-weight:800;line-height:1;
+    padding:7px 11px;border-radius:999px;border:1px dashed #D8CCBA;background:#FDFBF6;color:#5A5148;cursor:pointer;
+    transition:border-color .12s,background .12s,color .12s;white-space:nowrap;
+  }
+  .flipbtn:hover{border-color:#C85A32;background:#FFF7EF;color:#A9542F}
+  .flipbtn.active{transform:rotate(180deg)}
+  .flipbtn svg{flex:none;transition:transform .25s}
+  .flipbtn.active svg{transform:scaleX(-1)}
+
+  .cfield{border:1px solid #EDE5D8;border-radius:12px;background:#FFFDF9;padding:9px 11px 11px}
+  .crow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+  .clab{font-size:11.5px;font-weight:800;color:#5A5148;min-width:50px;line-height:1.2}
   .color{display:inline-flex;align-items:center;gap:7px}
   .color input[type=color]{
     width:27px;height:27px;padding:0;border:1px solid #D8CCBA;border-radius:7px;background:#fff;cursor:pointer;flex:none;
@@ -143,7 +169,50 @@
     color:#1E1B18;text-transform:uppercase;
   }
   .color .hex:focus{outline:none;border-bottom-color:#C85A32}
-  .color .cap{font-size:11.5px;color:#8A8074;font-weight:600;white-space:nowrap}
+  .color .hex:disabled{color:#A79C8D;cursor:not-allowed}
+  .cfield .crow .switch{margin-left:auto}
+
+  /* 원클릭 추천 스와치 */
+  .swatches{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0 60px}
+  .chip{
+    position:relative;width:26px;height:26px;padding:0;border-radius:50%;border:1px solid rgba(30,27,24,.18);
+    cursor:pointer;transition:transform .12s,box-shadow .12s;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);
+  }
+  .chip:hover{transform:translateY(-1px)}
+  .chip[aria-pressed=true]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4),0 0 0 2px #FFFDF9,0 0 0 3.5px #C85A32}
+  .chip .ck{position:absolute;inset:0;display:none;align-items:center;justify-content:center}
+  .chip[aria-pressed=true] .ck{display:flex}
+  .chip:focus-visible{outline:2px solid rgba(200,90,50,.6);outline-offset:4px}
+  .chip:disabled{cursor:not-allowed}
+
+  /* 배경 투명화 ON — 배경색 조작부를 흐리게 */
+  .cfield.dis{background:#F7F1E7;border-color:#E7DECD}
+  .cfield.dis .clab,.cfield.dis .color,.cfield.dis .swatches{opacity:.38;filter:saturate(.45)}
+
+  /* 스캔 안전 배지 */
+  .scanbadge{
+    display:flex;align-items:flex-start;gap:8px;margin:1px 0 0;padding:9px 11px;border-radius:10px;
+    border:1px solid;font-size:11.5px;font-weight:700;line-height:1.5;word-break:keep-all;
+  }
+  .scanbadge .ico{
+    flex:none;width:16px;height:16px;margin-top:1px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-size:10px;font-weight:900;line-height:1;color:#fff;
+  }
+  .scanbadge .bd{min-width:0}
+  .scanbadge .bd b{font-weight:800}
+  .scanbadge .bd small{display:block;margin-top:2px;font-size:10.5px;font-weight:600;line-height:1.45;opacity:.86}
+  .scanbadge.good{background:#EEF5EC;border-color:#CFE3C9;color:#33573A}
+  .scanbadge.good .ico{background:#4B8055}
+  .scanbadge.warn{background:#FFF4E5;border-color:#F0D3A8;color:#7A4A12}
+  .scanbadge.warn .ico{background:#C77C16}
+  .scanbadge.bad{background:#FDEDEA;border-color:#EFC4BA;color:#8A2E17}
+  .scanbadge.bad .ico{background:#B03A20}
+  .scanbadge.info{background:#EEF2F7;border-color:#D2DDEA;color:#3B4E67}
+  .scanbadge.info .ico{background:#5A76A0}
+  @media(max-width:430px){
+    .swatches{margin-left:0}
+    .clab{min-width:0}
+  }
 
   .switch{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:0;font:inherit;cursor:pointer;color:#3B352E}
   .switch .lab{font-size:11.5px;font-weight:700;white-space:nowrap}
@@ -261,8 +330,6 @@
     .qr-hero .lede{font-size:12.5px}
     .pcard{padding:13px}
     .logochip .nm{max-width:150px}
-    .colors{gap:10px 12px}
-    .color .cap{font-size:11px}
   }
 </style>
 </head>
@@ -361,20 +428,44 @@
       <!-- 3. 컬러 -->
       <div class="step">
         <h3 class="step-h"><span>3.</span> 컬러 &amp; 배경 <em>(Colors)</em></h3>
-        <div class="colors">
-          <span class="color">
-            <input type="color" id="dotColor" value="#1E1B18" aria-label="도트 색상" />
-            <input type="text" class="hex" id="dotHex" value="#1E1B18" maxlength="7" spellcheck="false" aria-label="도트 색상 16진수" />
-            <span class="cap">(도트 색상)</span>
-          </span>
-          <span class="color">
-            <input type="color" id="bgColor" value="#FFFFFF" aria-label="배경 색상" />
-            <input type="text" class="hex" id="bgHex" value="#FFFFFF" maxlength="7" spellcheck="false" aria-label="배경 색상 16진수" />
-            <span class="cap">(배경 색상)</span>
-          </span>
-          <button type="button" class="switch" id="transBtn" role="switch" aria-checked="false">
-            <span class="lab">배경 투명화</span><span class="st" id="transSt">OFF</span><span class="tr" aria-hidden="true"></span>
-          </button>
+        <div class="csect">
+          <div class="setrow">
+            <div class="sets" id="colorSets" role="group" aria-label="추천 배색 세트 (도트+배경 한 번에)"></div>
+            <button type="button" class="flipbtn" id="flipBtn" aria-label="도트 색과 배경 색 맞바꾸기">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8.2h13.2m-3.4-3.4 3.4 3.4-3.4 3.4M20 15.8H6.8m3.4 3.4-3.4-3.4 3.4-3.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              색 반전
+            </button>
+          </div>
+
+          <div class="cfield" id="dotField">
+            <div class="crow">
+              <span class="clab">도트 색상</span>
+              <span class="color">
+                <input type="color" id="dotColor" value="#1E1B18" aria-label="도트 색상" />
+                <input type="text" class="hex" id="dotHex" value="#1E1B18" maxlength="7" spellcheck="false" aria-label="도트 색상 16진수" />
+              </span>
+            </div>
+            <div class="swatches" id="dotChips" role="group" aria-label="도트 추천 색"></div>
+          </div>
+
+          <div class="cfield" id="bgField">
+            <div class="crow">
+              <span class="clab">배경 색상</span>
+              <span class="color">
+                <input type="color" id="bgColor" value="#FFFFFF" aria-label="배경 색상" />
+                <input type="text" class="hex" id="bgHex" value="#FFFFFF" maxlength="7" spellcheck="false" aria-label="배경 색상 16진수" />
+              </span>
+              <button type="button" class="switch" id="transBtn" role="switch" aria-checked="false">
+                <span class="lab">배경 투명화</span><span class="st" id="transSt">OFF</span><span class="tr" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="swatches" id="bgChips" role="group" aria-label="배경 추천 색"></div>
+          </div>
+
+          <p class="scanbadge info" id="scanBadge">
+            <span class="ico" id="scanIco" aria-hidden="true">✓</span>
+            <span class="bd"><b id="scanMain">명암비 확인 중…</b><small id="scanSub"></small></span>
+          </p>
         </div>
       </div>
 
@@ -516,6 +607,9 @@
     styles: $("styles"),
     dot: $("dotColor"), dotHex: $("dotHex"), bg: $("bgColor"), bgHex: $("bgHex"),
     trans: $("transBtn"), transSt: $("transSt"),
+    dotField: $("dotField"), bgField: $("bgField"), dotChips: $("dotChips"), bgChips: $("bgChips"),
+    colorSets: $("colorSets"), flipBtn: $("flipBtn"),
+    scanBadge: $("scanBadge"), scanIco: $("scanIco"), scanMain: $("scanMain"), scanSub: $("scanSub"),
     cap: $("capBtn"), capSt: $("capSt"), capText: $("capText"),
     presets: $("presets"), presetTip: $("presetTip"), memReset: $("memReset"), memTx: $("memTx"),
     placeQ: $("placeQ"), placeList: $("placeList"),
@@ -553,6 +647,141 @@
     var l1 = luminance(a), l2 = luminance(b);
     if (l1 == null || l2 == null) return null;
     return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  }
+
+  /* ── 컬러 UI: 추천 배색 세트 · 원클릭 스와치 · 스캔 안전 배지 ──────── */
+  /* 카페·로스터리에서 자주 쓰는 색만 골라 두었습니다. 칩을 누르면 피커·헥스·
+     미리보기가 한 번에 맞춰지고, 피커·헥스로 미세 조정하면 칩 표시만 풀립니다. */
+  var DOT_SWATCHES = [
+    { hex: "#1E1B18", name: "에스프레소" },
+    { hex: "#C85A32", name: "테라코타" },
+    { hex: "#2D4F38", name: "포레스트" },
+    { hex: "#1D2B44", name: "네이비" },
+    { hex: "#7A4E2D", name: "로스트 브라운" },
+    { hex: "#6B2737", name: "버건디" },
+    { hex: "#FFFFFF", name: "화이트 · 반전용" }
+  ];
+  var BG_SWATCHES = [
+    { hex: "#FFFFFF", name: "화이트" },
+    { hex: "#FAF7F2", name: "크림 페이퍼" },
+    { hex: "#EFE6D5", name: "크라프트" },
+    { hex: "#F5EDE6", name: "블러시" },
+    { hex: "#1E1B18", name: "다크" },
+    { hex: "#2D4F38", name: "포레스트" }
+  ];
+  var COLOR_SETS = [
+    { key: "basic",  name: "기본 블랙",   dot: "#1E1B18", bg: "#FFFFFF" },
+    { key: "terra",  name: "테라코타",    dot: "#C85A32", bg: "#FAF7F2" },
+    { key: "cream",  name: "크림 페이퍼", dot: "#1E1B18", bg: "#FAF7F2" },
+    { key: "forest", name: "포레스트",    dot: "#2D4F38", bg: "#EFE6D5" },
+    { key: "dark",   name: "다크 반전",   dot: "#FFFFFF", bg: "#1E1B18" }
+  ];
+  var SET_BY_KEY = {};
+  COLOR_SETS.forEach(function (s) { SET_BY_KEY[s.key] = s; });
+
+  function chipHTML(c) {
+    var lum = luminance(c.hex);
+    var ink = (lum != null && lum > 0.45) ? "#1E1B18" : "#FFFFFF";
+    return '<button type="button" class="chip" data-color="' + c.hex + '" aria-pressed="false"' +
+      ' aria-label="' + c.name + " " + c.hex + '" title="' + c.name + " " + c.hex + '"' +
+      ' style="background:' + c.hex + '">' +
+      '<span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12.5 9.6 17 19 7.4" stroke="' + ink + '" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
+      "</button>";
+  }
+  function buildColorUI() {
+    EL.dotChips.innerHTML = DOT_SWATCHES.map(chipHTML).join("");
+    EL.bgChips.innerHTML = BG_SWATCHES.map(chipHTML).join("");
+    EL.colorSets.innerHTML = COLOR_SETS.map(function (s) {
+      return '<button type="button" class="setpill" data-set="' + s.key + '" aria-pressed="false"' +
+        ' style="--a:' + s.dot + ';--b:' + s.bg + '"' +
+        ' aria-label="' + s.name + ' 배색 적용"' +
+        ' title="' + s.name + ' — 도트 ' + s.dot + ' · 배경 ' + s.bg + '">' +
+        '<span class="sw" aria-hidden="true"></span>' + s.name + "</button>";
+    }).join("");
+  }
+
+  function markChips(host, hex) {
+    var up = String(hex || "").toUpperCase();
+    Array.prototype.forEach.call(host.querySelectorAll(".chip"), function (b) {
+      b.setAttribute("aria-pressed", b.dataset.color.toUpperCase() === up ? "true" : "false");
+    });
+  }
+  function syncColorUI() {
+    markChips(EL.dotChips, state.dot);
+    markChips(EL.bgChips, state.bg);
+    Array.prototype.forEach.call(EL.colorSets.querySelectorAll("[data-set]"), function (b) {
+      var s = SET_BY_KEY[b.dataset.set];
+      var on = !state.transparent && s && s.dot === state.dot && s.bg === state.bg;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    /* 배경 투명화 ON → 배경색 조작부는 흐리게 하고 입력을 막습니다 */
+    var dis = !!state.transparent;
+    EL.bgField.classList.toggle("dis", dis);
+    EL.bg.disabled = dis;
+    EL.bgHex.disabled = dis;
+    Array.prototype.forEach.call(EL.bgChips.querySelectorAll(".chip"), function (b) { b.disabled = dis; });
+  }
+  function setDot(hex) {
+    var v = normHex(hex, state.dot);
+    state.dot = v;
+    if (EL.dot.value.toLowerCase() !== v.toLowerCase()) EL.dot.value = v.toLowerCase();
+    EL.dotHex.value = v;
+    syncColorUI();
+    schedule();
+  }
+  function setBg(hex) {
+    if (state.transparent) { syncColorUI(); return; }
+    var v = normHex(hex, state.bg);
+    state.bg = v;
+    if (EL.bg.value.toLowerCase() !== v.toLowerCase()) EL.bg.value = v.toLowerCase();
+    EL.bgHex.value = v;
+    syncColorUI();
+    schedule();
+  }
+
+  /* 색상 영역 아래 스캔 안전 배지 — 도트·배경 명암비로 실시간 판정 */
+  function updateScanBadge() {
+    var tone = "good", ico = "✓", main = "", sub = "";
+    if (state.transparent) {
+      var rw = contrast(state.dot, "#FFFFFF");
+      if (rw != null && rw < 2.2) {
+        tone = "warn"; ico = "!";
+        main = "투명 배경 · 도트가 밝아 밝은 종이에서 잘 안 보여요";
+        sub = "흰색 기준 명암비 " + rw.toFixed(1) + ":1 — 밝은 종이에 쓸 때는 도트를 더 진하게 하세요.";
+      } else {
+        tone = "info"; ico = "i";
+        main = "투명 배경 · 밝은 바탕에 붙이면 잘 찍혀요";
+        sub = (rw != null ? "흰색 기준 명암비 " + rw.toFixed(1) + ":1 · " : "") + "투명 PNG·SVG는 인쇄하는 종이 색이 그대로 배경이 됩니다.";
+      }
+    } else {
+      var r = contrast(state.dot, state.bg);
+      var lvDot = luminance(state.dot), lvBg = luminance(state.bg);
+      var inverted = lvDot != null && lvBg != null && lvBg < lvDot;
+      if (r == null) {
+        tone = "warn"; ico = "!";
+        main = "색상 값을 확인해 주세요";
+        sub = "#1E1B18 형식의 6자리 색상 코드만 쓸 수 있습니다.";
+      } else if (r < 1.5) {
+        tone = "bad"; ico = "✕";
+        main = "대비가 너무 낮아 스캔이 거의 안 돼요 (" + r.toFixed(1) + ":1)";
+        sub = "도트와 배경을 확실히 다른 색으로 골라 주세요.";
+      } else if (r < 3) {
+        tone = "warn"; ico = "!";
+        main = "대비가 낮아 스캔이 어려울 수 있어요 (" + r.toFixed(1) + ":1)";
+        sub = "도트를 더 진하게 하거나 배경을 더 밝게 해 보세요.";
+      } else {
+        main = "스캔 잘 됨 (명암비 " + r.toFixed(1) + ":1)";
+        sub = inverted
+          ? "반전 QR — 일부 카메라·앱이 못 읽을 수 있으니 인쇄 전 꼭 찍어 보세요."
+          : "인쇄 전 휴대폰 카메라로 한 번 찍어 보면 더 안전해요.";
+      }
+    }
+    EL.scanBadge.className = "scanbadge " + tone;
+    EL.scanBadge.setAttribute("data-tone", tone);
+    EL.scanIco.textContent = ico;
+    EL.scanMain.textContent = main;
+    EL.scanSub.textContent = sub;
+    EL.scanSub.hidden = !sub;
   }
 
   /* ── QR 행렬 ───────────────────────────────────────────────────── */
@@ -828,6 +1057,7 @@
     }
     updateWarn();
     updateBanner();
+    updateScanBadge();
   }
 
   function updateBanner() {
@@ -1044,32 +1274,55 @@
     if (/^#[0-9a-f]{3}$/i.test(t)) t = "#" + t[1] + t[1] + t[2] + t[2] + t[3] + t[3];
     return /^#[0-9a-f]{6}$/i.test(t) ? t.toUpperCase() : fallback;
   }
-  EL.dot.addEventListener("input", function () {
-    state.dot = EL.dot.value.toUpperCase();
-    EL.dotHex.value = state.dot;
-    schedule();
-  });
-  EL.bg.addEventListener("input", function () {
-    state.bg = EL.bg.value.toUpperCase();
-    EL.bgHex.value = state.bg;
-    schedule();
-  });
-  EL.dotHex.addEventListener("change", function () {
-    var v = normHex(EL.dotHex.value, state.dot);
-    state.dot = v; EL.dotHex.value = v; EL.dot.value = v.toLowerCase(); schedule();
-  });
-  EL.bgHex.addEventListener("change", function () {
-    var v = normHex(EL.bgHex.value, state.bg);
-    state.bg = v; EL.bgHex.value = v; EL.bg.value = v.toLowerCase(); schedule();
-  });
+  EL.dot.addEventListener("input", function () { setDot(EL.dot.value); });
+  EL.bg.addEventListener("input", function () { setBg(EL.bg.value); });
+  EL.dotHex.addEventListener("change", function () { setDot(EL.dotHex.value); });
+  EL.bgHex.addEventListener("change", function () { setBg(EL.bgHex.value); });
   EL.dotHex.addEventListener("focus", function () { EL.dotHex.select(); });
   EL.bgHex.addEventListener("focus", function () { EL.bgHex.select(); });
+
+  /* 추천 색 칩 — 누르면 피커·헥스·QR 미리보기가 바로 맞춰집니다 */
+  function bindChips(host, kind) {
+    host.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest(".chip") : null;
+      if (!b || b.disabled) return;
+      if (kind === "bg") setBg(b.dataset.color); else setDot(b.dataset.color);
+    });
+  }
+  bindChips(EL.dotChips, "dot");
+  bindChips(EL.bgChips, "bg");
+
+  /* 추천 배색 세트 — 도트+배경을 한 번에. 세트는 배경색을 포함하므로 투명화는 꺼집니다. */
+  EL.colorSets.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-set]") : null;
+    if (!b) return;
+    var s = SET_BY_KEY[b.dataset.set];
+    if (!s) return;
+    state.dot = s.dot;
+    state.bg = s.bg;
+    state.transparent = false;
+    syncControls();
+    schedule();
+  });
+
+  /* ⇄ 색 반전 — 도트와 배경을 맞바꿉니다 (투명화 상태면 끄고 바꿉니다) */
+  EL.flipBtn.addEventListener("click", function () {
+    var d = state.dot;
+    state.dot = state.bg;
+    state.bg = d;
+    state.transparent = false;
+    syncControls();
+    schedule();
+    EL.flipBtn.classList.add("active");
+    setTimeout(function () { EL.flipBtn.classList.remove("active"); }, 280);
+  });
 
   /* ── 투명 배경 ─────────────────────────────────────────────────── */
   EL.trans.addEventListener("click", function () {
     state.transparent = !state.transparent;
     EL.trans.setAttribute("aria-checked", state.transparent ? "true" : "false");
     EL.transSt.textContent = state.transparent ? "ON" : "OFF";
+    syncColorUI();
     schedule();
   });
 
@@ -1224,6 +1477,7 @@
     EL.dotHex.value = state.dot;
     EL.bg.value = String(state.bg).toLowerCase();
     EL.bgHex.value = state.bg;
+    syncColorUI();
     EL.trans.setAttribute("aria-checked", state.transparent ? "true" : "false");
     EL.transSt.textContent = state.transparent ? "ON" : "OFF";
     EL.cap.setAttribute("aria-checked", state.caption ? "true" : "false");
@@ -1355,6 +1609,7 @@
 
   /* ── 시작 ──────────────────────────────────────────────────────── */
   function init() {
+    buildColorUI();
     /* 지난번 매장 설정을 먼저 되살립니다. 주소(?url=·?label=·?from=)로 들어온 값이 있으면 그 값이 이깁니다. */
     applyPrefs(readPrefs());
 
