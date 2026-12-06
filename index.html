@@ -757,26 +757,31 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   /* 브랜드 OCL 마크 (인스타 프로필 로고) */
   .brand .oclmark{width:26px;height:26px;border-radius:7px;flex:none;display:block;box-shadow:0 3px 8px -3px rgba(42,27,18,.55)}
 
-  /* ---------- 사장님·로스터리 1줄 진입 배너 (검색창 아래, 필터 위) ---------- */
+  /* ---------- 사장님·로스터리 산지 QR 진입 배너 ----------
+     2026-12-06: 지도 아래 1줄 띠였던 배너를 풀스크린 지도 위(검색창·가공 5칩 바로 아래)로 올렸습니다.
+     첫 화면이 지도라서 배너도 지도 위에서 한 줄 알약으로 보이고, 닫으면 다시 뜨지 않습니다. */
   .qrband{
-    position:relative;margin:10px 0 0;
-    background:linear-gradient(92deg,#FFF3EA 0%,#FFF8EF 62%,#FDF4E8 100%);
-    border:1px solid #EFD9C6;border-radius:12px;color:#6B3B21;
-    box-shadow:0 10px 24px -22px rgba(34,30,26,.7);
+    position:relative;
+    background:linear-gradient(92deg,rgba(255,243,234,.97) 0%,rgba(255,250,242,.97) 62%,rgba(253,244,232,.97) 100%);
+    -webkit-backdrop-filter:blur(10px) saturate(130%);backdrop-filter:blur(10px) saturate(130%);
+    border:1px solid #EFD3BC;border-radius:999px;color:#6B3B21;
+    box-shadow:0 16px 32px -22px rgba(120,60,20,.55),0 2px 8px -5px rgba(34,30,26,.18),inset 0 1px 0 rgba(255,255,255,.75);
   }
   .qrband[hidden]{display:none}
   .qrband:hover{border-color:#E2BFA6}
-  .qrband-in{display:flex;align-items:center;gap:8px;padding:7px 30px 7px 11px;text-decoration:none;color:inherit}
-  .qrband .ic{flex:none;font-size:13px;line-height:1}
-  .qrband .tx{min-width:0;font-size:11.8px;font-weight:800;line-height:1.4;letter-spacing:-.015em;word-break:keep-all}
+  .qrband-in{display:flex;align-items:center;gap:8px;padding:8px 38px 8px 13px;text-decoration:none;color:inherit;border-radius:inherit}
+  .qrband .ic{flex:none;display:inline-flex;align-items:center;justify-content:center;line-height:0}
+  .qrband .ic svg{display:block}
+  .qrband .tx{min-width:0;font-size:12.2px;font-weight:700;line-height:1.35;letter-spacing:-.015em;word-break:keep-all}
   .qrband .tx b{color:#C85A32;font-weight:800}
-  .qrband .arw{flex:none;margin-left:auto;font-weight:800;color:#C85A32;font-size:13px}
+  .qrband .arw{flex:none;margin-left:auto;padding-left:6px;font-weight:800;color:#C85A32;font-size:13px;line-height:1}
   .qrband .x{
-    position:absolute;top:50%;right:4px;transform:translateY(-50%);
-    width:24px;height:24px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;
-    color:#A08468;font-size:11px;line-height:1;
+    position:absolute;top:50%;right:7px;transform:translateY(-50%);
+    width:23px;height:23px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;
+    color:#A08468;font-size:10.5px;line-height:1;
   }
   .qrband .x:hover{background:#F6E7DA;color:#6B3B21}
+  .qrband .x:focus-visible{outline:2px solid #C85A32;outline-offset:1px}
 
   /* ---------- 중앙 520px 기둥: 검색 · 배너 · 가공방식 5칩 ---------- */
   /* 좌우 여백은 .app의 --stack-pad 하나로 맞춥니다 (검색창·배너·칩이 같은 선에 서도록) */
@@ -786,9 +791,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .topstack{width:100%;max-width:520px;margin:0 auto}
   .app > .topstack{padding:0 var(--stack-pad)}
   @media(max-width:599px){
-    .qrband{margin-top:8px}
-    .qrband-in{padding:6px 28px 6px 10px}
-    .qrband .tx{font-size:11.2px}
+    .qrband-in{padding:7px 30px 7px 11px;gap:7px}
+    .qrband .tx{font-size:11.4px;line-height:1.4}
     .qrband .arw{display:none}
   }
 
@@ -965,6 +969,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   }
   .herofloat > *{pointer-events:auto}
   .herofloat .search{width:100%;max-width:540px;margin:0}
+  /* QR 배너 — 검색창과 같은 폭·같은 선에 서서 지도 위에서 한 줄로 들어갑니다 */
+  .herofloat .qrband{width:100%;max-width:540px;flex:none}
   .herofloat .pfilter{width:100%;max-width:540px;padding:0;flex:none;pointer-events:none}
   .herofloat .pfilter .pmenu{pointer-events:auto}
   .herofloat .pfilter .chips{padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:auto}
@@ -1015,7 +1021,6 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .browse .lede small{margin-top:5px;font-size:12px;line-height:1.5}
   @media(min-width:900px){.browse .lede{font-size:24px;margin-bottom:18px}}
   .browse .onboard{margin:0 0 10px}
-  .browse .qrband{margin:0 0 6px}
   .browse .flt-label{
     display:block;width:auto;max-width:none;margin:0;padding:20px 0 8px;
     font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#9A8F80;
@@ -1284,6 +1289,15 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
       </div>
       <div class="chips detail" id="procDetail" role="tablist" aria-label="세부 가공방식" hidden></div>
+      <!-- 사장님·로스터리 QR 진입 배너 — 지도 위, 검색창·가공 5칩 바로 아래. 닫으면 다시 뜨지 않습니다 (localStorage) -->
+      <div class="qrband" id="qrBand">
+        <a class="qrband-in" href="qr.html">
+          <span class="ic" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2603C" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.5v3.5H14zM21 14v3.5M14 21h3.5M21 21h.01" stroke-linecap="round"/></svg></span>
+          <span class="tx">카페·로스터리 운영 중이신가요? <b>우리 매장 로고 넣은 산지 QR</b> 무료로 만들기</span>
+          <span class="arw" aria-hidden="true">→</span>
+        </a>
+        <button type="button" class="x" id="qrBandX" aria-label="배너 닫기" title="배너 닫기">✕</button>
+      </div>
     </div>
   </section>
 
@@ -1309,16 +1323,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       <button type="button" class="ob-x" id="obClose" aria-label="안내 닫기" title="안내 닫기">✕</button>
     </aside>
 
-    <!-- 사장님·로스터리 1줄 진입 배너 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
-    <div class="qrband" id="qrBand">
-      <a class="qrband-in" href="qr.html">
-        <span class="ic" aria-hidden="true">☕</span>
-        <span class="tx">카페·로스터리 운영 중이신가요? <b>우리 매장 로고 넣은 산지 QR</b> 무료로 만들기</span>
-        <span class="arw" aria-hidden="true">→</span>
-      </a>
-      <button type="button" class="x" id="qrBandX" aria-label="배너 닫기" title="배너 닫기">✕</button>
-    </div>
-
+    <!-- 사장님·로스터리 1줄 진입 배너는 첫 화면 지도 위(#qrBand)로 옮겼습니다 -->
     <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
     <div class="topstack">
       <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
