@@ -10301,5 +10301,31 @@ if (!window.CI_I18N.text["상세·지도 보기 →"]) {
   }, false);
 })();
 </script>
+<script>/* 커피 패스포트 — 농장 카드에서 바로 도장 찍기 (feat/coffee-passport)
+   카드의 data-href(?place=)에서 산지 ID를 읽어 기록 화면의 패스포트로 보냅니다. */
+(function () {
+  function add() {
+    var cards = document.querySelectorAll("article[data-href] .foot");
+    Array.prototype.forEach.call(cards, function (foot) {
+      if (foot.querySelector(".kpass")) return;
+      var art = foot.closest("article[data-href]");
+      var href = art && art.getAttribute("data-href");
+      if (!href) return;
+      var id = "";
+      try { id = new URL(href, location.href).searchParams.get("place") || ""; } catch (e) { id = ""; }
+      if (!id) return;
+      var a = document.createElement("a");
+      a.className = "kpass";
+      a.href = "log.html?stamp=" + encodeURIComponent(id) + "&pp=1";
+      a.title = "커피 패스포트에 이 농장 도장 찍기";
+      a.textContent = "패스포트에 도장 찍기";
+      a.style.cssText = "display:inline-flex;align-items:center;height:30px;padding:0 12px;margin:0 8px 0 0;border-radius:999px;border:1px solid #d2d2d7;background:#fff;color:#14452b;font-size:12px;font-weight:600;letter-spacing:-.01em;text-decoration:none;vertical-align:middle";
+      foot.insertBefore(a, foot.firstChild);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add);
+  else add();
+})();
+</script>
 </body>
 </html>

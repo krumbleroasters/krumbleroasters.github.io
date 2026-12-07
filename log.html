@@ -322,6 +322,95 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .storycard[data-empty="1"]{background:var(--cream-2);box-shadow:none}
   .storycard[data-empty="1"] .btn{background:#CFC6B7;color:#FFF8EF}
 
+  /* ---------- 커피 패스포트 (feat/coffee-passport) ---------- */
+  .viewtabs{
+    display:flex;gap:4px;margin:12px 12px 4px;padding:4px;background:#f2f2f4;
+    border:1px solid #e6e6e9;border-radius:999px;
+  }
+  .viewtabs button{
+    flex:1;border:0;background:none;border-radius:999px;padding:9px 10px;min-height:38px;
+    font-size:13px;font-weight:500;color:#7a7a7a;letter-spacing:-.01em;
+    transition:background .16s ease,color .16s ease,box-shadow .16s ease;
+  }
+  .viewtabs button.on{background:#fff;color:var(--primary,#14452b);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.07)}
+  .viewtabs button:focus-visible{outline:2px solid var(--primary,#14452b);outline-offset:2px}
+
+  .ppstage{display:flex;justify-content:center;padding:6px 0 0}
+  .ppcard{position:relative;width:100%;max-width:404px}
+  .ppcard canvas{
+    display:block;width:100%;height:auto;border-radius:16px;background:#F5F4F0;
+    box-shadow:0 18px 42px -24px rgba(16,38,26,.55),0 2px 8px rgba(0,0,0,.05);
+  }
+  .ppchips{display:flex;gap:6px;overflow-x:auto;padding:12px 2px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .ppchips::-webkit-scrollbar{display:none}
+  .ppchip{
+    flex:none;border:1px solid #e0e0e0;background:#fff;border-radius:999px;padding:7px 12px;
+    font-size:12px;font-weight:500;color:#333;white-space:nowrap;letter-spacing:-.01em;
+  }
+  .ppchip b{font-weight:600;color:var(--primary,#14452b);margin-left:1px}
+  .ppchip.on{background:var(--primary,#14452b);border-color:var(--primary,#14452b);color:#fff}
+  .ppchip.on b{color:#b3d1be}
+  .ppactions{margin-top:10px;display:flex;flex-direction:column;gap:9px}
+  .ppactions .btn{width:100%;min-height:48px;font-size:14px}
+  .pphint{margin:0;text-align:center;font-size:11.5px;line-height:1.6;color:#7a7a7a}
+  .ppempty{margin:10px 0 0;padding:12px 14px;border:1px solid #e0e0e0;border-radius:14px;background:#fafafc;text-align:center}
+  .ppempty p{margin:0 0 10px;font-size:12.5px;line-height:1.65;color:#6b6b6b}
+  .ppempty .btn{min-height:40px;font-size:13px}
+  body.pp-on .tabbar{display:none}
+  body.pp-on main{padding-bottom:40px}
+
+  /* 상세 시트 안의 도장 카드 */
+  .ppdetail{display:flex;gap:12px;align-items:flex-start;margin:0 0 12px}
+  .ppdetail .stamp{width:88px;height:88px;flex:none;display:flex;align-items:center;justify-content:center}
+  .ppdetail .stamp svg{width:88px;height:88px;display:block}
+  .ppdetail .ppd-origin{margin:0 0 4px;font-size:13px;font-weight:600;color:#1d1d1f;line-height:1.4}
+  .ppdetail .ppd-meta{margin:0;font-size:11.5px;color:#7a7a7a;line-height:1.5}
+  .ppdetail>div:last-child{display:flex;flex-direction:column;justify-content:center;min-height:88px}
+  .pprows{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+  .pprows div{background:#f5f5f7;border-radius:10px;padding:8px 10px}
+  .pprows dt{margin:0 0 2px;font-size:9.5px;letter-spacing:.1em;font-weight:600;color:#8a8a8a;text-transform:uppercase}
+  .pprows dd{margin:0;font-size:12.5px;font-weight:500;color:#1d1d1f;line-height:1.45;word-break:break-word}
+  .ppnote{margin:0 0 12px;padding:10px 12px;border-left:2px solid #d9d9de;font-size:12.5px;line-height:1.65;color:#333}
+  .ppacts{display:flex;gap:8px;flex-wrap:wrap}
+  .ppphoto{margin:0 0 12px;border-radius:12px;overflow:hidden;background:#f2f2f4}
+  .ppphoto img{display:block;width:100%;height:auto}
+  .ppphoto .none{padding:18px;text-align:center;font-size:12px;color:#8a8a8a}
+  .ppacts a,.ppacts button{
+    flex:1;min-height:40px;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    border:1px solid #d2d2d7;background:#fff;color:var(--primary,#14452b);border-radius:999px;
+    font-size:12.5px;font-weight:500;text-decoration:none;padding:8px 12px;
+  }
+
+  /* 도장 획득 애니메이션 */
+  .ppStampFx{
+    position:fixed;inset:0;z-index:1300;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:rgba(10,22,16,.30);backdrop-filter:blur(2px);pointer-events:none;
+    animation:ppfade .16s ease both;
+  }
+  .ppFxInk{width:min(58vw,272px);animation:ppstamp .58s cubic-bezier(.2,.86,.24,1) both}
+  .ppFxInk svg{display:block;width:100%;height:auto;filter:drop-shadow(0 12px 22px rgba(0,0,0,.22))}
+  .ppFxRing{
+    position:absolute;width:min(58vw,272px);aspect-ratio:1;border-radius:50%;
+    border:2px solid rgba(255,255,255,.5);animation:ppring .75s cubic-bezier(.2,.8,.3,1) .12s both;
+  }
+  .ppFxTxt{margin-top:18px;text-align:center;color:#fff;animation:pptxt .32s ease .3s both}
+  .ppFxTxt b{display:block;font-size:12px;font-weight:600;letter-spacing:.2em}
+  .ppFxTxt span{display:block;margin-top:3px;font-size:12.5px;opacity:.86}
+  .ppStampFx.out{animation:ppfadeout .55s ease forwards}
+  @keyframes ppfade{from{opacity:0}to{opacity:1}}
+  @keyframes ppfadeout{to{opacity:0}}
+  @keyframes ppstamp{
+    0%{transform:scale(1.6) rotate(-13deg);opacity:0}
+    48%{transform:scale(.955) rotate(-4deg);opacity:1}
+    72%{transform:scale(1.015) rotate(-4deg)}
+    100%{transform:scale(1) rotate(-4deg);opacity:1}
+  }
+  @keyframes ppring{0%{transform:scale(.72);opacity:.75}100%{transform:scale(1.42);opacity:0}}
+  @keyframes pptxt{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    .ppFxInk,.ppFxRing,.ppFxTxt,.ppStampFx{animation-duration:.01s!important}
+  }
+
   /* ---------- 스토리 미리보기 ---------- */
   .stback{position:fixed;inset:0;z-index:1200;background:rgba(28,24,20,.52);display:flex;align-items:center;justify-content:center;padding:16px}
   .stmodal{width:100%;max-width:430px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;background:var(--cream);border-radius:20px;box-shadow:0 24px 60px -20px rgba(0,0,0,.5);overflow:hidden}
@@ -573,6 +662,24 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     #map{height:clamp(430px,54vh,560px)}
     .tabbar{display:none}
     .toastwrap{bottom:30px}
+    .viewtabs{max-width:520px;margin:16px auto 4px}
+    .ppcard{max-width:calc(min(70vh,620px) * 9 / 16)}
+    .ppchips{justify-content:flex-start}
+    .ppactions{max-width:none;margin:14px 0 0}
+    /* 데스크톱은 두 패널을 나란히 보여 주므로(.panel{display:block!important}),
+       패스포트 탭에서는 목록·기록 패널을 숨기고, 설명·컨트롤은 왼쪽 / 카드는 오른쪽에 둡니다. */
+    #panelPassport{display:none!important}
+    body.pp-on #panelMap,body.pp-on #panelAdd{display:none!important}
+    body.pp-on #panelPassport{
+      display:grid!important;grid-template-columns:minmax(0,1fr) auto;
+      grid-template-rows:auto auto auto auto 1fr;column-gap:48px;
+      max-width:1000px;margin:0 auto;padding:0 26px;align-items:start;
+    }
+    body.pp-on #panelPassport .phead{grid-column:1;grid-row:1;padding-top:18px;max-width:430px}
+    body.pp-on #panelPassport .ppempty{grid-column:1;grid-row:2}
+    body.pp-on #panelPassport .ppchips{grid-column:1;grid-row:3;flex-wrap:wrap;overflow:visible;padding:6px 0 0}
+    body.pp-on #panelPassport .ppactions{grid-column:1;grid-row:4;max-width:430px}
+    body.pp-on #panelPassport .ppstage{grid-column:2;grid-row:1 / span 5;align-self:start;padding-top:4px}
     .sheetwrap{align-items:center}
     .sheet{border-radius:20px;max-height:86vh;margin-bottom:0}
     .sheetgrip{display:none}
@@ -626,6 +733,10 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 </header>
 
 <main>
+  <div class="viewtabs" role="tablist" aria-label="내 커피 기록 화면">
+    <button type="button" class="vt on" id="vtList" role="tab" aria-controls="panelMap" aria-selected="true">기록 리스트</button>
+    <button type="button" class="vt" id="vtPassport" role="tab" aria-controls="panelPassport" aria-selected="false">커피 패스포트</button>
+  </div>
   <div class="panels">
     <!-- ============ 내 지도 ============ -->
     <section class="panel active" id="panelMap" aria-label="내 커피 지도">
@@ -842,7 +953,35 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         <p class="savehint">사진은 이 기기에만, 글자 기록은 내 기록 코드로 함께 보관됩니다.</p>
       </div>
     </section>
+
   </div>
+
+    <!-- ============ 커피 패스포트 ============ -->
+    <section class="panel pp" id="panelPassport" aria-label="커피 패스포트" role="tabpanel">
+      <div class="phead">
+        <p class="kicker">Coffee passport</p>
+        <h2>내 커피 <em>패스포트</em></h2>
+        <p>마신 커피가 산지별 도장으로 찍힙니다. 지도와 도장을 눌러 보세요. 카드는 9:16 이미지로 저장됩니다.</p>
+      </div>
+
+      <div class="ppstage">
+        <div class="ppcard">
+          <canvas id="ppCanvas" width="1080" height="1920" role="img" aria-label="내 커피 패스포트 카드"></canvas>
+        </div>
+      </div>
+
+      <div class="ppempty" id="ppEmpty" hidden>
+        <p>아직 찍힌 도장이 없어요. 사진 한 장이면 첫 도장이 찍힙니다.</p>
+        <button class="btn terra" type="button" id="ppStart">첫 잔 기록하기</button>
+      </div>
+
+      <div class="ppchips" id="ppChips" role="group" aria-label="국가 빠른 필터"></div>
+
+      <div class="ppactions">
+        <button class="btn terra" type="button" id="ppSave">스토리 카드로 저장</button>
+        <p class="pphint" id="ppHint">1080×1920 PNG로 저장됩니다 · 지도·도장을 눌러 보세요</p>
+      </div>
+    </section>
 </main>
 
 <nav class="tabbar" aria-label="화면 전환">
@@ -1693,7 +1832,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   }
 
   /* ================= catalog (beans.json) ================= */
-  var BEANS = [], PLACES = [], PLACE_BY_ID = new Map(), BEAN_BY_ID = new Map(), COUNTRIES = [], dataReady = false;
+  var BEANS = [], PLACES = [], PLACE_BY_ID = new Map(), BEAN_BY_ID = new Map(), COUNTRIES = [], COUNTRY_EN = new Map(), REGION_EN = new Map(), dataReady = false;
   var dataPromise = null, catalogFails = 0;
 
   function normKo(s) { return String(s == null ? "" : s).toLowerCase().replace(/[^0-9a-z\uac00-\ud7a3]/g, ""); }
@@ -1738,6 +1877,12 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         BEAN_BY_ID = new Map(BEANS.map(function (b) { return [b.id, b]; }));
         COUNTRIES = PLACES.filter(function (p) { return p.kind === "country"; })
           .sort(function (a, b) { return (b.beanCount || 0) - (a.beanCount || 0); });
+        COUNTRY_EN = new Map();
+        REGION_EN = new Map();
+        PLACES.forEach(function (p) {
+          if (p.kind === "country" && p.name && p.nameEn && !COUNTRY_EN.has(p.name)) COUNTRY_EN.set(p.name, p.nameEn);
+          if (p.kind === "region" && p.name && p.nameEn) REGION_EN.set(p.country + "|" + p.name, p.nameEn);
+        });
         fillCountrySelect();
         dataReady = true;
         if (window.CI && CI.i18n) CI.i18n.useCatalog({ places: PLACES });
@@ -2011,11 +2156,16 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     });
   }
 
+  function refreshPassport() {
+    if (window.CIPassport) { try { CIPassport.refresh(); } catch (e) {} }
+  }
+
   function renderAll() {
     renderStats();
     renderMap();
     renderRecent();
     renderRank();
+    refreshPassport();
   }
 
   /* ================= sheet ================= */
@@ -2084,12 +2234,27 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   /* ================= view switching ================= */
   function setView(v) {
     var isMap = v === "map";
+    var isPassport = v === "passport";
+    var isAdd = !isMap && !isPassport;
     $("#panelMap").classList.toggle("active", isMap);
-    $("#panelAdd").classList.toggle("active", !isMap);
+    $("#panelAdd").classList.toggle("active", isAdd);
+    var ppPanel = $("#panelPassport");
+    if (ppPanel) ppPanel.classList.toggle("active", isPassport);
     $("#tabMap").classList.toggle("on", isMap);
-    $("#tabAdd").classList.toggle("on", !isMap);
+    $("#tabAdd").classList.toggle("on", isAdd);
     $("#tabMap").setAttribute("aria-selected", String(isMap));
-    $("#tabAdd").setAttribute("aria-selected", String(!isMap));
+    $("#tabAdd").setAttribute("aria-selected", String(isAdd));
+    var vtList = $("#vtList"), vtPass = $("#vtPassport");
+    if (vtList) {
+      vtList.classList.toggle("on", !isPassport);
+      vtList.setAttribute("aria-selected", String(!isPassport));
+    }
+    if (vtPass) {
+      vtPass.classList.toggle("on", isPassport);
+      vtPass.setAttribute("aria-selected", String(isPassport));
+    }
+    document.body.classList.toggle("pp-on", isPassport);
+    if (isPassport && window.CIPassport) setTimeout(function () { CIPassport.activate(); }, 20);
     if (isMap && map) setTimeout(function () { map.invalidateSize(); }, 60);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -2509,6 +2674,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         openSheet([rec], rec.country || rec.name, editing ? "수정한 기록" : "방금 남긴 기록", rec.placeId);
       }, 320);
       toast(editing ? "기록을 수정했어요" : "기록을 남겼어요 · 지도에 핀을 꽂았습니다");
+      if (window.CIPassport) setTimeout(function () { CIPassport.announce(rec); }, 260);
       $("#btnSave").disabled = false;
     });
   }
@@ -2721,6 +2887,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     $("#sheetBody").addEventListener("click", function (e) {
       var ed = e.target.closest("[data-edit]");
       if (ed) { startEdit(ed.getAttribute("data-edit")); return; }
+      var ppe = e.target.closest("[data-pp-edit]");
+      if (ppe) { closeSheet(); startEdit(ppe.getAttribute("data-pp-edit")); return; }
       var del = e.target.closest("[data-del]");
       if (!del) return;
       var id = del.getAttribute("data-del");
@@ -2794,6 +2962,150 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     });
   }
 
+  /* ================= 커피 패스포트 연결 =================
+     passport-card.js 가 이 페이지의 기록(localStorage·내 기록 코드)과 카탈로그(beans.json)를
+     읽어 9:16 도장 카드를 그립니다. 카드는 이 파일 안에서만 그리고, 저장은 PNG 한 장입니다. */
+  function countryEnName(ko) {
+    if (!ko) return "";
+    if (COUNTRY_EN.has(ko)) return COUNTRY_EN.get(ko);
+    for (var i = 0; i < PLACES.length; i++) {
+      if (PLACES[i].country === ko && PLACES[i].nameEn) return PLACES[i].nameEn;
+    }
+    return "";
+  }
+  function regionEnName(ko, country) { return REGION_EN.get((country || "") + "|" + ko) || ""; }
+
+  function starsPlain(n) {
+    var s = "";
+    for (var i = 1; i <= 5; i++) s += i <= n ? "★" : "☆";
+    return s;
+  }
+
+  function openPassportSheet(spec) {
+    var r = spec.rec;
+    var plc = r.placeId ? PLACE_BY_ID.get(r.placeId) : null;
+    var bean = r.beanId ? BEAN_BY_ID.get(r.beanId) : null;
+    var dims = {};
+    try { dims = window.CIPassport._dims(spec, 260); } catch (e) { dims = { w: 260, h: 260 }; }
+    var svg = "";
+    try { svg = window.CIPassport.stampSVG(spec, dims.w, dims.h, {}); } catch (e) { svg = ""; }
+
+    var origin = [r.country, r.region, r.farm].filter(Boolean).join(" · ") || "산지 미지정";
+    var elev = (plc && plc.elevation) || "";
+    var proc = (bean && bean.process) || "";
+    var procEn = spec.procEn || "";
+    var rows = [];
+    rows.push(["국가", r.country || "—"]);
+    rows.push(["농장·산지", r.farm || (plc && plc.kind === "farm" ? plc.name : r.region) || "—"]);
+    rows.push(["고도", elev || (spec.elevMax ? (spec.elevMax.toLocaleString("ko-KR") + "m") : "—")]);
+    rows.push(["가공", proc ? proc + (procEn ? " · " + procEn : "") : (procEn || "—")]);
+    rows.push(["마신 날", fmtDate(r.date) || "—"]);
+    rows.push(["별점", r.rating ? starsPlain(r.rating) : "—"]);
+    if (r.cafe) rows.push(["마신 곳", r.cafe]);
+
+    var link = r.beanId ? "./?bean=" + encodeURIComponent(r.beanId)
+      : r.placeId ? "./?place=" + encodeURIComponent(r.placeId) : "";
+
+    $("#sheetTitle").textContent = r.name || spec.midText || "도장";
+    $("#sheetKicker").textContent = "Passport stamp · " + (spec.topText || "");
+    $("#sheetBody").innerHTML =
+      '<div class="ppdetail">' +
+        '<div class="stamp">' + svg + "</div>" +
+        '<div><p class="ppd-origin">' + esc(origin) + "</p>" +
+          '<p class="ppd-meta">' + esc(spec.topText || "") + (spec.month ? " · 20" + spec.month : "") +
+          (r.rating ? " · " + starsPlain(r.rating) : "") + "</p></div>" +
+      "</div>" +
+      (r.photoId ? '<div class="ppphoto" data-photo="' + esc(r.photoId) + '"><div class="none">사진 불러오는 중…</div></div>' : "") +
+      '<dl class="pprows">' + rows.map(function (x) {
+        return "<div><dt>" + esc(x[0]) + "</dt><dd>" + esc(x[1]) + "</dd></div>";
+      }).join("") + "</dl>" +
+      (r.note ? '<p class="ppnote">' + esc(r.note) + "</p>" : "") +
+      '<div class="ppacts">' +
+        (link ? '<a href="' + link + '">산지 정보 보기 →</a>' : "") +
+        '<button type="button" data-pp-edit="' + esc(r.id) + '">기록 수정</button>' +
+      "</div>";
+    $("#sheetWrap").hidden = false;
+    document.body.style.overflow = "hidden";
+    hydratePhotos([r]);
+  }
+
+  window.CIPassportBridge = {
+    records: function () { return records; },
+    place: function (id) { return id ? (PLACE_BY_ID.get(id) || null) : null; },
+    bean: function (id) { return id ? (BEAN_BY_ID.get(id) || null) : null; },
+    countryEn: countryEnName,
+    regionEn: regionEnName,
+    toast: toast,
+    goRecord: function () { setView("add"); },
+    openDetail: function (spec) { openPassportSheet(spec); },
+    onRender: function (m) {
+      var empty = $("#ppEmpty");
+      if (empty) empty.hidden = !!(m && m.recs && m.recs.length);
+      var save = $("#ppSave");
+      if (save) {
+        var none = !(m && m.recs && m.recs.length);
+        save.disabled = none;
+        save.setAttribute("aria-disabled", none ? "true" : "false");
+      }
+      var hint = $("#ppHint");
+      if (hint && m && m.recs && m.recs.length) {
+        hint.textContent = m.pages > 1
+          ? "카드 안 ‹ › 로 페이지를 넘깁니다 · 1080×1920 PNG 저장"
+          : "1080×1920 PNG로 저장됩니다 · 지도·도장을 눌러 보세요";
+      }
+    }
+  };
+
+
+  /* ================= 커피 패스포트 화면 ================= */
+  function initPassport() {
+    var vtList = $("#vtList"), vtPass = $("#vtPassport");
+    if (vtList) vtList.addEventListener("click", function () { setView("map"); });
+    if (vtPass) vtPass.addEventListener("click", function () {
+      setView("passport");
+      if (window.gtag) { try { gtag("event", "passport_open", { tab: "log" }); } catch (e) {} }
+    });
+    if (window.CIPassport) window.CIPassport.init(window.CIPassportBridge);
+  }
+
+  /* 산지·농장 상세의 [패스포트에 도장 찍기] 로 넘어올 때(?stamp=) —
+     이미 그 커피를 마신 기록이 있으면 패스포트 탭에서 도장을 찍어 주고,
+     없으면 기록 화면에서 그 커피를 골라 두고 기다립니다. */
+  function applyStampParams() {
+    var sp;
+    try { sp = new URLSearchParams(location.search); } catch (e) { return; }
+    var key = sp.get("stamp");
+    var toPassport = sp.get("pp") === "1";
+    if (!key) {
+      if (toPassport) setView("passport");
+      return;
+    }
+    loadCatalog().then(function () {
+      var hit = null;
+      for (var i = 0; i < records.length; i++) {
+        var r = records[i];
+        if (r.beanId === key || r.placeId === key) { hit = r; break; }
+      }
+      if (hit) {
+        setView("passport");
+        if (hit.country) { try { CIPassport.setFilter(hit.country); } catch (e) {} }
+        setTimeout(function () { if (window.CIPassport) CIPassport.announce(hit); }, 420);
+        toast("이미 찍힌 도장이에요 · " + (hit.name || ""));
+        return;
+      }
+      var plc = PLACE_BY_ID.get(key);
+      var bean = BEAN_BY_ID.get(key);
+      var q = (plc && plc.name) || (bean && bean.region) || "";
+      setView("add");
+      var inp = $("#q");
+      if (inp && q) {
+        inp.value = q;
+        inp.dispatchEvent(new Event("input"));
+      }
+      toast("이 커피를 기록하면 패스포트에 도장이 찍힙니다");
+    });
+  }
+
   /* ================= boot ================= */
   function boot() {
     loadRecords();
@@ -2802,9 +3114,11 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     buildTags();
     bind();
     initRank();
+    initPassport();
     renderAll();
-    loadCatalog();
+    loadCatalog().then(function () { refreshPassport(); });
     applyOriginParams();
+    applyStampParams();
     initSync();
     window.addEventListener("storage", function (e) {
       if (e.key === LS_KEY) { loadRecords(); renderAll(); }
@@ -2826,5 +3140,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <script src="qrcode.min.js?v=20261122e"></script>
 <script src="story-map-land.js?v=20261126a"></script>
 <script src="story-card.js?v=20261127a"></script>
+<script src="passport-map-data.js?v=20261207a"></script>
+<script src="passport-card.js?v=20261207a"></script>
 </body>
 </html>
