@@ -76,6 +76,14 @@
     var base = c.measureText(text).width;
     return base + (tracking || 0) * Math.max(0, String(text).length - 1);
   }
+  /* 글자가 기준선 위로 올라가는 높이 — 한글은 라틴 대문자(0.72em)보다 조금 높습니다 */
+  function textAscent(text, size, weight, fam) {
+    var c = mctx();
+    c.font = fontStr(size, weight, fam);
+    var m = c.measureText(String(text || ""));
+    var a = m && m.actualBoundingBoxAscent;
+    return (isFinite(a) && a > 0) ? a : size * 0.72;
+  }
 
   /* ---------- 기록 → 도장 모델 ---------- */
   function enOf(name, bridge) {
@@ -354,7 +362,7 @@
           var oOver = false;
           for (var oli = 0; oli < lines.length; oli++) {
             var obase = obTop + oli * lineH;
-            var oyEdge = Math.max(Math.abs(obase), Math.abs(obase - midSize * 0.72));
+            var oyEdge = Math.max(Math.abs(obase), Math.abs(obase - textAscent(lines[oli], midSize, 700, STAMP_FONT)));
             var ok2 = 1 - (oyEdge * oyEdge) / (ovalRy * ovalRy);
             var ohalf = ok2 > 0 ? (ovalRx - 10) * Math.sqrt(ok2) : 0;
             if (ohalf * 2 < textW(lines[oli], midSize, 700, STAMP_FONT, midTracking)) { oOver = true; break; }
