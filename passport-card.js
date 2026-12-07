@@ -234,11 +234,17 @@
       "H" + (-x + k) + "L" + (-x) + " 0z";
   }
 
+  /* 타원 도장은 납작해서 두 링 사이 여백이 좁습니다. 그 여백 폭(inset 단위)을 도장 폭에
+     비례해 넓히고, 원호 글자를 그 여백의 한가운데에 앉혀야 글자가 링 선을 넘지 않습니다. */
+  function ovalBand(w) { return Math.max(18, Math.round(w * 0.07)); }
+  function ovalInnerInset(w) { return 12.6 + ovalBand(w); }   /* 안쪽 링 경로의 inset */
+
   function frameSpec(shape, w, h) {
     var out = [];
     if (shape === "oval") {
+      var oIns = ovalInnerInset(w);
       out.push({ d: ellipsePath(w / 2 - 6, h / 2 - 6), w: 10 });
-      out.push({ d: ellipsePath(w / 2 - 30, h / 2 - 30), w: 3.2 });
+      out.push({ d: ellipsePath(w / 2 - oIns, h / 2 - oIns), w: 3.2 });
     } else if (shape === "rect") {
       var r = Math.min(w, h) * 0.13;
       out.push({ d: roundRectPath(w - 13, h - 13, r), w: 10.5 });
@@ -282,15 +288,22 @@
     var texts = [];
     var isRound = shape === "ring" || shape === "doubleRing";
     var R = w / 2, ry = h / 2;
-    var innerW = shape === "rect" ? w - 118 : shape === "hex" ? w - 150 : w * 0.78;
+    var innerW = shape === "rect" ? w - 118 : shape === "hex" ? w - 150
+      : shape === "oval" ? 2 * (w / 2 - ovalInnerInset(w) - 6) : w * 0.78;
+    /* 타원: 안쪽 링 안쪽 반지름 — 이 타원 밖으로 글자가 나가면 링과 겹칩니다 */
+    var ovalRx = w / 2 - ovalInnerInset(w), ovalRy = h / 2 - ovalInnerInset(w);
 
     /* ── 위: 국가 ── */
     var topWant = Math.round(w * 0.085);
     var topSize = topWant, topTracking = 0, topLines = [spec.topText];
     if (isRound || shape === "oval") {
       /* 호를 따라 쓰므로, 글자 폭 합이 호 길이를 넘지 않게 크기를 줄입니다 */
-      var arcRx = isRound ? R * 0.76 : (w / 2) * 0.86;
-      var maxArc = (isRound ? 1.15 * R : 1.02 * (w / 2));
+      var arcMid = 11 + ovalBand(w) / 2;                    /* 바깥 링 안쪽 모서리와 안쪽 링 바깥 모서리의 중앙 */
+      var arcRx = isRound ? R * 0.76 : (w / 2) - arcMid;
+      var maxArc = (isRound ? 1.15 * R : 1.18 * arcRx);
+      if (!isRound) {                                       /* 타원은 여백 폭에 맞춰 조금 작게 */
+        topSize = Math.round(w * 0.064);
+      }
       topTracking = topSize * 0.24;
       var totalTop = textW(spec.topText, topSize, 700, STAMP_FONT, topTracking);
       if (totalTop > maxArc) {
@@ -298,7 +311,7 @@
         topTracking = topSize * 0.24;
       }
       if (isRound) texts.push({ t: spec.topText, arc: { rx: arcRx, ry: arcRx, theta: -Math.PI / 2, dir: 1 }, size: topSize, weight: 700, ls: topTracking });
-      else texts.push({ t: spec.topText, arc: { rx: arcRx, ry: ry * 0.86, theta: -Math.PI / 2, dir: 1 }, size: topSize, weight: 700, ls: topTracking });
+      else texts.push({ t: spec.topText, arc: { rx: arcRx, ry: (h / 2) - arcMid, theta: -Math.PI / 2, dir: 1 }, size: topSize, weight: 700, ls: topTracking });
     } else {
       topLines = wrapWords(spec.topText, innerW * 0.92, topWant, 700, STAMP_FONT, 0);
       if (topLines.length > 2) topLines = [topLines[0], topLines.slice(1).join(" ")];
@@ -333,6 +346,25 @@
     var procSize = Math.round(w * 0.043);
 
     if (isRound || shape === "oval") {
+      if (shape === "oval") {
+        /* 안쪽 타원이 좁아졌으니, 줄마다 그 높이에서의 타원 폭을 넘지 않게 크기를 줄입니다 */
+        for (var oguard = 0; oguard < 12; oguard++) {
+          var obH = (lines.length - 1) * lineH + midSize;
+          var obTop = -ry * 0.04 - obH / 2 + midSize * 0.34;
+          var oOver = false;
+          for (var oli = 0; oli < lines.length; oli++) {
+            var obase = obTop + oli * lineH;
+            var oyEdge = Math.max(Math.abs(obase), Math.abs(obase - midSize * 0.72));
+            var ok2 = 1 - (oyEdge * oyEdge) / (ovalRy * ovalRy);
+            var ohalf = ok2 > 0 ? (ovalRx - 10) * Math.sqrt(ok2) : 0;
+            if (ohalf * 2 < textW(lines[oli], midSize, 700, STAMP_FONT, midTracking)) { oOver = true; break; }
+          }
+          if (!oOver) break;
+          midSize = Math.round(midSize * 0.94);
+          midTracking = midSize * 0.035;
+          lineH = midSize * 1.13;
+        }
+      }
       var midBlockH = (lines.length - 1) * lineH + midSize;
       var midTop = (shape === "oval" ? -ry * 0.04 : -R * 0.06) - midBlockH / 2 + midSize * 0.34;
       lines.forEach(function (ln, i) {
@@ -346,8 +378,12 @@
       if (botText) {
         if (isRound) texts.push({ t: botText, arc: { rx: R * 0.72, ry: R * 0.72, theta: Math.PI / 2, dir: -1 }, size: botSize, weight: 700, ls: botSize * 0.16 });
         else {
-          var bsz2 = Math.min(botSize, fitSize(botText, botSize, Math.round(w * 0.032), (w / 2) * 1.12, 700, STAMP_FONT, botSize * 0.16));
-          texts.push({ t: botText, x: 0, y: ry * 0.56, size: bsz2, weight: 700, ls: bsz2 * 0.16, align: "center" });
+          /* 아래 고도·기록월은 곧은 줄 — 안쪽 타원 폭 안에 들어오도록 크기를 맞춥니다 */
+          var oBotY = ry * 0.56;
+          var obK = 1 - (oBotY * oBotY) / (ovalRy * ovalRy);
+          var obAvail = obK > 0 ? 2 * (ovalRx - 10) * Math.sqrt(obK) : (w / 2) * 0.9;
+          var bsz2 = Math.min(botSize, fitSize(botText, botSize, Math.round(w * 0.030), obAvail, 700, STAMP_FONT, botSize * 0.16));
+          texts.push({ t: botText, x: 0, y: oBotY, size: bsz2, weight: 700, ls: bsz2 * 0.16, align: "center" });
         }
       }
     } else {
