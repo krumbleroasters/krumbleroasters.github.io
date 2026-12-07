@@ -547,7 +547,11 @@
             th += t.arc.dir * d / speed;
           }
           var px = t.arc.rx * Math.cos(th), py = t.arc.ry * Math.sin(th);
-          var rot = Math.atan2(-t.arc.rx * Math.sin(th) * t.arc.dir, t.arc.ry * Math.cos(th) * t.arc.dir) * 180 / Math.PI;
+          /* 글자 진행 방향(접선) = (-rx sinθ, ry cosθ)·dir — Canvas drawArcText 와 같은 식.
+             atan2(dx, dy) 로 넘기면 위·아래 호가 뒤집히므로 반드시 (dy, dx) 순서 */
+          var dx = -t.arc.rx * Math.sin(th) * t.arc.dir;
+          var dy = t.arc.ry * Math.cos(th) * t.arc.dir;
+          var rot = Math.atan2(dy, dx) * 180 / Math.PI;
           out.push('<text x="' + px.toFixed(2) + '" y="' + py.toFixed(2) + '" font-size="' + t.size + '" font-weight="700" text-anchor="middle" transform="rotate(' + rot.toFixed(2) + " " + px.toFixed(2) + " " + py.toFixed(2) + ')" dy="' + (t.size * 0.34).toFixed(1) + '">' + esc(t.t[i]) + "</text>");
           acc += widths[i] + (t.ls || 0);
         }
