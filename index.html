@@ -1199,6 +1199,27 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     border-radius:999px;background:#F5E8D4;font-size:9px;line-height:1;color:#8A5A2B;
   }
   .pskw button:hover i{background:var(--terra);color:#FFF8EF}
+
+  /* ---------- 지도 아래 정적 소개 — 크롤러와 첫 방문자가 지도 없이도 읽는 글 ---------- */
+  .intro{background:#fff;border-top:1px solid var(--hairline);padding:56px 22px 24px}
+  .intro-in{max-width:860px;margin:0 auto}
+  .intro-kick{margin:0;font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--ink-48);text-transform:uppercase}
+  .intro h2{margin:10px 0 14px;font-size:clamp(24px,4.2vw,34px);line-height:1.22;letter-spacing:-.03em;font-weight:600;color:var(--ink);word-break:keep-all}
+  .intro h2 em{font-style:normal;color:var(--primary,#14452b)}
+  .intro-lead{margin:0 0 8px;font-size:16px;line-height:1.8;color:var(--ink-mid,#333);word-break:keep-all;max-width:64ch}
+  .intro-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 30px;margin:34px 0 0}
+  .intro-cols b{display:block;font-size:14px;font-weight:600;color:var(--ink);margin-bottom:6px}
+  .intro-cols p{margin:0;font-size:13.5px;line-height:1.8;color:var(--ink-soft,#5a5148);word-break:keep-all}
+  .intro-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:34px 0 0;padding-top:20px;border-top:1px solid var(--hairline)}
+  .intro-links .lb{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--ink-48);text-transform:uppercase}
+  .intro-links a{font-size:13.5px;color:var(--primary,#14452b);text-decoration:none;border-bottom:1px solid rgba(20,69,43,.3);padding-bottom:1px}
+  .intro-links a:hover{border-bottom-color:var(--primary,#14452b)}
+  .intro-foot{margin:22px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-48)}
+  @media(max-width:720px){
+    .intro{padding:40px 18px 18px}
+    .intro-cols{grid-template-columns:1fr;gap:18px;margin-top:26px}
+    .intro-lead{font-size:15px}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -1247,6 +1268,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
           <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
           <div class="navdrop-menu" role="menu" hidden>
             <a role="menuitem" href="guide.html">가이드</a>
+            <a role="menuitem" href="columns/">칼럼</a>
             <a role="menuitem" href="competitions.html">커피대회</a>
             <a role="menuitem" href="research.html">학술자료</a>
             <a role="menuitem" href="hotissues.html">핫이슈</a>
@@ -1304,9 +1326,9 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   </section>
 
   <div class="browse" id="browse">
-    <p class="lede">한 잔이 시작된 곳<em>.</em>
+    <h1 class="lede">한 잔이 시작된 곳<em>.</em>
       <small id="ledeSub">마시거나 사 간 원두의 산지·농장을 지도에서 만나보세요.</small>
-    </p>
+    </h1>
 
     <!-- 첫 방문 1회 안내 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
     <aside class="onboard" id="onboard" hidden aria-label="처음 오신 분께">
@@ -1333,9 +1355,44 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
     <main class="sheet" id="sheet"></main>
 
+    <!-- 지도 아래 정적 소개 — JS가 그리는 지도·목록과 별개로, 크롤러와 처음 온 방문자가 읽는 글 -->
+    <section class="intro" id="about-site" aria-labelledby="aboutSiteTitle">
+      <div class="intro-in">
+        <p class="intro-kick">ONCOFFEELOG · 온커피로그</p>
+        <h2 id="aboutSiteTitle">한 잔이 시작된 곳을, <em>지도 위에</em></h2>
+        <p class="intro-lead">원두 봉투에 적힌 예가체프, 후일라, 보케테. 이름은 봤지만 어디인지 알기 어렵습니다. 온커피로그는 국내와 일본에 유통되는 생두 3,000여 종을 산지·농장 단위로 정리해, 한 잔이 시작된 곳을 지도에서 확인할 수 있게 만든 무료 서비스입니다. 크럼블로스터스가 로스터리와 카페를 운영하며 만든 도구입니다.</p>
+        <p class="intro-lead" style="margin-top:16px">쓰는 방법은 간단합니다. 원두 봉투에 적힌 이름을 검색창에 그대로 넣으면 산지·농장·품종·가공방식·컵노트까지 한 번에 찾습니다. 봉투 사진을 찍어 글자로 찾을 수도 있고, 사진은 기기 밖으로 나가지 않습니다. 지도에서 핀을 누르면 그 산지에서 온 생두 목록과 좌표의 근거가 함께 열립니다. 마신 커피는 ‘내 커피 기록’에 남겨 나만의 지도로 쌓을 수 있습니다.</p>
+        <p class="intro-lead" style="margin-top:16px">산지 이름이 낯설 때는 가이드와 칼럼을 먼저 읽어 보세요. 주요 산지 13곳의 고도·품종·가공 관행, 가공방식 50종의 차이, 로스팅과 추출의 원리를 정리해 두었습니다. 학술자료에는 로스팅·가공·산지·추출 논문 190편의 서지정보와 한국어 요약, 원문을 번역한 5편이 있습니다.</p>
+        <div class="intro-cols">
+          <div>
+            <b>무엇을 담았나</b>
+            <p>생두 3,000여 종, 산지·농장 730여 곳, 39개국. 농장 470여 곳은 생산자·연혁·수상 기록을 공식 자료로 확인해 카드에 담았습니다. 옥션·CoE 기록과 커피대회 일정, 커피 논문 190편도 함께 정리합니다.</p>
+          </div>
+          <div>
+            <b>어떻게 확인하나</b>
+            <p>좌표는 농장·마을·산지·국가 가운데 확인된 단계까지만 찍고 카드에 그 단계를 밝힙니다. 추정으로 핀을 찍지 않습니다. 농장의 연혁과 수상은 농장 공식 페이지와 대회 주최 측 발표로 교차 확인합니다.</p>
+          </div>
+          <div>
+            <b>무엇을 싣지 않나</b>
+            <p>생두 매입가와 생두별 수입사·공급사명, 낙찰가는 공개하지 않습니다. 이 지도는 손님이 산지를 확인하는 화면이고, 매입 정보는 공개할 성격의 정보가 아니라고 봤습니다.</p>
+          </div>
+        </div>
+        <div class="intro-links">
+          <span class="lb">더 읽기</span>
+          <a href="guide.html">산지 가이드</a>
+          <a href="columns/">커피 칼럼</a>
+          <a href="farms.html">농장 아카이브</a>
+          <a href="research.html">학술자료</a>
+          <a href="about.html">이 지도 소개</a>
+          <a href="contact.html">문의</a>
+        </div>
+        <p class="intro-foot">원두 봉투의 이름을 검색창에 넣거나, 지도 핀을 눌러 보세요. 핀의 숫자는 그곳에서 온 생두가 몇 종인지입니다. 자료는 매일 새벽 갱신하고, 틀린 정보는 확인 후 고칩니다.</p>
+      </div>
+    </section>
+
     <div class="foot pagefoot">
     <span class="footbrand" data-ci-skip><img src="assets/ocl-mark-64.png" width="24" height="24" alt="ONCOFFEELOG OCL 로고" /> <b>ONCOFFEELOG</b> · 온커피로그 · 손님용 산지 지도 · KRUMBLE ROASTERS</span><br>
-    <a href="guide.html">산지 가이드</a> · <a href="farms.html">농장 아카이브</a> · <a href="log.html">내 커피 기록</a> · <a href="competitions.html">커피대회</a> · <a href="research.html">학술자료</a> · <a href="hotissues.html">핫이슈</a> · <a href="importers.html">수입사 안내</a> · <a href="qr.html">QR 만들기</a> · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a>
+    <a href="guide.html">산지 가이드</a> · <a href="columns/">칼럼</a> · <a href="farms.html">농장 아카이브</a> · <a href="log.html">내 커피 기록</a> · <a href="competitions.html">커피대회</a> · <a href="research.html">학술자료</a> · <a href="hotissues.html">핫이슈</a> · <a href="importers.html">수입사 안내</a> · <a href="qr.html">QR 만들기</a> · <a href="about.html">소개</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a> · <a href="contact.html">문의</a>
     <span class="footmeta">
       <a class="ig" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener" aria-label="온커피로그 인스타그램 @oncoffeelog (새 창)">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg>
@@ -4036,9 +4093,14 @@ async function psHandleFile(file) {
     const searchForm = $("#searchForm");
     if (searchForm) {
       let tick = false;
+      /* 지도 아래 정적 소개(#about-site)를 읽는 동안에는 사진 버튼이 글을 가리지 않게 숨깁니다. */
+      const introEl = document.getElementById("about-site");
       const sync = () => {
         tick = false;
-        camFab.classList.toggle("on", searchForm.getBoundingClientRect().bottom < 0);
+        const formGone = searchForm.getBoundingClientRect().bottom < 0;
+        const r = introEl ? introEl.getBoundingClientRect() : null;
+        const overIntro = !!r && r.top < innerHeight && r.bottom > 0;
+        camFab.classList.toggle("on", formGone && !overIntro);
       };
       const onScroll = () => { if (!tick) { tick = true; requestAnimationFrame(sync); } };
       addEventListener("scroll", onScroll, { passive: true });

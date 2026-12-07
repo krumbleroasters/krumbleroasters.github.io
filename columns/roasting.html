@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3586645783677633" crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) — GA4 방문 통계: 온커피로그 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89MN0XMENB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-89MN0XMENB');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#000000" />
+<title>로스팅 곡선 읽는 법 — 세 구간과 숫자들 · 온커피로그 칼럼</title>
+<meta name="description" content="생두가 원두가 되는 동안 무슨 일이 일어나는지, 건조·마이야르·디벨롭먼트 세 구간과 1차 크랙, DTR, RoR, 배출 온도를 로스터 실무 눈높이에서 정리했습니다. 색과 시간, 프로파일에 대한 학술자료의 결론도 함께 담았습니다." />
+<link rel="canonical" href="https://oncoffeelog.com/columns/roasting.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="로스팅 곡선 읽는 법 — 세 구간과 숫자들" />
+<meta property="og:description" content="건조·마이야르·디벨롭먼트 세 구간, 1차 크랙, DTR, RoR. 로스팅 중 원두 안에서 벌어지는 일을 숫자와 함께 읽습니다." />
+<meta property="og:url" content="https://oncoffeelog.com/columns/roasting.html" />
+<meta property="og:site_name" content="온커피로그 ONCOFFEELOG" />
+<meta name="twitter:card" content="summary" />
+<link rel="alternate" hreflang="ko" href="https://oncoffeelog.com/columns/roasting.html" />
+<link rel="alternate" hreflang="x-default" href="https://oncoffeelog.com/columns/roasting.html" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../site.css?v=20261205d" />
+<link rel="stylesheet" href="../site-tools.css?v=20261205a" />
+<link rel="icon" href="../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/ocl-fav-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/ocl-fav-16.png" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"로스팅 곡선 읽는 법 — 세 구간과 숫자들","description":"생두가 원두가 되는 동안 벌어지는 화학 변화와 1차 크랙, DTR, RoR, 배출 온도를 정리한 칼럼.","url":"https://oncoffeelog.com/columns/roasting.html","mainEntityOfPage":"https://oncoffeelog.com/columns/roasting.html","inLanguage":"ko","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@type":"Organization","name":"온커피로그 편집 (ONCOFFEELOG)","url":"https://oncoffeelog.com/about.html"},"publisher":{"@type":"Organization","name":"크럼블로스터스 (KRUMBLE ROASTERS)","url":"https://oncoffeelog.com/"},"isAccessibleForFree":true}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="../" data-ci-skip>
+    <img class="oclmark" src="../assets/ocl-mark-64.png" width="26" height="26" alt="" />
+    <b>ONCOFFEELOG <i>·</i> 온커피로그</b>
+  </a>
+  <nav class="nav" aria-label="주요 메뉴">
+      <a href="../qr.html" class="nav-qr">QR 만들기</a>
+      <a href="../log.html">내 커피 기록</a>
+      <a href="../farms.html">농장 아카이브</a>
+      <div class="navdrop" data-navdrop>
+        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
+        <div class="navdrop-menu" role="menu" hidden>
+          <a role="menuitem" href="../guide.html">가이드</a>
+          <a role="menuitem" href="./" aria-current="page">칼럼</a>
+          <a role="menuitem" href="../competitions.html">커피대회</a>
+          <a role="menuitem" href="../research.html">학술자료</a>
+          <a role="menuitem" href="../hotissues.html">핫이슈</a>
+          <a role="menuitem" href="../importers.html">수입사 안내</a>
+        </div>
+      </div>
+    </nav>
+  <div class="topright">
+    <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
+  </div>
+</header>
+
+<main class="wrap narrow">
+
+  <div class="hero">
+    <p class="kicker">Column 01 · Roasting</p>
+    <h1>로스팅 곡선을 읽는 법<br><em>세 구간과 숫자들</em></h1>
+    <p class="lede">생두를 넣고 불을 올리면, 원두 안에서는 수분이 빠지고 당과 아미노산이 반응합니다. 로스터가 보는 숫자는 그 변화를 뒤늦게 따라가는 표시일 뿐입니다. 숫자가 무엇을 가리키는지 알면, 다른 로스터의 프로파일을 그대로 베끼지 않아도 됩니다.</p>
+    <p class="updated">2026년 12월 7일 · 온커피로그 편집 · 읽는 시간 약 9분</p>
+    <nav class="toc" aria-label="이 글의 목차">
+      <a href="#s1">세 구간</a>
+      <a href="#s2">1차 크랙</a>
+      <a href="#s3">DTR</a>
+      <a href="#s4">RoR</a>
+      <a href="#s5">색과 시간</a>
+      <a href="#s6">배출과 냉각</a>
+      <a href="#sources">자료</a>
+    </nav>
+  </div>
+
+  <p>로스팅을 처음 배울 때 가장 헷갈리는 것은 온도입니다. 어떤 자료는 1차 크랙을 196°C라고 하고, 어떤 자료는 205°C라고 합니다. 둘 다 틀리지 않았습니다. 재는 위치가 다르기 때문입니다.</p>
+  <p>로스터의 온도계는 드럼 안 공기, 드럼 금속, 원두 더미, 또는 배기 덕트를 잽니다. 같은 순간에도 네 값은 수십 도씩 벌어집니다. 그래서 프로파일을 이야기할 때는 <strong>무엇을 잰 온도인지</strong>를 먼저 밝혀야 합니다. 다른 로스터의 곡선을 그대로 옮겨 와서 “1차 크랙이 8분에 와야 한다”고 맞추면, 기계가 다른 만큼 결과도 달라집니다.</p>
+
+  <section id="s1">
+    <h2><span class="n">1</span>세 구간 — 건조, 마이야르, 디벨롭먼트</h2>
+    <p class="sub">로스팅은 편의상 세 구간으로 나눕니다. 경계는 원두 온도로 대개 150°C와 1차 크랙입니다.</p>
+
+    <h3>건조 — 물이 빠지는 시간</h3>
+    <p>생두에는 10~12%의 수분이 들어 있습니다. 로스팅 초반의 일은 이 물을 빼는 것입니다. 원두 온도가 150°C에 닿을 때까지를 건조 구간이라고 부릅니다. 이 구간이 너무 짧으면 겉만 먼저 타고 속이 덜 익습니다. 티핑(끝이 탄 자국)이나 스코칭(표면이 눌린 자국)이 여기서 생깁니다.</p>
+    <p>흥미로운 것은 물이 생각보다 늦게 빠진다는 점입니다. 5kg 드럼 로스터로 일곱 가지 프로파일을 비교한 2026년 연구에서는, 변색이 시작되기 전의 이른바 ‘건조 단계’가 전체 수분 손실의 약 40%만 차지했습니다. 나머지는 변색 이후에 빠집니다. “건조 구간에서 물을 다 빼야 한다”는 말은 그래서 정확하지 않습니다.</p>
+
+    <h3>마이야르 — 향의 대부분이 만들어지는 시간</h3>
+    <p>150°C를 넘으면 아미노산과 환원당이 반응해 갈색 색소(멜라노이딘)와 수백 가지 향 성분이 생깁니다. 빵 껍질이 갈색이 되는 것과 같은 반응입니다. 이때 피라진(구운 견과·곡물), 푸란(캐러멜), 티오펜 같은 계열이 만들어집니다. 설탕이 녹아 캐러멜이 되는 반응도 170°C 무렵부터 겹칩니다.</p>
+    <p>클로로겐산은 160~170°C부터 분해되기 시작해 190~210°C에서 본격적으로 줄어듭니다. 이 성분은 생두에 많고, 로스팅이 진행될수록 줄면서 쓴맛과 떫은맛의 균형이 바뀝니다. “마이야르 구간이 향의 8할”이라고 말하는 로스터가 많은 이유는 이 구간이 가장 길고, 온도 상승 속도에 따라 단맛과 산미의 비율이 크게 달라지기 때문입니다.</p>
+
+    <h3>디벨롭먼트 — 크랙 이후의 결정</h3>
+    <p>1차 크랙이 지나면 원두는 다공질이 되고, 남은 반응은 훨씬 빨리 진행됩니다. 같은 2분이라도 크랙 전의 2분과 크랙 후의 2분은 전혀 다른 무게를 가집니다. 그래서 로스터는 크랙 이후의 시간을 따로 재고, 그 비율을 DTR(Development Time Ratio)이라고 부릅니다.</p>
+    <div class="note">
+      <p><b>구간별 대략의 온도</b> — 원두 온도 기준입니다. 로스터와 프로브 위치에 따라 몇 도씩 달라집니다.</p>
+      <p>건조 ~150°C · 마이야르·캐러멜화 150~195°C · 1차 크랙 195~205°C · 디벨롭·2차 크랙 205°C 이상</p>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span class="n">2</span>1차 크랙은 무엇이 터지는 소리인가</h2>
+    <p class="sub">팝콘과 비슷한 소리지만, 터지는 것은 껍질이 아니라 세포벽입니다.</p>
+    <p>로스팅 중 원두 안에는 수증기와 이산화탄소가 쌓입니다. 압력이 세포벽의 강도를 넘으면 벽이 갈라지고, 그때 소리가 납니다. 이 순간 원두 안 수분은 3~5%까지 떨어지고, 부피는 로스팅 전의 두 배 가까이 커집니다. 질량은 대개 15~18% 줄어듭니다. 줄어든 무게의 대부분은 물입니다.</p>
+    <p>1차 크랙은 한순간에 끝나지 않습니다. 보통 1~3분에 걸쳐 배치 전체가 터집니다. 밀도가 높은 원두가 늦게 터지고, 수분이 고르지 않으면 소리가 듬성듬성합니다. 그래서 로스터는 첫 소리만 듣지 않고, 소리의 밀도와 리듬을 함께 봅니다. 소리가 고르게 이어지면 배치 전체가 비슷하게 익고 있다는 신호입니다.</p>
+    <p>크랙 직후의 원두는 마실 수는 있지만 최적은 아닙니다. 마이야르 반응은 진행 중이고, 안쪽은 아직 덜 익었습니다. 겉색만 보고 일찍 내리면 풀 냄새나 떫은맛이 남습니다.</p>
+  </section>
+
+  <section id="s3">
+    <h2><span class="n">3</span>DTR — 크랙 이후에 쓴 시간의 비율</h2>
+    <p class="sub">총시간이 다른 로스팅끼리 비교하려면 절대 시간이 아니라 비율로 봐야 합니다.</p>
+    <p>총 10분 로스팅에서 8분에 1차 크랙이 왔다면 디벨롭먼트 타임은 2분, DTR은 20%입니다. 같은 2분이라도 총시간이 12분이면 DTR은 17%로 낮아집니다. 스페셜티 로스팅에서 흔히 말하는 범위는 15~25%입니다. 그 아래로 내려가면 덜 익은 맛(풀, 곡물, 떫음)이, 위로 올라가면 탄 맛과 쓴맛이 앞섭니다.</p>
+    <p>다만 DTR은 만능 지표가 아닙니다. 크랙 이후의 온도 상승 속도가 함께 봐야 합니다. 같은 20%라도 크랙 후 온도를 빠르게 올린 20%와 천천히 올린 20%는 다른 커피입니다. 학술자료에서도 디벨롭먼트 타임을 바꾸면 관능 프로파일과 화학 조성이 함께 달라진다는 결과가 나옵니다. 온커피로그가 번역해 둔 <a class="link" href="../research/alstrup-2020.html">Alstrup(2020) 논문</a>이 이 주제를 NMR과 GC–MS로 추적했습니다.</p>
+  </section>
+
+  <section id="s4">
+    <h2><span class="n">4</span>RoR — 온도가 오르는 속도</h2>
+    <p class="sub">RoR(Rate of Rise)은 분당 온도 상승폭입니다. 곡선의 기울기라고 보면 됩니다.</p>
+    <p>로스팅 그래프에서 원두 온도는 계속 오르지만, 상승 속도는 점점 줄어드는 것이 정상입니다. 물이 빠지고 반응이 진행되면서 열을 쓰는 방식이 바뀌기 때문입니다. 이상적인 곡선은 우하향입니다. 초반에 빠르게 올라가고, 후반으로 갈수록 완만해집니다.</p>
+    <p>RoR이 갑자기 튀거나 꺾이면 그 구간에서 열이 몰리거나 끊긴 것입니다. 배치를 줄이거나, 열원을 급하게 바꾸거나, 프로브가 원두 더미 밖으로 나왔을 때 이런 일이 생깁니다. 마이너스 RoR도 구간에 따라 의미가 다릅니다. 크랙 직후 잠깐 0에 가깝게 내려가는 것은 흔하고, 후반에 계속 마이너스면 로스팅이 멈춘 것입니다.</p>
+    <p>재미있는 사실 하나. 2026년 12월 현재 온커피로그가 모은 로스팅 논문 101편 가운데 제목에 RoR을 내건 논문은 없습니다. 로스터들 사이에서 중요하게 쓰이는 지표지만, 학술 연구에서는 주로 원두 온도와 시간, 색으로 결과를 정리합니다.</p>
+  </section>
+
+  <section id="s5">
+    <h2><span class="n">5</span>색과 시간 — 무엇을 믿을 것인가</h2>
+    <p class="sub">프로파일이 달라도 같은 지점의 색은 비슷합니다. 그래서 색이 공통 언어가 됩니다.</p>
+    <p>같은 총시간으로 내부 진행만 다르게 한 일곱 프로파일을 비교한 2025년 연구에서, 원두 색은 프로파일과 산지가 달라도 하나의 ‘보편적 로스팅 색 곡선’ 위에 올라갔습니다. 변색, 1차 크랙, 2차 크랙 같은 주요 지점에서 L*a*b* 값은 거의 같았습니다. 색이 발달하는 속도는 달라도, 도착점의 색은 비슷하다는 뜻입니다.</p>
+    <p>그래서 로스터리에서는 “몇 분에 냈나”보다 “어떤 색으로 냈나”가 비교하기 쉬운 기준이 됩니다. 다만 색이 모든 것을 말해 주지는 않습니다. 온커피로그가 논문을 정리하면서 얻은 실무 결론은 네 줄입니다.</p>
+    <ul>
+      <li><strong>색 &gt; 시간</strong> — 같은 색이면 총시간이 달라도 결과가 비슷한 경우가 많습니다.</li>
+      <li><strong>바디는 로스팅으로 잘 변하지 않습니다</strong> — 바디는 산지·품종·가공에서 오는 몫이 큽니다.</li>
+      <li><strong>결함은 색으로 보이지 않습니다</strong> — 퀘이커(덜 익은 콩), 팁, 스코칭은 색 측정으로 잡히지 않습니다.</li>
+      <li><strong>같은 색이라도 향은 다를 수 있습니다</strong> — 프로파일에 따라 같은 색에서 다른 향이 납니다.</li>
+    </ul>
+    <p>색은 좋은 출발점이지만, 최종 판단은 컵핑으로 해야 합니다. 색이 같다고 같은 커피가 아닙니다.</p>
+  </section>
+
+  <section id="s6">
+    <h2><span class="n">6</span>배출과 냉각 — 마지막 1분</h2>
+    <p class="sub">불을 끈다고 로스팅이 멈추지 않습니다. 원두는 뜨겁고, 반응은 계속됩니다.</p>
+    <p>배출 후 원두를 빠르게 식히지 않으면 남은 열로 더 익습니다. 냉각이 느린 로스터에서 “같은 프로파일인데 조금 더 탄맛이 난다”는 일이 생기는 이유입니다. 드럼에서 꺼내 바로 교반 냉각하는 방식과, 드럼 안에서 냉각하는 방식은 같은 배출 온도라도 결과가 다릅니다.</p>
+    <p>배출 직후 원두는 이산화탄소를 활발히 내보냅니다. 봉투의 일방향 밸브는 이 가스를 빼고 산소는 막는 장치입니다. 로스팅 날짜가 중요한 이유, 그리고 봉투를 열고 나서 향이 빨리 줄어드는 이유는 <a class="link" href="label.html">원두 봉투 읽는 법</a>에서 이어서 다룹니다.</p>
+  </section>
+
+  <section id="sources">
+    <h2><span class="n">7</span>더 읽을 자료</h2>
+    <p class="sub">이 글의 숫자는 아래 자료와 온커피로그 학술자료를 대조해 정리했습니다.</p>
+    <ul>
+      <li><a class="link" href="../research/alstrup-2020.html">Alstrup et al. (2020)</a> — 로스트 디벨롭먼트 타임과 관능·화학 조성</li>
+      <li><a class="link" href="../research/munchow-2020.html">Münchow et al. (2020)</a> — 로스팅 조건과 향미의 다중 연구 분석</li>
+      <li><a class="link" href="../research/rusinek-2022.html">Rusinek et al. (2022)</a> — 휘발성 화합물로 로스팅 결함 식별</li>
+      <li><a class="link" href="../research.html">온커피로그 학술자료 190편</a> — 로스팅 4단계 분류와 한국어 요약</li>
+      <li>Anokye-Bempah et al. (2026), <em>Applied Food Research</em> — 로스팅 프로파일과 수분·수분활성도</li>
+      <li>Schenker (2000), ETH Zürich — 열풍 로스팅의 공정 변수</li>
+    </ul>
+    <p>로스터마다 기계와 프로브가 다르므로, 다른 로스터의 숫자는 절대값이 아니라 경향으로 읽는 편이 좋습니다.</p>
+  </section>
+
+  <div class="cta">
+    <a class="btn" href="./">칼럼 전체 보기</a>
+    <a class="btn ghost" href="acidity.html">다음 글 · 산미의 정체</a>
+    <a class="btn ghost" href="../">지도 열기</a>
+  </div>
+</main>
+
+<footer class="pagefoot">
+  <span class="footbrand" data-ci-skip><img src="../assets/ocl-mark-64.png" width="26" height="26" alt="ONCOFFEELOG OCL 로고" /> <b>ONCOFFEELOG · 온커피로그</b></span>
+  <nav aria-label="바닥글 메뉴">
+    <a href="../">지도</a>
+    <a href="../guide.html">가이드</a>
+    <a href="./">칼럼</a>
+    <a href="../farms.html">농장 아카이브</a>
+    <a href="../log.html">내 커피 기록</a>
+    <a href="../competitions.html">커피대회</a>
+    <a href="../research.html">학술자료</a>
+    <a href="../hotissues.html">핫이슈</a>
+    <a href="../importers.html">수입사 안내</a>
+    <a href="../qr.html">QR 만들기</a>
+    <a href="../about.html">소개</a>
+    <a href="../privacy.html">개인정보처리방침</a>
+    <a href="../terms.html">이용약관</a>
+    <a href="../contact.html">문의</a>
+  </nav>
+  <div class="footmeta">
+    <a class="ig" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener" aria-label="온커피로그 인스타그램 @oncoffeelog (새 창)">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg>
+      @oncoffeelog</a>
+    <button type="button" class="footinstall" data-install>홈 화면 추가</button>
+  </div>
+  손님용 산지 지도 · 운영 크럼블로스터스(KRUMBLE ROASTERS) · 가격과 매입 정보는 싣지 않습니다.
+</footer>
+
+<script src="../site-tools.js?v=20261205a"></script>
+<script src="../site-notice.js?v=20261130a"></script>
+</body>
+</html>
