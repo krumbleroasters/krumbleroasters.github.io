@@ -7,6 +7,7 @@
  *    (로그인·계정 필요 없음, 개인 이메일 주소는 받지 않습니다)
  *    보내지 못하는 환경을 위해 '요청 내용 복사'와 '구글 폼에서 직접 보내기'를 함께 둡니다.
  * 3) 서비스 워커 등록(sw.js) — 홈 화면 추가 조건 충족용.
+ * 4) 숨은 제스처: 상단 OCL 로고를 짧은 간격으로 10번 연타하면 관리자 페이지로 이동.
  */
 (function () {
   "use strict";
@@ -385,9 +386,76 @@
     window.addEventListener("scroll", closeDrop, { passive: true });
   }
 
+  /* ── 숨은 제스처: 상단 로고 10회 연타 → 관리자 ──────────────────────
+   * 상단 OCL 로고(#brandHome 또는 .brand)를 1.5초 안쪽 간격으로 10번 연속
+   * 누르면 관리자 페이지로 이동합니다. 1~2번 눌렀을 때는 어떤 표시도 뜨지 않습니다.
+   *
+   * 서브페이지는 로고가 <a href="./">라서 첫 탭에 곧바로 홈으로 넘어가 연타가 끊깁니다.
+   * 그래서 첫 탭의 이동을 잠깐(320ms) 붙잡아 두고, 그 안에 두 번째 탭이 오면 이동을
+   * 취소해 연타를 이어 갑니다. 한 번만 누른 경우에는 붙잡아 둔 시간이 지나면 평소처럼
+   * 홈으로 이동합니다. 새 탭 열기(Ctrl/Cmd/Shift)·키보드 이동은 건드리지 않습니다.
+   */
+  var ADMIN_URL = "https://oncoffeelog.pages.dev/admin.html";
+  var GATE_TAPS = 10;      /* 연속으로 눌러야 하는 횟수 */
+  var GATE_GAP = 1500;     /* 이 간격(ms)을 넘기면 처음부터 다시 셉니다 */
+  var GATE_HOLD = 320;     /* 서브페이지에서 한 번 누른 이동을 붙잡아 두는 시간(ms) */
+
+  function initLogoGate() {
+    var logo = document.getElementById("brandHome") || document.querySelector(".brand");
+    if (!logo) return;
+    var isLink = logo.tagName === "A";
+    var count = 0, lastAt = 0, holdTimer = 0, resetTimer = 0;
+
+    function reset() {
+      count = 0;
+      lastAt = 0;
+      if (holdTimer) { clearTimeout(holdTimer); holdTimer = 0; }
+      if (resetTimer) { clearTimeout(resetTimer); resetTimer = 0; }
+    }
+
+    function openAdmin() {
+      reset();
+      window.location.href = ADMIN_URL;
+    }
+
+    logo.addEventListener("click", function (e) {
+      /* 새 탭·새 창으로 여는 평소 동작과 키보드 활성화는 그대로 둡니다. */
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.detail === 0) { reset(); return; }
+
+      var now = Date.now();
+      if (count && now - lastAt > GATE_GAP) reset();
+      count += 1;
+      lastAt = now;
+
+      if (count >= GATE_TAPS) {
+        e.preventDefault();
+        openAdmin();
+        return;
+      }
+
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(function () { count = 0; lastAt = 0; resetTimer = 0; }, GATE_GAP + 60);
+
+      if (!isLink) return;   /* 메인처럼 로고가 버튼이면 카운트만 올리고 그대로 둡니다. */
+
+      /* 서브페이지: 이동을 붙잡아 두고, 두 번째 탭이 오면 취소해 연타를 이어 갑니다. */
+      e.preventDefault();
+      if (holdTimer) { clearTimeout(holdTimer); holdTimer = 0; }
+      if (count === 1) {
+        holdTimer = setTimeout(function () {
+          holdTimer = 0;
+          var href = logo.href;
+          reset();
+          if (href) window.location.href = href;
+        }, GATE_HOLD);
+      }
+    });
+  }
+
   ready(function () {
     bindFromBadge();
     initNavDrops();
+    initLogoGate();
     document.addEventListener("click", function (e) {
       var req = e.target.closest("[data-farmreq]");
       if (req) { e.preventDefault(); openFarmRequest(); return; }
