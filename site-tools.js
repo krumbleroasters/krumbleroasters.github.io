@@ -406,6 +406,9 @@
     var isLink = logo.tagName === "A";
     var count = 0, lastAt = 0, holdTimer = 0, resetTimer = 0;
 
+    /* 연타할 때 브라우저가 두 번 탭 확대(더블탭 줌)로 반응하지 않게 합니다. */
+    try { logo.style.touchAction = "manipulation"; } catch (err) {}
+
     function reset() {
       count = 0;
       lastAt = 0;
