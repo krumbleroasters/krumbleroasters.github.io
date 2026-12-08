@@ -1,12 +1,23 @@
 {
   "banner": {
-    "on": false,
-    "text": { "ko": "", "en": "", "ja": "" },
-    "link": { "label": "", "url": "" },
+    "on": true,
+    "text": {
+      "ko": "계속 ui를 수정중입니다. 건의사항은 semini2000@naver.com 으로..",
+      "en": "",
+      "ja": ""
+    },
+    "link": {
+      "label": "",
+      "url": ""
+    },
     "tone": "info"
   },
   "site": {
-    "ledeSub": { "ko": "", "en": "", "ja": "" }
+    "ledeSub": {
+      "ko": "",
+      "en": "",
+      "ja": ""
+    }
   },
-  "updatedAt": null
+  "updatedAt": "2026-12-08T08:09:56.940Z"
 }
