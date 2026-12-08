@@ -519,7 +519,7 @@
     on: true,
     month: new Date().getMonth() + 1,
     mode: "harvest",
-    collapsed: true,
+    collapsed: false,   /* 기본 펼침 (2026-12-09 사용자 요청) */
     timer: null
   };
 
