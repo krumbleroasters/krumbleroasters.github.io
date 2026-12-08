@@ -32,6 +32,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
 <link rel="stylesheet" href="site-tools.css?v=20261205a" />
+<!-- app-shell — 4개 탭 공통 상단 한 줄 · 하단 4탭 · 뒤로가기 (2026-12-09) -->
+<link rel="stylesheet" href="app-shell.css?v=20261209a" />
 <style>
   :root{
     --cream:#FBF7F0;
@@ -334,6 +336,16 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   }
   .viewtabs button.on{background:#fff;color:var(--primary,#14452b);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.07)}
   .viewtabs button:focus-visible{outline:2px solid var(--primary,#14452b);outline-offset:2px}
+
+  /* 최근 기록 줄 오른쪽 '전체 보기' · 기록 리스트 */
+  .sec-title .seemore{
+    margin-left:auto;border:0;background:none;padding:4px 2px;cursor:pointer;
+    font:800 11.5px/1.2 'Pretendard Variable',Pretendard,system-ui,sans-serif;
+    color:var(--terra);letter-spacing:-.01em;
+  }
+  .sec-title .seemore:focus-visible{outline:2px solid var(--terra);outline-offset:2px;border-radius:4px}
+  .recent.full{gap:8px}
+  #listEmpty{margin-top:12px}
 
   .ppstage{display:flex;justify-content:center;padding:6px 0 0}
   .ppcard{position:relative;width:100%;max-width:404px}
@@ -659,6 +671,10 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     main{padding:0 0 40px}
     .panels{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:26px;max-width:1180px;margin:0 auto;padding:18px 26px 0;align-items:start}
     .panel{display:block!important;padding:0}
+    #panelList{display:none!important}
+    body.ls-on #panelMap,body.ls-on #panelAdd{display:none!important}
+    body.ls-on #panelList{display:block!important;max-width:760px;margin:0 auto;padding:0 26px}
+    body.pp-on #panelList{display:none!important}
     #map{height:clamp(430px,54vh,560px)}
     .tabbar{display:none}
     .toastwrap{bottom:30px}
@@ -696,7 +712,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <!-- Apple DESIGN.md 비교 시안 — feat/apple-design-preview 전용, 라이브에는 올리지 않음 -->
 <link rel="stylesheet" href="apple-preview.css?v=20261206a" />
 </head>
-<body>
+<body class="logpage">
 
 <header class="hdr">
   <div class="hdrrow">
@@ -733,8 +749,10 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 </header>
 
 <main>
+  <!-- 본문 안쪽 3개 세그먼트 — 내 지도 | 기록 리스트 | 커피 패스포트 -->
   <div class="viewtabs" role="tablist" aria-label="내 커피 기록 화면">
-    <button type="button" class="vt on" id="vtList" role="tab" aria-controls="panelMap" aria-selected="true">기록 리스트</button>
+    <button type="button" class="vt on" id="vtMap" role="tab" aria-controls="panelMap" aria-selected="true">내 지도</button>
+    <button type="button" class="vt" id="vtList" role="tab" aria-controls="panelList" aria-selected="false">기록 리스트</button>
     <button type="button" class="vt" id="vtPassport" role="tab" aria-controls="panelPassport" aria-selected="false">커피 패스포트</button>
   </div>
   <div class="panels">
@@ -753,7 +771,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         <button class="btn terra" id="btnStartFromEmpty">첫 잔 기록하기</button>
       </div>
 
-      <div class="sec-title"><h3>최근 기록</h3><span id="recentCount">0</span></div>
+      <div class="sec-title"><h3>최근 기록</h3><span id="recentCount">0</span><button class="seemore" id="btnSeeAll" type="button">전체 보기 →</button></div>
       <div class="recent" id="recentList"></div>
 
       <section class="storycard" id="storyCard" data-empty="1" aria-label="스토리 카드">
@@ -825,6 +843,23 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
           <button class="btn ghost sm" id="btnImport">JSON 불러오기</button>
           <input type="file" id="inpImport" accept="application/json,.json" hidden>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ 기록 리스트 (전체 기록 한 줄씩) ============ -->
+    <section class="panel" id="panelList" aria-label="내 커피 기록 리스트">
+      <div class="phead">
+        <p class="kicker">My records</p>
+        <h2>마신 커피 <em>기록 리스트</em></h2>
+        <p>사진·날짜·산지·별점을 한 줄씩 모았습니다. 줄을 누르면 그날의 사진과 메모가 열립니다.</p>
+      </div>
+
+      <div class="sec-title"><h3>전체 기록</h3><span id="listCount">0</span></div>
+      <div class="recent full" id="listAll"></div>
+
+      <div class="empty" id="listEmpty" hidden>
+        <p><b>아직 남긴 기록이 없어요.</b><br>사진 한 장이면 이름과 산지를 찾아 기록할 수 있어요.</p>
+        <button class="btn terra" id="btnStartFromList" type="button">첫 잔 기록하기</button>
       </div>
     </section>
 
@@ -984,16 +1019,30 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     </section>
 </main>
 
-<nav class="tabbar" aria-label="화면 전환">
-  <button type="button" id="tabMap" class="on" aria-selected="true">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5 3.5 6.8v12.7L9 17.2l6 2.3 5.5-2.3V4.5L15 6.8 9 4.5Z"/><path d="M9 4.5v12.7M15 6.8v12.7"/></svg>
-    내 지도
-  </button>
-  <button type="button" id="tabAdd" aria-selected="false">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-    기록하기
-  </button>
+<nav class="v2tabbar" aria-label="주요 메뉴">
+  <a href="./" data-v2tab="map">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+    <span data-ci-skip>커피 지도</span>
+  </a>
+  <a href="log.html" data-v2tab="log" class="on" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg>
+    <span data-ci-skip>내 커피 기록</span>
+  </a>
+  <a href="qr.html" data-v2tab="qr">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.2v3.2H14zM18.2 18.2H21M14 20.2h2"/></svg>
+    <span data-ci-skip>카페 QR</span>
+  </a>
+  <a href="farms.html" data-v2tab="farms">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l9-5 9 5v11"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/></svg>
+    <span data-ci-skip>농장 아카이브</span>
+  </a>
 </nav>
+
+<!-- ＋ 기록하기 — 내 커피 기록에서 새 잔을 남기는 유일한 버튼 -->
+<button class="ocl-fab" id="oclAddFab" type="button" aria-label="기록하기">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  <span>기록하기</span>
+</button>
 
 <div class="sheetwrap" id="sheetWrap" hidden>
   <div class="backdrop" id="sheetBack"></div>
@@ -1042,11 +1091,27 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" defer></script>
 <script src="i18n-data.js?v=20261208a"></script>
+<script>/* 기록 리스트(2026-12-09 추가) 문구의 영·일 번역 — i18n.js가 사전을 읽기 전에 넣어 둡니다 */
+window.CI_I18N = window.CI_I18N || {};
+window.CI_I18N.text = window.CI_I18N.text || {};
+(function () {
+  var T = {
+    "전체 보기 →": "See all →||すべて見る →",
+    "전체 기록": "All records||すべての記録",
+    "사진·날짜·산지·별점을 한 줄씩 모았습니다. 줄을 누르면 그날의 사진과 메모가 열립니다.":
+      "Every cup in one list — photo, date, origin and rating. Tap a row to open that day's photo and note.||写真・日付・産地・評価を一覧にまとめました。行を押すとその日の写真とメモが開きます。",
+    "아직 남긴 기록이 없어요.": "No cups logged yet.||まだ記録がありません。",
+    "사진 한 장이면 이름과 산지를 찾아 기록할 수 있어요.": "One photo is all it takes to find the name and origin and log it.||写真1枚で名前と産地を見つけて記録できます。"
+  };
+  Object.keys(T).forEach(function (k) { if (!(k in window.CI_I18N.text)) window.CI_I18N.text[k] = T[k]; });
+})();
+</script>
 <script src="i18n-pages.js?v=20261209a"></script>
 <script src="i18n-places.js?v=20261209a"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>
 <script src="i18n.js?v=20261205a"></script>
-<script src="site-tools.js?v=20261208b"></script>
+<script src="site-tools.js?v=20261209a"></script>
+<script src="app-shell.js?v=20261209a"></script>
 <script src="site-notice.js?v=20261130a"></script>
 <script>
 (function () {
@@ -2141,18 +2206,33 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       box.innerHTML = '<p style="margin:0;padding:4px;font-size:11.5px;line-height:1.7;color:#8A8074">기록을 남기면 여기에 최근 잔이 쌓입니다.</p>';
       return;
     }
-    box.innerHTML = records.slice(0, 8).map(function (r) {
-      return '<button class="rrow" data-id="' + esc(r.id) + '" type="button">' +
-        '<span class="th" data-thumb="' + esc(r.photoId || "") + '">' + (r.thumb ? '<img src="' + r.thumb + '" alt="" loading="lazy" />' : "") + "</span>" +
-        '<span class="tx"><span class="nm">' + esc(r.name) + "</span>" +
-        '<span class="mt">' + esc(fmtDate(r.date)) + (r.country ? " · " + esc(r.country) : "") + (r.cafe ? " · " + esc(r.cafe) : "") + "</span></span>" +
-        '<span class="st">' + (r.rating ? starsHTML(r.rating) : "·") + "</span></button>";
-    }).join("");
+    box.innerHTML = records.slice(0, 8).map(recRowHTML).join("");
+    hydrateThumbs();
+  }
+
+  /* 기록 한 줄(최근 기록 · 기록 리스트 공통) */
+  function recRowHTML(r) {
+    return '<button class="rrow" data-id="' + esc(r.id) + '" type="button">' +
+      '<span class="th" data-thumb="' + esc(r.photoId || "") + '">' + (r.thumb ? '<img src="' + r.thumb + '" alt="" loading="lazy" />' : "") + "</span>" +
+      '<span class="tx"><span class="nm">' + esc(r.name) + "</span>" +
+      '<span class="mt">' + esc(fmtDate(r.date)) + (r.country ? " · " + esc(r.country) : "") + (r.cafe ? " · " + esc(r.cafe) : "") + "</span></span>" +
+      '<span class="st">' + (r.rating ? starsHTML(r.rating) : "·") + "</span></button>";
+  }
+
+  /* 기록 리스트 — 전체 기록을 한 줄씩 */
+  function renderList() {
+    var box = $("#listAll");
+    if (!box) return;
+    var cnt = $("#listCount");
+    if (cnt) cnt.textContent = records.length;
+    var empty = $("#listEmpty");
+    if (empty) empty.hidden = !!records.length;
+    box.innerHTML = records.map(recRowHTML).join("");
     hydrateThumbs();
   }
 
   function hydrateThumbs() {
-    var nodes = document.querySelectorAll("#recentList [data-thumb]");
+    var nodes = document.querySelectorAll("#recentList [data-thumb], #listAll [data-thumb]");
     Array.prototype.forEach.call(nodes, function (el) {
       var id = el.getAttribute("data-thumb");
       if (!id || el.querySelector("img")) return;
@@ -2173,6 +2253,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     renderStats();
     renderMap();
     renderRecent();
+    renderList();
     renderRank();
     refreshPassport();
   }
@@ -2188,11 +2269,13 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     document.body.style.overflow = "hidden";
     activeKey = key || null;
     hydratePhotos(sheetRecs);
+    if (window.OCLShell) OCLShell.openModal("logsheet", function () { closeSheet(true); });
   }
-  function closeSheet() {
+  function closeSheet(fromBack) {
     $("#sheetWrap").hidden = true;
     document.body.style.overflow = "";
     sheetRecs = [];
+    if (!fromBack && window.OCLShell) OCLShell.closeModal("logsheet");
   }
 
   function originPath(r) {
@@ -2240,32 +2323,49 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     });
   }
 
-  /* ================= view switching ================= */
-  function setView(v) {
+  /* ================= view switching =================
+     내 지도(map) | 기록 리스트(list) | 커피 패스포트(passport) | 기록하기(add)
+     기록하기는 모달처럼 뒤로가기로 닫힙니다(history.pushState + popstate). */
+  var currentView = "map";
+  var addFrom = "map";
+  function setView(v, opts) {
+    opts = opts || {};
+    var was = currentView;
     var isMap = v === "map";
+    var isList = v === "list";
     var isPassport = v === "passport";
-    var isAdd = !isMap && !isPassport;
-    $("#panelMap").classList.toggle("active", isMap);
-    $("#panelAdd").classList.toggle("active", isAdd);
-    var ppPanel = $("#panelPassport");
-    if (ppPanel) ppPanel.classList.toggle("active", isPassport);
-    $("#tabMap").classList.toggle("on", isMap);
-    $("#tabAdd").classList.toggle("on", isAdd);
-    $("#tabMap").setAttribute("aria-selected", String(isMap));
-    $("#tabAdd").setAttribute("aria-selected", String(isAdd));
-    var vtList = $("#vtList"), vtPass = $("#vtPassport");
-    if (vtList) {
-      vtList.classList.toggle("on", !isPassport);
-      vtList.setAttribute("aria-selected", String(!isPassport));
-    }
-    if (vtPass) {
-      vtPass.classList.toggle("on", isPassport);
-      vtPass.setAttribute("aria-selected", String(isPassport));
-    }
+    var isAdd = !isMap && !isList && !isPassport;
+
+    var pMap = $("#panelMap"), pList = $("#panelList"), pAdd = $("#panelAdd"), pPass = $("#panelPassport");
+    if (pMap) pMap.classList.toggle("active", isMap);
+    if (pList) pList.classList.toggle("active", isList);
+    if (pAdd) pAdd.classList.toggle("active", isAdd);
+    if (pPass) pPass.classList.toggle("active", isPassport);
+
+    var vtMap = $("#vtMap"), vtList = $("#vtList"), vtPass = $("#vtPassport");
+    function paintVt(btn, on) { if (!btn) return; btn.classList.toggle("on", on); btn.setAttribute("aria-selected", String(on)); }
+    var seg = isPassport ? "passport" : (isList ? "list" : (isAdd ? null : "map"));
+    if (seg) { paintVt(vtMap, seg === "map"); paintVt(vtList, seg === "list"); paintVt(vtPass, seg === "passport"); }
+
     document.body.classList.toggle("pp-on", isPassport);
+    document.body.classList.toggle("ls-on", isList);
+    document.body.classList.toggle("adding", isAdd);
+
+    currentView = v;
+    if (isAdd && was !== "add" && !opts.fromBack) {
+      addFrom = (was === "passport" || was === "list") ? was : "map";
+      if (window.OCLShell) OCLShell.openModal("logadd", function () {
+        if (state.editId) { try { resetForm(); } catch (e) {} }
+        setView(addFrom, { fromBack: true });
+      });
+    } else if (!isAdd && was === "add") {
+      if (window.OCLShell) OCLShell.closeModal("logadd");
+    }
+
+    if (isList) renderList();
     if (isPassport && window.CIPassport) setTimeout(function () { CIPassport.activate(); }, 20);
     if (isMap && map) setTimeout(function () { map.invalidateSize(); }, 60);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: opts.fromBack ? "auto" : "smooth" });
   }
 
   /* ================= photo + OCR ================= */
@@ -2874,11 +2974,34 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     $("#btnStartFromEmpty").addEventListener("click", function () { setView("add"); $("#btnCam").focus(); });
     $("#btnEditCancel").addEventListener("click", cancelEdit);
 
-    $("#tabMap").addEventListener("click", function () {
-      if (state.editId) { resetForm(); toast("수정을 취소했어요"); }   // 수정 중에 지도로 나가면 수정을 그만둔다
-      setView("map");
+    /* 본문 세그먼트 3개 — 내 지도 | 기록 리스트 | 커피 패스포트 */
+    function leaveEditIfAny() {
+      if (state.editId) { resetForm(); toast("수정을 취소했어요"); }
+    }
+    var vtMapEl = $("#vtMap"), vtListEl = $("#vtList");
+    if (vtMapEl) vtMapEl.addEventListener("click", function () { leaveEditIfAny(); setView("map"); });
+    if (vtListEl) vtListEl.addEventListener("click", function () { leaveEditIfAny(); setView("list"); });
+    var seeAll = $("#btnSeeAll");
+    if (seeAll) seeAll.addEventListener("click", function () { setView("list"); });
+    var startList = $("#btnStartFromList");
+    if (startList) startList.addEventListener("click", function () { setView("add"); var c = $("#btnCam"); if (c) c.focus(); });
+
+    /* ＋ 기록하기 (우하단 FAB) — 기록하기 화면을 여는 유일한 버튼 */
+    var fab = $("#oclAddFab");
+    if (fab) fab.addEventListener("click", function () {
+      setView("add");
+      setTimeout(function () { var c = $("#btnCam"); if (c) { try { c.focus(); } catch (e) {} } }, 40);
     });
-    $("#tabAdd").addEventListener("click", function () { setView("add"); });
+
+    var listAll = $("#listAll");
+    if (listAll) listAll.addEventListener("click", function (e) {
+      var row = e.target.closest(".rrow");
+      if (!row) return;
+      var rec = records.find(function (r) { return r.id === row.getAttribute("data-id"); });
+      if (!rec) return;
+      var plc = rec.placeId ? PLACE_BY_ID.get(rec.placeId) : null;
+      openSheet([rec], plc ? plc.name : (rec.country || rec.name), plc ? [plc.country].filter(Boolean).join(" · ") : "", rec.placeId);
+    });
 
     $("#recentList").addEventListener("click", function (e) {
       var row = e.target.closest(".rrow");
@@ -3094,7 +3217,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   /* ================= 커피 패스포트 화면 ================= */
   function initPassport() {
     var vtList = $("#vtList"), vtPass = $("#vtPassport");
-    if (vtList) vtList.addEventListener("click", function () { setView("map"); });
+    if (vtList) vtList.addEventListener("click", function () { setView("list"); });
     if (vtPass) vtPass.addEventListener("click", function () {
       setView("passport");
       if (window.gtag) { try { gtag("event", "passport_open", { tab: "log" }); } catch (e) {} }

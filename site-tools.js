@@ -65,15 +65,18 @@
     document.addEventListener("keydown", onKey);
     var first = pop.querySelector("input,textarea,button");
     if (first) setTimeout(function () { first.focus(); }, 40);
+    /* 뒤로가기로는 팝업만 닫힙니다 (app-shell.js) */
+    if (window.OCLShell) window.OCLShell.openModal("pop", function () { closePopup(true); });
     return pop;
   }
 
-  function closePopup() {
+  function closePopup(fromBack) {
     if (!pop) return;
     pop.remove();
     pop = null;
     document.documentElement.classList.remove("ci-lock");
     document.removeEventListener("keydown", onKey);
+    if (!fromBack && window.OCLShell) window.OCLShell.closeModal("pop");
   }
 
   function onKey(e) {

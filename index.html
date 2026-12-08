@@ -1266,6 +1266,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <link rel="stylesheet" href="apple-preview.css?v=20261206a" />
 <!-- v2.0 UI — 슬림 헤더 · 칩 필터 바 · 가공방식 컬러 배지 · 친절한 에러 · 수확 레이더 -->
 <link rel="stylesheet" href="v2-preview.css?v=20261208b" />
+<!-- app-shell — 4개 탭 공통 상단 한 줄 · 하단 4탭 · 뒤로가기 (2026-12-09) -->
+<link rel="stylesheet" href="app-shell.css?v=20261209a" />
 </head>
 <body class="v2map">
 <div class="app mode-browse" id="app">
@@ -2176,8 +2178,7 @@ function procSheet() {
 
 /* ---------- 가공방식 설명 모달 ---------- */
 function openProcModal(key) {
-  if (!PROC) return;
-  const back = $("#pmBack"), body = $("#pmBody"), ttl = $("#pmTitle"), kick = $("#pmKick");
+  if (!PROC) return;  const back = $("#pmBack"), body = $("#pmBody"), ttl = $("#pmTitle"), kick = $("#pmKick");
   if (!back || !body || !ttl) return;
   let title = "", kicker = uiStr("modalTitle") || "가공방식", html = "";
   if (key === "__unverified") {
@@ -2211,12 +2212,15 @@ function openProcModal(key) {
   const de = document.documentElement;
   if (de && de.classList) de.classList.add("pm-lock");
   const x = $("#pmClose"); if (x) { try { x.focus({ preventScroll: true }); } catch (e) {} }
+  /* 뒤로가기로는 모달만 닫힙니다 */
+  if (window.OCLShell) window.OCLShell.openModal("pm", () => closeProcModal(true));
 }
-function closeProcModal() {
+function closeProcModal(fromBack) {
   const back = $("#pmBack");
   if (back) back.hidden = true;
   const de = document.documentElement;
   if (de && de.classList) de.classList.remove("pm-lock");
+  if (!fromBack && window.OCLShell) window.OCLShell.closeModal("pm");
 }
 
 /* 설명 모달의 "이 가공만 보기" — 지도 필터를 그 방식으로 바꿉니다 */
@@ -3428,13 +3432,16 @@ function psOpenModal() {
   $("#camBtn").setAttribute("aria-expanded", "true");
   const first = $("#psOptCam");
   if (first) setTimeout(() => first.focus(), 30);
+  /* 뒤로가기로는 모달만 닫힙니다 */
+  if (window.OCLShell) window.OCLShell.openModal("ps", () => psCloseModal(true));
 }
-function psCloseModal() {
+function psCloseModal(fromBack) {
   const back = $("#psBack");
   if (!back || back.hidden) return;
   back.hidden = true;
   document.documentElement.classList.remove("ps-lock");
   $("#camBtn").setAttribute("aria-expanded", "false");
+  if (!fromBack && window.OCLShell) window.OCLShell.closeModal("ps");
 }
 
 /* ---------- 상태 표시 ---------- */
@@ -4324,7 +4331,7 @@ boot();
 </script>
 <script src="qrcode.min.js?v=20261122e"></script>
 <script src="qr-tools.js?v=20261205a"></script>
-<script src="site-tools.js?v=20261208b"></script>
+<script src="site-tools.js?v=20261209a"></script>
 <script src="site-notice.js?v=20261130a"></script>
 <script src="i18n-data.js?v=20261208a"></script>
 <script src="i18n-pages.js?v=20261209a"></script>
@@ -4336,21 +4343,22 @@ boot();
 <nav class="v2tabbar" aria-label="주요 메뉴">
   <a href="./" class="on" aria-current="page" data-v2tab="map">
     <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
-    <span>커피 지도</span>
+    <span data-ci-skip>커피 지도</span>
   </a>
   <a href="log.html" data-v2tab="log">
     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg>
-    <span>내 커피 기록</span>
+    <span data-ci-skip>내 커피 기록</span>
   </a>
   <a href="qr.html" data-v2tab="qr">
     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.2v3.2H14zM18.2 18.2H21M14 20.2h2"/></svg>
-    <span>카페 QR</span>
+    <span data-ci-skip>카페 QR</span>
   </a>
   <a href="farms.html" data-v2tab="farms">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l9-5 9 5v11"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/></svg>
-    <span>농장 아카이브</span>
+    <span data-ci-skip>농장 아카이브</span>
   </a>
 </nav>
 <script src="v2-preview.js?v=20261209a"></script>
+<script src="app-shell.js?v=20261209a"></script>
 </body>
 </html>

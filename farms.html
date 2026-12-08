@@ -60,6 +60,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <link rel="stylesheet" href="apple-preview.css?v=20261206a" />
 <!-- v2.0 UI — 농장 카드의 가공방식 컬러 배지 · 라이트 슬림 상단 바 -->
 <link rel="stylesheet" href="v2-preview.css?v=20261208b" />
+<!-- app-shell — 4개 탭 공통 상단 한 줄 · 하단 4탭 · 뒤로가기 (2026-12-09) -->
+<link rel="stylesheet" href="app-shell.css?v=20261209a" />
 </head>
 <body>
 
@@ -11606,7 +11608,7 @@ if (!window.CI_I18N.text["상세·지도 보기 →"]) {
 <script src="i18n-research-nav.js?v=20261201a"></script>
 <script src="i18n.js?v=20261205a"></script>
 <script src="photos.js?v=20261127a"></script>
-<script src="site-tools.js?v=20261208b"></script>
+<script src="site-tools.js?v=20261209a"></script>
 <script src="site-notice.js?v=20261130a"></script>
 <script src="place-overrides.js?v=20261130a"></script>
 <script>/* 농장 카드·목록 항목을 누르면 그 농장의 상세정보(?place=)를 열어 줍니다.
@@ -11652,5 +11654,26 @@ if (!window.CI_I18N.text["상세·지도 보기 →"]) {
 </script>
 <!-- v2.0 UI — 농장 카드 가공방식 배지 -->
 <script src="v2-preview.js?v=20261209a"></script>
+
+<!-- 4개 탭 공통 하단 바 — 농장 아카이브에서도 같은 자리에 같은 4탭 -->
+<nav class="v2tabbar" aria-label="주요 메뉴">
+  <a href="./" data-v2tab="map">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+    <span data-ci-skip>커피 지도</span>
+  </a>
+  <a href="log.html" data-v2tab="log">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg>
+    <span data-ci-skip>내 커피 기록</span>
+  </a>
+  <a href="qr.html" data-v2tab="qr">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.2v3.2H14zM18.2 18.2H21M14 20.2h2"/></svg>
+    <span data-ci-skip>카페 QR</span>
+  </a>
+  <a href="farms.html" data-v2tab="farms" class="on" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l9-5 9 5v11"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/></svg>
+    <span data-ci-skip>농장 아카이브</span>
+  </a>
+</nav>
+<script src="app-shell.js?v=20261209a"></script>
 </body>
 </html>

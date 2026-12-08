@@ -1,0 +1,104 @@
+/* app-shell.css — 온커피로그 4개 탭 공통 App Shell (2026-12-09)
+ *
+ * ① 상단 1줄 헤더: 왼쪽 OCL 로고 · 오른쪽 끝 KO/EN/JA + ＋  (4개 페이지 같은 자리)
+ * ② 모바일에서는 두 번째 줄에 있던 중복 메뉴를 감춥니다 (데스크톱은 기존 메뉴 그대로)
+ * ③ 하단 4탭(커피 지도 · 내 커피 기록 · 카페 QR · 농장 아카이브)을 4개 페이지 모두 고정
+ * ④ 내 커피 기록의 ＋ 기록하기 FAB
+ * ⑤ 화면 언어에 따라 바뀌는 제목 (.ocl-t-*)
+ *
+ * 이 파일은 index · log · qr · farms 네 페이지에서 v2-preview.css 뒤에 읽습니다.
+ */
+
+:root{
+  --ocl-tab-h: calc(56px + env(safe-area-inset-bottom));
+  --ocl-forest: #195436;
+  --ocl-line: #E6E1D8;
+}
+
+/* ---------- ③ 하단 4탭 ---------- */
+.v2tabbar{
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+  height: var(--ocl-tab-h);
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex; align-items: stretch; justify-content: space-around;
+  background: rgba(255,255,255,.97);
+  -webkit-backdrop-filter: saturate(140%) blur(12px);
+  backdrop-filter: saturate(140%) blur(12px);
+  border-top: 1px solid var(--ocl-line);
+  box-shadow: 0 -8px 24px -22px rgba(30,36,33,.55);
+}
+.v2tabbar a{
+  flex: 1 1 0; min-width: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  text-decoration: none; color: #8A938D;
+  font-size: 10.5px; font-weight: 700; letter-spacing: -.01em;
+  padding-top: 6px; -webkit-tap-highlight-color: transparent;
+}
+.v2tabbar a svg{ width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+.v2tabbar a span{ max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.v2tabbar a.on{ color: var(--ocl-forest); }
+.v2tabbar a.on svg{ stroke: var(--ocl-forest); }
+.v2tabbar a:active{ background: #F2F4F2; }
+.v2tabbar a:focus-visible{ outline: 2px solid var(--ocl-forest); outline-offset: -3px; }
+
+/* ---------- ① ② 헤더 한 줄 · 중복 메뉴 감춤 ---------- */
+@media (max-width: 1023px){
+  /* qr.html · farms.html — 브랜드는 왼쪽, KO/EN/JA + ＋는 오른쪽 끝
+     (v2-preview.css의 body:not(.v2map) .topbar 보다 특이성을 높여 덮어씁니다) */
+  body:not(.v2map) header.topbar{
+    display: grid !important; grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center; gap: 0 10px;
+    padding: 9px 14px; min-height: 52px;
+  }
+  body:not(.v2map) header.topbar > .brand{ grid-column: 1; grid-row: 1; min-width: 0; overflow: hidden; }
+  body:not(.v2map) header.topbar > .brand b{ overflow: hidden; text-overflow: ellipsis; }
+  body:not(.v2map) header.topbar > .topright{
+    grid-column: 2; grid-row: 1; justify-self: end;
+    margin-left: 0; display: flex; align-items: center; gap: 6px;
+  }
+  /* 두 번째 줄 중복 메뉴(산지 지도 · QR 만들기 · 농장 아카이브 · 아카이브 ▾)는 하단 4탭과 겹칩니다 */
+  body:not(.v2map) header.topbar > .nav,
+  body:not(.v2map) header.topbar > nav.nav,
+  body header.hdr .hdrnav{ display: none !important; }
+
+  /* 내 커피 기록(log.html) — 브랜드 왼쪽 / 도구 오른쪽 */
+  body header.hdr .hdrrow .topright{ margin-left: auto; }
+
+  /* 하단 4탭에 내용이 가리지 않도록 */
+  body:not(.v2map){ padding-bottom: var(--ocl-tab-h); }
+}
+
+/* 데스크톱은 기존 상단 메뉴를 그대로 쓰고 하단 탭은 감춥니다 */
+@media (min-width: 1024px){
+  .v2tabbar{ display: none; }
+}
+
+/* ---------- ④ ＋ 기록하기 (내 커피 기록) ---------- */
+.ocl-fab{
+  display: none;
+  position: fixed; right: 14px; bottom: calc(var(--ocl-tab-h) + 14px); z-index: 66;
+  align-items: center; gap: 7px;
+  height: 46px; padding: 0 17px 0 14px;
+  border: 0; border-radius: 999px;
+  background: var(--ocl-forest); color: #fff;
+  font: 800 13.5px/1 'Pretendard Variable', Pretendard, system-ui, sans-serif;
+  letter-spacing: -.01em;
+  box-shadow: 0 12px 26px -12px rgba(16,38,26,.72), 0 2px 6px rgba(0,0,0,.12);
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.ocl-fab svg{ width: 17px; height: 17px; }
+.ocl-fab:active{ transform: translateY(1px); }
+.ocl-fab:focus-visible{ outline: 2px solid #fff; outline-offset: -4px; }
+body.logpage .ocl-fab{ display: inline-flex; }
+body.logpage.adding .ocl-fab,
+body.logpage .sheetwrap:not([hidden]) ~ .ocl-fab{ display: none; }
+@media (min-width: 1024px){
+  .ocl-fab{ display: none !important; }
+}
+
+/* ---------- ⑤ 화면 언어별 제목 ---------- */
+.ocl-t{ display: none; }
+html[data-lang="ko"] .ocl-t-ko,
+html:not([data-lang]) .ocl-t-ko{ display: inline; }
+html[data-lang="en"] .ocl-t-en{ display: inline; }
+html[data-lang="ja"] .ocl-t-ja{ display: inline; }
