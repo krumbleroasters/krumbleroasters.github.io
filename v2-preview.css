@@ -1,0 +1,840 @@
+/* ==========================================================================
+   온커피로그 v2.0 UI/UX 시안 — index.html · farms.html 미리보기 전용
+   (브랜치 feat/v2-ui-preview · 라이브 oncoffeelog.com / main 에는 올리지 않습니다)
+
+   사용자가 보낸 「온커피로그 v2.0 인터랙티브 프로토타입」의 화면 구조를
+   실제 데이터(734곳 · 생두 3,005종 · Leaflet 지도) 위에 입힌 시안입니다.
+
+   ① 디자인 토큰 — 따뜻한 페이퍼(#FAF8F5) · 다크 포레스트 그린(#1F3D2B) · 골드(#C99A4E)
+   ② 가공방식 컬러 배지 7종 (지도 상세 카드 · 원두 목록 · 농장 아카이브 카드)
+   ③ 52/56px 슬림 헤더 + 44px 가로 칩 필터 바 + 모바일 하단 탭바
+   ④ 사진 검색(OCR) 낱말 칩 · 친절한 에러 카드
+   ========================================================================== */
+
+:root{
+  /* v2 팔레트 */
+  --v2-paper:#FAF8F5;
+  --v2-paper-2:#F2EEE7;
+  --v2-forest:#1F3D2B;
+  --v2-forest-light:#2B533B;
+  --v2-charcoal:#1E2421;
+  --v2-sage:#5F6B64;
+  --v2-line:#E5E2DC;
+  --v2-gold:#C99A4E;
+  --v2-gold-light:#F7EFE0;
+
+  /* 가공방식 컬러 토큰 (프로토타입과 같은 값) */
+  --proc-washed-bg:#E8F1FA;    --proc-washed-text:#1D4E89;    --proc-washed-border:#B8D4F0;
+  --proc-natural-bg:#FBEAEA;   --proc-natural-text:#8B2635;   --proc-natural-border:#ECC2C7;
+  --proc-honey-bg:#FDF3E1;     --proc-honey-text:#8F5A0A;     --proc-honey-border:#F0D49E;
+  --proc-anaerobic-bg:#F2EBFA; --proc-anaerobic-text:#5B2C83; --proc-anaerobic-border:#D4BFEA;
+  --proc-infused-bg:#FCECF4;   --proc-infused-text:#9C2763;   --proc-infused-border:#F2C0D9;
+  --proc-semi-bg:#EAF4EE;      --proc-semi-text:#1F5E3B;      --proc-semi-border:#B9DEC8;
+  --proc-decaf-bg:#F1F3F4;     --proc-decaf-text:#4B5563;     --proc-decaf-border:#D1D5DB;
+  --proc-other-bg:#F4F1EC;     --proc-other-text:#6B6259;     --proc-other-border:#DFD8CC;
+
+  --v2-head-h:52px;
+  --v2-bar-h:44px;
+  --v2-tab-h:calc(56px + env(safe-area-inset-bottom));
+}
+
+/* 사이트 공통 변수를 v2 팔레트로 갈아 끼웁니다 (Apple 시안 변수 위에 덮어씀) */
+html body{
+  --cream:var(--v2-paper);
+  --cream-2:var(--v2-paper-2);
+  --paper:var(--v2-paper);
+  --ink:var(--v2-charcoal);
+  --ink-mid:#333b36;
+  --ink-soft:var(--v2-sage);
+  --line:var(--v2-line);
+  --hairline:var(--v2-line);
+  --terra:var(--v2-forest);
+  --terra-soft:#B7CDBB;
+  --green:var(--v2-forest);
+  --green-soft:var(--v2-sage);
+  --primary:var(--v2-forest);
+  --primary-focus:var(--v2-forest-light);
+  --canvas:var(--v2-paper);
+  --parchment:var(--v2-paper-2);
+  --pearl:var(--v2-paper);
+  background:var(--v2-paper);
+  color:var(--v2-charcoal);
+}
+
+/* ==========================================================================
+   ③ 슬림 헤더 — 로고 · 통합 검색(+인라인 카메라) · 메뉴 · KO/EN/JA
+   ========================================================================== */
+.v2head{
+  height:var(--v2-head-h);
+  min-height:var(--v2-head-h);
+  padding:0 12px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(250,248,245,.97);
+  -webkit-backdrop-filter:saturate(140%) blur(12px);
+  backdrop-filter:saturate(140%) blur(12px);
+  border-bottom:1px solid var(--v2-line);
+  position:sticky;
+  top:0;
+  z-index:40;
+  color:var(--v2-charcoal);
+}
+.v2head .headtop{display:contents}
+.v2head .brand{
+  display:flex;align-items:center;gap:7px;flex:none;
+  padding:0;border:0;background:none;text-decoration:none;
+  color:var(--v2-forest);
+}
+.v2head .brand .oclmark{
+  width:26px;height:26px;border-radius:7px;display:block;
+  box-shadow:0 3px 8px -4px rgba(31,61,43,.55);
+}
+.v2head .brand-txt{
+  font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--v2-forest);
+  white-space:nowrap;
+}
+.v2head .brand-txt span{display:none}
+
+/* 헤더 안 검색창 — 지도 위에 뜨지 않고 헤더 줄 안에 들어갑니다 */
+.v2head .search{
+  position:relative;
+  flex:1 1 auto;
+  min-width:0;
+  max-width:540px;
+  margin:0;
+}
+.v2head .search-box{
+  height:38px;
+  padding:0 4px 0 12px;
+  gap:8px;
+  border-radius:999px;
+  background:#fff;
+  border:1px solid var(--v2-line);
+  box-shadow:0 1px 2px rgba(30,36,33,.04);
+}
+.v2head .search-box:focus-within{
+  border-color:rgba(31,61,43,.55);
+  box-shadow:0 0 0 3px rgba(31,61,43,.12);
+}
+.v2head .search-box > svg{width:15px;height:15px;color:var(--v2-sage)}
+.v2head #q{font-size:13px;font-weight:500}
+.v2head #q::placeholder{color:#9AA39D;font-weight:500}
+.v2head .search-box .cam{
+  width:30px;height:30px;flex:none;
+  background:var(--v2-forest);border:0;color:#fff;
+  box-shadow:none;
+}
+.v2head .search-box .cam::after{inset:-3px}
+.v2head .search-box .cam:hover{background:var(--v2-forest-light);box-shadow:none}
+.v2head .search-box .cam[aria-expanded="true"]{background:var(--v2-charcoal);color:#fff}
+.v2head .search-box .cam svg{width:15px;height:15px}
+.v2head .search .go{
+  display:none;
+  height:30px;padding:0 12px;border-radius:999px;
+  background:var(--v2-forest);color:#fff;font-size:12px;font-weight:700;
+}
+.v2head .search.has-q .go{display:inline-flex;align-items:center}
+.v2head .sugg{top:42px;border-radius:14px}
+
+/* 데스크톱 메뉴 — 헤더 한 줄 안의 작은 알약 */
+.v2head .mainnav{
+  display:none;
+  margin:0 0 0 auto;
+  padding:0;
+  gap:2px;
+  align-items:center;
+}
+.v2head .mainnav a,
+.v2head .navdrop-btn{
+  font-size:12px;font-weight:600;letter-spacing:-.01em;
+  padding:6px 10px;border-radius:999px;color:var(--v2-charcoal);
+  text-decoration:none;
+}
+.v2head .mainnav a:hover,
+.v2head .mainnav a:focus-visible,
+.v2head .navdrop-btn:hover{background:var(--v2-paper-2);color:var(--v2-forest)}
+.v2head .mainnav a[aria-current="page"]{color:var(--v2-forest);font-weight:800}
+.v2head .mainnav a.nav-qr{
+  background:var(--v2-forest);color:#fff;font-weight:700;
+  padding:6px 13px;margin-right:4px;
+}
+.v2head .mainnav a.nav-qr:hover{background:var(--v2-forest-light);color:#fff}
+.v2head .navdrop{position:relative}
+.v2head .navdrop-menu{
+  border-radius:12px;border:1px solid var(--v2-line);background:#fff;
+  box-shadow:0 16px 40px -18px rgba(30,36,33,.35);
+}
+.v2head .topright{margin:0;display:flex;align-items:center;gap:6px;flex:none}
+.v2head .topright .tbtn{
+  border:1px solid var(--v2-line);background:#fff;color:var(--v2-forest);
+  font-size:13px;font-weight:700;line-height:1;
+  width:30px;height:30px;padding:0;border-radius:999px;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+.v2head .topright .tbtn .tbtn-t{display:none}
+.v2head .topright .tbtn:hover{background:var(--v2-paper-2);border-color:#CFD8D2}
+.v2head .topright .cilang,
+.v2head .ci-langslot .cilang{
+  border:1px solid var(--v2-line);background:var(--v2-paper-2);border-radius:999px;
+}
+.v2head .ci-langslot .cilang button{
+  padding:5px 7px;font-size:10px;font-weight:700;color:var(--v2-sage);
+  letter-spacing:.02em;
+}
+.v2head .ci-langslot .cilang button+button{border-left-color:var(--v2-line)}
+.v2head .ci-langslot .cilang button.on{background:var(--v2-forest);color:#fff}
+.v2head .ci-langslot .cilang button:focus-visible{outline:2px solid var(--v2-forest);outline-offset:-2px}
+/* ?from=매장 배지 — 헤더 높이를 밀지 않게 아래로 띄웁니다 */
+.v2head .frombadge{
+  position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);
+  z-index:45;max-width:calc(100vw - 24px);
+}
+
+/* ==========================================================================
+   ③ 44px 가로 칩 필터 바 (전체/농장/산지 · 국가 · 가공방식 · 🏆 · 초기화)
+   ========================================================================== */
+.v2filter{
+  height:var(--v2-bar-h);
+  min-height:var(--v2-bar-h);
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:0 12px;
+  background:#fff;
+  border-bottom:1px solid var(--v2-line);
+  position:sticky;
+  top:var(--v2-head-h);
+  z-index:35;
+}
+.v2strip{
+  display:flex;align-items:center;gap:6px;
+  flex:1 1 auto;min-width:0;
+  overflow-x:auto;overflow-y:hidden;
+  scrollbar-width:none;-ms-overflow-style:none;
+  -webkit-overflow-scrolling:touch;
+  padding:0 2px 0 0;
+}
+.v2strip::-webkit-scrollbar{display:none}
+
+/* 전체 / 농장 / 산지 */
+.v2kind{
+  display:flex;align-items:center;flex:none;
+  background:var(--v2-paper-2);border:1px solid var(--v2-line);
+  border-radius:999px;padding:2px;gap:1px;
+}
+.v2kind button{
+  height:24px;padding:0 10px;border-radius:999px;border:0;background:none;
+  font-size:11.5px;font-weight:700;color:var(--v2-sage);letter-spacing:-.01em;
+  white-space:nowrap;
+}
+.v2kind button.on{background:var(--v2-forest);color:#fff}
+.v2kind button:focus-visible{outline:2px solid var(--v2-forest);outline-offset:1px}
+
+/* 국가 — 좁은 화면에서는 네이티브 선택 목록이 가장 빠릅니다 */
+.v2country{flex:none;display:inline-flex;align-items:center}
+.v2country select{
+  height:28px;max-width:132px;
+  padding:0 24px 0 10px;
+  border:1px solid var(--v2-line);border-radius:999px;
+  background:#fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%235F6B64' stroke-width='3'><path d='m6 9 6 6 6-6'/></svg>") no-repeat right 9px center;
+  color:var(--v2-charcoal);
+  font-size:11.5px;font-weight:600;letter-spacing:-.01em;
+  appearance:none;-webkit-appearance:none;
+  text-overflow:ellipsis;
+}
+.v2country select:focus{outline:none;border-color:var(--v2-forest);box-shadow:0 0 0 3px rgba(31,61,43,.12)}
+.v2country select.on{background-color:var(--v2-forest);color:#fff;border-color:var(--v2-forest)}
+.v2sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 가공방식 칩 — 기존 #procChips 를 바 안에 그대로 씁니다 */
+.v2filter .pfilter{padding:0;display:flex;align-items:center;gap:5px;position:relative;flex:none;z-index:6}
+.v2filter .pfilter[hidden]{display:none}
+.v2plabel{
+  flex:none;font-size:10px;font-weight:800;letter-spacing:.08em;color:#9AA39D;
+  padding-right:1px;white-space:nowrap;
+}
+.v2filter .chips.pf{
+  display:flex;align-items:center;gap:6px;flex:none;
+  padding:0;background:none;overflow:visible;
+}
+.v2filter .pchip{
+  height:28px;padding:0 10px;font-size:11.5px;font-weight:700;gap:4px;
+  background:#fff;border:1px solid var(--v2-line);color:var(--v2-charcoal);
+  box-shadow:none;
+}
+.v2filter .pchip:hover{border-color:#CFD8D2;background:#FDFCFA}
+.v2filter .pchip.on{background:var(--v2-forest);border-color:var(--v2-forest);color:#fff}
+.v2filter .pchip .pdot{width:7px;height:7px}
+.v2filter .pchip.pmore.pmore-on{border-color:var(--v2-gold)}
+.v2filter .pchip.pdetail{background:var(--v2-gold);border-color:var(--v2-gold);color:#231a09;height:26px}
+
+.v2award{
+  flex:none;height:28px;padding:0 11px;border-radius:999px;
+  border:1px solid var(--v2-line);background:#fff;color:var(--v2-charcoal);
+  font-size:11.5px;font-weight:700;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:4px;
+}
+.v2award:hover{border-color:var(--v2-gold);background:#FFFDF8}
+.v2award[aria-pressed="true"]{
+  background:var(--v2-gold-light);border-color:var(--v2-gold);color:#6E4A0B;
+}
+.v2reset{
+  flex:none;height:28px;padding:0 11px;border-radius:999px;border:1px solid var(--v2-charcoal);
+  background:var(--v2-charcoal);color:#fff;font-size:11.5px;font-weight:700;
+  display:inline-flex;align-items:center;gap:4px;white-space:nowrap;
+}
+.v2reset[hidden]{display:none}
+.v2count{
+  flex:none;display:none;
+  padding-left:8px;
+  font-size:11.5px;font-weight:700;color:var(--v2-sage);
+  font-variant-numeric:tabular-nums;
+}
+.v2count b{color:var(--v2-forest);font-weight:800}
+
+/* ==========================================================================
+   ② 가공방식 컬러 배지 — 상세 카드 · 원두 목록 · 농장 아카이브 공용
+   ========================================================================== */
+.pbg,
+.proc.pbg{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:11px;font-weight:700;line-height:1.15;letter-spacing:-.01em;
+  padding:4px 9px;border-radius:999px;
+  border:1px solid var(--proc-other-border);
+  background:var(--proc-other-bg);color:var(--proc-other-text);
+  text-decoration:none;white-space:nowrap;
+  font-style:normal;
+}
+.pbg b{font-size:10px;font-weight:800;opacity:.62;font-variant-numeric:tabular-nums}
+.proc.pbg{padding:3px 8px;border-radius:999px;text-decoration:none}
+.proc.pbg:hover,.proc.pbg:focus-visible{filter:brightness(.97);outline:none}
+.pbg-washed,.proc.pbg-washed{background:var(--proc-washed-bg);color:var(--proc-washed-text);border-color:var(--proc-washed-border)}
+.pbg-natural,.proc.pbg-natural{background:var(--proc-natural-bg);color:var(--proc-natural-text);border-color:var(--proc-natural-border)}
+.pbg-honey,.proc.pbg-honey{background:var(--proc-honey-bg);color:var(--proc-honey-text);border-color:var(--proc-honey-border)}
+.pbg-anaerobic,.proc.pbg-anaerobic{background:var(--proc-anaerobic-bg);color:var(--proc-anaerobic-text);border-color:var(--proc-anaerobic-border)}
+.pbg-infused,.proc.pbg-infused{background:var(--proc-infused-bg);color:var(--proc-infused-text);border-color:var(--proc-infused-border)}
+.pbg-semi,.proc.pbg-semi{background:var(--proc-semi-bg);color:var(--proc-semi-text);border-color:var(--proc-semi-border)}
+.pbg-decaf,.proc.pbg-decaf{background:var(--proc-decaf-bg);color:var(--proc-decaf-text);border-color:var(--proc-decaf-border)}
+.pbg-other,.pbg-none,.proc.pbg-other,.proc.pbg-none{background:var(--proc-other-bg);color:var(--proc-other-text);border-color:var(--proc-other-border)}
+
+/* 상세 카드의 가공 배지 줄 */
+.procrow{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:12px 0 0}
+.procrow .proclb{
+  flex:none;font-size:10.5px;font-weight:800;letter-spacing:.08em;color:#8A938D;
+  padding-right:3px;
+}
+.procrow .pbg{font-size:11.5px;padding:5px 10px}
+/* 원두 목록 안의 배지가 줄 높이를 밀지 않게 */
+.res .rm .proc.pbg{padding:2px 7px;font-size:10.5px;vertical-align:1px}
+/* 상세 카드 '주요 가공' 자리 */
+.stat dd .pbg{font-size:10.5px;padding:3px 7px;margin:1px 2px 1px 0}
+.stat dd .pbg b{font-size:9.5px}
+
+/* ==========================================================================
+   ③ 모바일 하단 탭바 — 커피 지도 · 내 커피 기록 · 카페 QR · 농장 아카이브
+   ========================================================================== */
+.v2tabbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;
+  height:var(--v2-tab-h);
+  padding-bottom:env(safe-area-inset-bottom);
+  display:flex;align-items:stretch;justify-content:space-around;
+  background:rgba(255,255,255,.97);
+  -webkit-backdrop-filter:saturate(140%) blur(12px);
+  backdrop-filter:saturate(140%) blur(12px);
+  border-top:1px solid var(--v2-line);
+  box-shadow:0 -8px 24px -22px rgba(30,36,33,.55);
+}
+.v2tabbar a{
+  flex:1 1 0;min-width:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  text-decoration:none;color:#8A938D;font-size:10.5px;font-weight:700;letter-spacing:-.01em;
+  padding-top:6px;
+}
+.v2tabbar a svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8}
+.v2tabbar a.on{color:var(--v2-forest)}
+.v2tabbar a.on svg{stroke:var(--v2-forest)}
+.v2tabbar a:active{background:var(--v2-paper-2)}
+
+/* ==========================================================================
+   ③ 첫 화면 지도 가시 영역 — 헤더·필터 바·탭바를 뺀 나머지를 지도가 채웁니다
+   ========================================================================== */
+.app.mode-browse{--stack-pad:12px}
+.v2map .hero{
+  height:calc(100dvh - var(--v2-head-h) - var(--v2-bar-h) - var(--v2-tab-h));
+  min-height:380px;
+}
+.v2map .app.has-sel .hero{
+  height:calc(58dvh);
+  min-height:320px;
+}
+/* 지도 위에는 QR 배너 한 줄만 남깁니다 (검색·가공 칩은 헤더·필터 바로 올라감) */
+.herofloat{
+  position:absolute;left:0;right:0;top:10px;z-index:520;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  padding:0 12px;pointer-events:none;
+}
+.herofloat > *{pointer-events:auto}
+.herofloat .qrband{width:100%;max-width:460px;flex:none}
+.herofloat .qrband-in{padding:7px 34px 7px 12px}
+.herofloat .qrband .tx{font-size:11.5px}
+.map-hint{background:rgba(255,253,248,.9)}
+/* 상세를 열면 지도 위 QR 배너는 접습니다 (카드·핀에 집중) */
+.app.has-sel .herofloat{display:none}
+
+/* 지도 아래 — 산지 칩과 안내 문구는 필터 바로 옮겼으므로 감춥니다 */
+.browse .flt-label,
+.browse .topstack{display:none}
+.browse{padding-top:16px}
+.browse .lede{font-family:var(--apple-sans);font-weight:700;letter-spacing:-.03em;font-size:21px}
+.browse .lede em{color:var(--v2-gold)}
+
+@media(max-width:1023px){
+  html body.v2map{padding-bottom:var(--v2-tab-h)}
+  .v2head{position:sticky;top:0}
+}
+@media(min-width:1024px){
+  .v2head{height:56px;min-height:56px;padding:0 20px;gap:14px}
+  .v2head .brand-txt{font-size:12px;letter-spacing:.06em}
+  .v2head .search-box{height:40px}
+  .v2head .mainnav{display:flex}
+  .v2tabbar{display:none}
+  .v2count{display:inline-flex;align-items:center}
+  .v2map .hero{height:calc(100dvh - 56px - var(--v2-bar-h));min-height:520px;max-height:1100px}
+  .v2filter{padding:0 20px;top:56px}
+
+  /* 상세 카드 — 데스크톱에서는 지도 옆 슬라이드 패널로 띄웁니다 (프로토타입의 drawer) */
+  .v2map .app.has-sel .hero{height:calc(100dvh - 56px - var(--v2-bar-h));min-height:520px}
+  .app.has-sel .browse{
+    position:fixed;z-index:45;
+    top:calc(56px + var(--v2-bar-h) + 14px);
+    right:16px;
+    width:min(420px, calc(100vw - 32px));
+    max-height:calc(100dvh - 56px - var(--v2-bar-h) - 28px);
+    margin:0;padding:0;
+    overflow-y:auto;overscroll-behavior:contain;
+    background:transparent;
+    scrollbar-width:thin;
+  }
+  .app.has-sel .browse::-webkit-scrollbar{width:8px}
+  .app.has-sel .browse::-webkit-scrollbar-thumb{background:rgba(31,61,43,.18);border-radius:8px}
+  .app.has-sel .browse > .lede,
+  .app.has-sel .browse > .onboard,
+  .app.has-sel .browse > .intro,
+  .app.has-sel .browse > .foot{display:none}
+  .app.has-sel .browse .sheet{padding:0}
+  .app.has-sel .browse .card{
+    box-shadow:0 24px 60px -28px rgba(30,36,33,.55),0 2px 10px -4px rgba(30,36,33,.12);
+    border:1px solid var(--v2-line);
+  }
+  /* 지도 위 핀이 패널 뒤로 숨지 않게 지도 중심을 살짝 왼쪽으로 */
+  .app.has-sel .hero .map-hint{right:auto}
+}
+@media(min-width:600px) and (max-width:1023px){
+  .v2head{padding:0 16px}
+  .v2head .brand-txt{display:inline}
+}
+@media(max-width:599px){
+  .v2head .brand-txt{display:none}
+  .v2head{gap:6px}
+  .v2head .ci-langslot .cilang button{padding:5px 6px;font-size:9.5px}
+  .v2map .hero{min-height:360px}
+}
+@media(max-width:400px){
+  .v2head{padding:0 10px}
+  .v2head .ci-langslot .cilang button{padding:5px 5px;font-size:9px}
+  .v2filter{padding:0 10px;gap:5px}
+}
+
+/* 사진으로 찾기 FAB — 탭바 위로 */
+@media(max-width:599px){
+  .camfab{bottom:calc(var(--v2-tab-h) + 12px)}
+  .app.mode-browse .pagefoot{padding-bottom:calc(var(--v2-tab-h) + 24px)}
+}
+@media(min-width:600px) and (max-width:1023px){
+  .app.mode-browse .pagefoot{padding-bottom:calc(var(--v2-tab-h) + 12px)}
+}
+
+/* ==========================================================================
+   ④ 친절한 에러 카드 — 영문·개발자 오류 대신 상황 설명 + 해결 버튼
+   ========================================================================== */
+.v2err{
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  padding:22px 18px 20px;border:1px solid var(--v2-line);border-radius:18px;
+  background:var(--v2-paper);text-align:center;
+}
+.v2err .ic{
+  width:40px;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+  background:var(--v2-gold-light);color:var(--v2-gold);font-size:18px;line-height:1;
+}
+.v2err h3{margin:2px 0 0;font-size:14.5px;font-weight:800;letter-spacing:-.02em;color:var(--v2-charcoal)}
+.v2err p{margin:0;font-size:12px;line-height:1.65;color:var(--v2-sage);max-width:340px;word-break:keep-all}
+.v2err .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.v2btn{
+  height:36px;padding:0 15px;border-radius:999px;border:1px solid var(--v2-forest);
+  background:var(--v2-forest);color:#fff;font-size:12px;font-weight:800;letter-spacing:-.01em;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.v2btn:hover{background:var(--v2-forest-light)}
+.v2btn.ghost{background:#fff;border-color:var(--v2-line);color:var(--v2-charcoal)}
+.v2btn.ghost:hover{background:var(--v2-paper-2)}
+.v2err.compact{padding:14px}
+.v2err.compact h3{font-size:13px}
+
+/* ==========================================================================
+   ④ 사진 검색(OCR) — 읽은 낱말 칩으로 고쳐 다시 찾기
+   ========================================================================== */
+.pspanel{border-color:var(--v2-line);border-radius:18px}
+.pstext > .lbl{color:#8A938D}
+.pstext textarea{
+  background:var(--v2-paper);border-color:var(--v2-line);border-radius:12px;
+  font-size:12.5px;
+}
+.pskw{margin-top:8px}
+.pskw .klb{color:#8A938D}
+.pskw button,
+.pskw button[data-pskw]{
+  display:inline-flex;align-items:center;gap:5px;
+  height:26px;padding:0 4px 0 10px;margin:0 4px 4px 0;
+  border-radius:999px;border:1px solid rgba(31,61,43,.28);
+  background:#fff;color:var(--v2-charcoal);
+  font-size:11.5px;font-weight:700;
+}
+.pskw button i{
+  font-style:normal;width:16px;height:16px;border-radius:999px;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--v2-paper-2);color:#8A938D;font-size:9px;
+}
+.pskw button:hover{border-color:var(--v2-forest);background:#FBFCFA}
+.pskw button:hover i{background:#E9EFEA;color:var(--v2-forest)}
+.pskw .ktip{display:block;width:100%;margin:2px 0 0;font-size:10.5px;color:#8A938D}
+.pspanel .v2err{margin-top:10px;background:#fff;border-style:dashed}
+.psacts .psbtn{border-radius:999px}
+.psbtn{
+  border-radius:999px;background:var(--v2-forest);color:#fff;border-color:var(--v2-forest);
+}
+.psbtn.ghost{background:#fff;color:var(--v2-charcoal);border-color:var(--v2-line)}
+.pscand{border-radius:12px}
+.pscands .pscand .bdg{border-radius:999px}
+
+/* 검색 결과 없음 — 카드 안에 친절한 안내 */
+.results .v2err{margin:4px 0 0}
+
+/* 검색 결과 머리 — 제목이 두 줄로 넘어가도 숫자는 한 줄에 */
+.results > .res-head{align-items:flex-start;gap:12px;margin-bottom:12px}
+.results > .res-head h2{font-size:16px !important;line-height:1.4;letter-spacing:-.02em;font-weight:800}
+.results > .res-head span{flex:none;white-space:nowrap;font-size:12px;padding-top:3px}
+
+/* 컵노트 알약 · 고도/품종/가공 알약 — v2 팔레트에 맞춥니다 */
+.notes .note{background:var(--v2-paper-2);border-color:var(--v2-line);color:#4A534D}
+.kspec .kb{background:#fff;border-color:var(--v2-line)}
+.kspec .kb .k{color:#8A938D}
+
+/* ==========================================================================
+   farms.html — 상단 바도 같은 슬림 톤으로 (모바일은 하단 탭바가 메뉴를 맡음)
+   ========================================================================== */
+body:not(.v2map) .topbar{
+  height:52px;min-height:52px;padding:0 12px;
+  display:flex;align-items:center;gap:8px;
+  background:rgba(250,248,245,.97);
+  -webkit-backdrop-filter:saturate(140%) blur(12px);backdrop-filter:saturate(140%) blur(12px);
+  border-bottom:1px solid var(--v2-line);
+  position:sticky;top:0;z-index:40;
+}
+body:not(.v2map) .topbar .brand b{color:var(--v2-forest);font-size:11.5px;font-weight:800;letter-spacing:.02em}
+body:not(.v2map) .topbar .brand b i{color:var(--v2-sage)}
+body:not(.v2map) .topbar .nav{display:none;margin-left:auto;gap:2px}
+body:not(.v2map) .topbar .nav a{color:var(--v2-charcoal);font-weight:600;font-size:12px}
+body:not(.v2map) .topbar .nav a.nav-qr{background:var(--v2-forest);color:#fff;font-weight:700}
+body:not(.v2map) .topbar .navdrop-btn{color:var(--v2-charcoal);font-weight:600;font-size:12px}
+body:not(.v2map) .topbar .cilang{border:1px solid var(--v2-line);background:var(--v2-paper-2)}
+body:not(.v2map) .topbar .cilang button{color:var(--v2-sage);padding:5px 6px;font-size:9.5px}
+body:not(.v2map) .topbar .cilang button.on{background:var(--v2-forest);color:#fff}
+body:not(.v2map) .topbar .topright .tbtn{
+  background:#fff;border-color:var(--v2-line);color:var(--v2-forest);
+  width:30px;height:30px;padding:0;font-size:13px;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+body:not(.v2map) .topbar .topright .tbtn-t{display:none}
+body:not(.v2map) .topbar .topright{grid-column:2;grid-row:1;margin-left:0}
+@media(min-width:1024px){
+  body:not(.v2map) .topbar{height:56px;min-height:56px;padding:0 20px;gap:14px}
+  body:not(.v2map) .topbar .nav{display:flex}
+  body:not(.v2map) .topbar .brand b{font-size:12px;letter-spacing:.06em}
+}
+@media(max-width:1023px){
+  html body:not(.v2map){padding-bottom:var(--v2-tab-h)}
+  body:not(.v2map) .topbar{display:flex}
+}
+
+/* farms.html — 농장 아카이브 카드의 가공 배지 */
+.terra-dl dd .pbg{font-size:10.5px;padding:3px 8px;margin:1px 3px 1px 0}
+.terra-dl dd .proc-rest{display:inline-block;margin-top:3px;font-size:11px;color:var(--v2-sage)}
+.farm .tags .pbg{font-size:10px;padding:3px 8px}
+.farms .pbg-legend{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0}
+
+/* 상세 카드 · 목록에서 헤어라인 톤 맞추기 */
+.card,.res,.pspanel,.psmodal,.pmmodal{border-color:var(--v2-line)}
+.lede{font-family:var(--apple-sans)}
+.c-tagline{color:var(--v2-forest);font-weight:600}
+
+/* ==========================================================================
+   ⑤ 수확 레이더 (Harvest Radar) — 지도 아래 접이식 독 + 상세 12개월 바
+   · 색·문구·배치 규칙은 사용자가 보낸 harvestSchedule 패치의
+     harvestRadarConfig 값을 그대로 씁니다 (핀 컬러 5종 · 지도 하단 일반 플렉스 · safe-area).
+   ========================================================================== */
+:root{
+  --hr-main:#D64045;   --hr-main-bg:#FDECEC;  --hr-main-tx:#A61E22;
+  --hr-sec:#2E8B57;    --hr-sec-bg:#E9F6EF;   --hr-sec-tx:#1E663E;
+  --hr-kr:#E08E26;     --hr-kr-bg:#FEF4E4;    --hr-kr-tx:#9C5B0A;
+  --hr-up:#1D7A85;     --hr-up-bg:#E7F5F7;    --hr-up-tx:#125860;
+  --hr-off:#C7CCC8;    --hr-off-bg:#F2F4F2;   --hr-off-tx:#6B726D;
+  --hr-dock-h:38px;
+}
+
+/* 지도는 flex:1, 레이더 독은 지도 아래 일반 흐름 — 겹치지 않습니다 (폴드 4:3·모바일 공통) */
+.v2map .hero{display:flex;flex-direction:column;overflow:hidden}
+.v2map .hero > .mapwrap{
+  position:relative;inset:auto;width:auto;height:auto;
+  flex:1 1 auto;min-height:0;max-height:none;z-index:1;
+}
+
+.rdock{
+  flex:none;position:relative;z-index:6;
+  background:#fff;border-top:1px solid var(--v2-line);
+  box-shadow:0 -8px 22px -22px rgba(30,36,33,.55);
+}
+.rdhead{
+  display:flex;align-items:center;gap:6px;
+  min-height:var(--hr-dock-h);padding:5px 10px;
+}
+.rdtoggle{
+  flex:none;height:26px;padding:0 9px;border-radius:999px;
+  border:1px solid var(--v2-line);background:var(--v2-paper-2);
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:var(--v2-sage);
+  white-space:nowrap;
+}
+.rdtoggle .rddot{
+  width:7px;height:7px;border-radius:50%;flex:none;
+  background:var(--hr-main);box-shadow:0 0 0 2px rgba(214,64,69,.16);
+}
+.rdtoggle[aria-pressed="true"]{
+  border-color:rgba(214,64,69,.32);background:var(--hr-main-bg);color:var(--hr-main-tx);
+}
+.rdock.is-off .rdtoggle{background:#fff;color:#8A938D}
+.rdock.is-off .rdtoggle .rddot{background:var(--hr-off);box-shadow:none}
+.rdtoggle:focus-visible{outline:2px solid var(--v2-forest);outline-offset:1px}
+
+.rdmonth{
+  flex:none;height:22px;padding:0 8px;border-radius:6px;
+  background:var(--v2-forest);color:#fff;font-size:11px;font-weight:800;
+  display:inline-flex;align-items:center;letter-spacing:-.01em;
+}
+.rdock.is-off .rdmonth{display:none}
+.rdseason{
+  display:none;flex:none;padding:3px 7px;border-radius:999px;
+  background:#EAF0EA;color:var(--v2-forest);font-size:10px;font-weight:700;white-space:nowrap;
+}
+.rdcount{
+  flex:1 1 auto;min-width:0;
+  font-size:11px;font-weight:700;color:var(--v2-charcoal);letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.rdock.is-off .rdcount{display:none}
+.rdplay{
+  flex:none;height:26px;padding:0 8px;border-radius:999px;border:0;
+  background:var(--v2-charcoal);color:#fff;
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:10.5px;font-weight:800;white-space:nowrap;
+}
+.rdplay .ic{font-size:9px;line-height:1}
+.rdplay .tx{display:none}
+.rdplay[aria-pressed="true"]{background:var(--hr-main)}
+.rdock.is-off .rdplay{display:none}
+.rdfold{
+  flex:none;height:26px;padding:0 9px;border-radius:999px;
+  border:1px solid var(--v2-line);background:#fff;color:var(--v2-charcoal);
+  display:inline-flex;align-items:center;gap:3px;
+  font-size:10.5px;font-weight:800;white-space:nowrap;
+}
+.rdfold .ar{font-size:9px;line-height:1;color:var(--v2-sage)}
+.rdfold:focus-visible{outline:2px solid var(--v2-forest);outline-offset:1px}
+
+.rdbody{
+  display:flex;flex-direction:column;gap:6px;
+  padding:6px 10px 8px;border-top:1px solid #F3EFE8;
+  background:#fff;
+}
+.rdbody[hidden]{display:none}
+
+/* 체리 수확 · 한국 제철 · 뉴크롭 예고 */
+.rdmodes{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.rdmode{
+  height:28px;border-radius:9px;border:1px solid var(--v2-line);
+  background:var(--v2-paper-2);color:#4A534D;
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  font-size:11px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;
+}
+.rdmode .d{width:7px;height:7px;border-radius:50%;flex:none}
+.rdmode[data-mode="harvest"] .d{background:var(--hr-main)}
+.rdmode[data-mode="newcrop"] .d{background:var(--hr-kr)}
+.rdmode[data-mode="upcoming"] .d{background:var(--hr-up)}
+.rdmode.on{color:#fff}
+.rdmode[data-mode="harvest"].on{background:var(--hr-main);border-color:var(--hr-main)}
+.rdmode[data-mode="newcrop"].on{background:var(--hr-kr);border-color:var(--hr-kr)}
+.rdmode[data-mode="upcoming"].on{background:var(--hr-up);border-color:var(--hr-up)}
+.rdmode.on .d{background:rgba(255,255,255,.85)}
+.rdmode:focus-visible{outline:2px solid var(--v2-forest);outline-offset:1px}
+
+.rdup{
+  display:flex;align-items:center;gap:6px;
+  padding:4px 8px;border-radius:9px;
+  background:var(--hr-up-bg);border:1px solid #BFE3DF;
+  font-size:10.5px;font-weight:700;color:var(--hr-up-tx);
+  overflow-x:auto;white-space:nowrap;scrollbar-width:none;
+}
+.rdup::-webkit-scrollbar{display:none}
+.rdup[hidden]{display:none}
+.rdup b{color:var(--v2-charcoal)}
+
+/* 12개월 선택 — 현재 월(12월) 기본, 누르면 핀 색이 그 달 기준으로 바뀝니다 */
+.rdmonths{display:grid;grid-template-columns:repeat(12,1fr);gap:3px}
+.rdm{
+  height:22px;border-radius:5px;border:1px solid #ECE6DC;background:var(--v2-paper-2);
+  font-size:9.5px;font-weight:800;color:#8A938D;font-variant-numeric:tabular-nums;
+  padding:0;
+}
+.rdm.on{background:var(--v2-forest);border-color:var(--v2-forest);color:#fff}
+.rdm:focus-visible{outline:2px solid var(--v2-forest);outline-offset:1px}
+
+.rdlegend{
+  display:flex;align-items:center;gap:10px;
+  overflow-x:auto;white-space:nowrap;scrollbar-width:none;
+  font-size:10px;font-weight:700;color:#7A837C;
+}
+.rdlegend::-webkit-scrollbar{display:none}
+.rdlegend .li{display:inline-flex;align-items:center;gap:4px;flex:none}
+.rdlegend .ld{width:8px;height:8px;border-radius:50%;flex:none}
+
+/* 지역 바로가기 — 넓은 화면에서만 (좁은 화면은 손가락으로 이동) */
+.rdzoom{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.rdzoom .zl{font-size:10px;font-weight:800;letter-spacing:.06em;color:#9AA39D}
+.rdzoom button{
+  height:22px;padding:0 9px;border-radius:999px;border:1px solid var(--v2-line);
+  background:#fff;color:var(--v2-charcoal);font-size:10.5px;font-weight:700;
+}
+.rdzoom button.on{background:var(--v2-forest);border-color:var(--v2-forest);color:#fff}
+
+@media(min-width:480px){
+  .rdseason{display:inline-block}
+  .rdplay .tx,.rdfold .tx{display:inline}
+}
+@media(min-width:600px){
+  .rdhead{padding:6px 14px}
+  .rdbody{padding:6px 14px 9px}
+  .rdmode{height:30px;font-size:11.5px}
+  .rdm{height:24px;font-size:10px}
+}
+@media(min-width:1024px){
+  .rdhead{padding:6px 20px}
+  .rdbody{padding:6px 20px 10px}
+}
+/* 폴드 4:3·좁은 세로 화면에서도 독이 지도 아래에서 깔끔하게 접힙니다 */
+@media(max-width:399px){
+  .rdhead{gap:5px;padding:5px 8px}
+  .rdtoggle{padding:0 7px;font-size:10px}
+  .rdfold{padding:0 7px;font-size:10px}
+}
+
+/* ---------- 지도 핀 — 레이더 상태색·비활성 흐림 ---------- */
+.coffee-pin.h-dim{opacity:.34;filter:saturate(.12)}
+.coffee-pin.h-active{
+  box-shadow:0 3px 10px -2px rgba(30,27,24,.45),0 0 0 3px rgba(255,253,248,.95);
+}
+.coffee-pin.country.h-active{background:#FFFDF8}
+
+/* ==========================================================================
+   ⑤ 상세 카드 — 12개월 수확 · 한국 뉴크롭 바
+   ========================================================================== */
+.htl{
+  margin:13px 0 0;padding:10px 11px 11px;
+  border:1px solid var(--v2-line);border-radius:14px;background:var(--v2-paper-2);
+}
+.htl-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.htl-title{font-size:11px;font-weight:800;letter-spacing:-.01em;color:var(--v2-forest)}
+.htl-pill{
+  flex:none;display:inline-flex;align-items:center;gap:4px;
+  padding:3px 8px;border-radius:999px;font-size:10px;font-weight:800;
+  background:#fff;border:1px solid var(--v2-line);color:var(--v2-sage);
+}
+.htl-pill.k-main{background:var(--hr-main-bg);border-color:#F3C9CB;color:var(--hr-main-tx)}
+.htl-pill.k-sec{background:var(--hr-sec-bg);border-color:#C4E5D3;color:var(--hr-sec-tx)}
+.htl-pill.k-kr{background:var(--hr-kr-bg);border-color:#F3DCB4;color:var(--hr-kr-tx)}
+.htl-pill.k-up{background:var(--hr-up-bg);border-color:#BFE3DF;color:var(--hr-up-tx)}
+.htl-grid{
+  display:grid;grid-template-columns:56px repeat(12,1fr);gap:3px 2px;
+  align-items:center;margin-top:9px;
+}
+.htl-m{
+  font:inherit;font-size:8.5px;font-weight:800;color:#98A09A;text-align:center;
+  font-variant-numeric:tabular-nums;line-height:1;padding:0 0 2px;margin:0;
+  border:0;background:none;min-width:0;box-sizing:border-box;letter-spacing:-.02em;
+}
+.htl-m.cur{color:var(--v2-forest)}
+.htl-lb{
+  font-size:9.5px;font-weight:800;color:#5C655F;letter-spacing:-.02em;
+  white-space:nowrap;padding-right:2px;
+}
+.htl-lb i{font-style:normal;display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:3px;vertical-align:1px}
+.htl-cell{
+  height:10px;border-radius:3px;background:#E6E1D7;
+  border:1px solid transparent;
+}
+.htl-cell.on-main{background:var(--hr-main)}
+.htl-cell.on-sec{background:var(--hr-sec)}
+.htl-cell.on-kr{background:var(--hr-kr)}
+.htl-cell.cur{box-shadow:0 0 0 1.5px var(--v2-forest)}
+.htl-empty{grid-column:2 / -1;font-size:9.5px;color:#9AA39D;font-weight:600}
+.htl-foot{
+  margin:8px 0 0;font-size:10px;line-height:1.6;color:#7A837C;letter-spacing:-.01em;
+}
+.htl-legend{display:flex;flex-wrap:wrap;gap:9px;margin-top:7px;font-size:9.5px;font-weight:700;color:#7A837C}
+.htl-legend span{display:inline-flex;align-items:center;gap:4px}
+.htl-legend b{display:inline-block;width:7px;height:7px;border-radius:50%}
+.htl-hint{display:block;margin-top:5px;font-size:9px;color:#A6ADA7}
+
+/* 수확 레이더가 켜지면 클러스터도 그 안 다수 상태의 색으로 (확대 전에도 벨트가 보이게) */
+.cluster.hrc{transition:background .25s ease}
+.htl-sp{display:block}
+/* 클러스터 도넛 — 가운데 흰 원에 숫자, 테두리는 상태 구성 비율 */
+.cluster.hrc-pie span,.cluster.hrc-solid span{
+  width:70%;height:74%;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(255,253,248,.94);color:#1E2421;
+}
+.cluster.hrc-off span{color:#fff;background:none}
+.cluster.hrc.hrc-off{background:var(--hr-off);color:#fff}
+
+/* 데스크톱에서 상세 패널을 열면, 패널이 지도 아래 레이더 독의 오른쪽 버튼을 덮지 않도록
+   독의 실제 높이(--rd-h, 스크립트가 넣어 줌)만큼 패널을 줄입니다. */
+@media(min-width:1024px){
+  .app.has-sel .browse{
+    max-height:calc(100dvh - 56px - var(--v2-bar-h) - 28px - var(--rd-h,39px));
+  }
+}
+
+/* 애플 시안(apple-preview.css)은 핀을 단색(--pin-color:#1d1d1f !important)으로 고정합니다.
+   레이더가 켜졌을 때만 상태색이 보이도록 별도 변수(--hr-pin)로 덮습니다. */
+.coffee-pin.h-active,.coffee-pin.h-dim{background:var(--hr-pin,#D64045)!important;border-color:#FFFDF8!important}
+.coffee-pin.country.h-active,.coffee-pin.country.h-dim{background:#FFFDF8!important;border-color:var(--hr-pin,#D64045)!important}
+.coffee-pin.country.h-active i,.coffee-pin.country.h-dim i{color:var(--hr-pin,#D64045)!important}
+.coffee-pin.nodata.h-active,.coffee-pin.nodata.h-dim{background:#FFFDF8!important;border-color:#C7CCC8!important;box-shadow:none!important}
+
+/* 넓은 화면에서 모드·월 칸이 화면 폭만큼 늘어나지 않게 (필요한 폭만) */
+@media(min-width:1024px){
+  .rdmodes,.rdmonths{max-width:620px}
+  .rdbody{gap:7px}
+}
+/* 레이더가 꺼져 있을 때는 접기/펼치기 단추를 감춥니다 (켜는 토글만 남김) */
+.rdock.is-off .rdfold{display:none}

@@ -1264,35 +1264,50 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <link rel="alternate" hreflang="x-default" href="https://oncoffeelog.com/" />
 <!-- Apple DESIGN.md 비교 시안 — feat/apple-design-preview 전용, 라이브에는 올리지 않음 -->
 <link rel="stylesheet" href="apple-preview.css?v=20261206a" />
+<!-- v2.0 UI — 슬림 헤더 · 칩 필터 바 · 가공방식 컬러 배지 · 친절한 에러 · 수확 레이더 -->
+<link rel="stylesheet" href="v2-preview.css?v=20261208b" />
 </head>
-<body>
+<body class="v2map">
 <div class="app mode-browse" id="app">
-  <header class="head" id="sitehead">
-    <div class="headtop">
-      <button type="button" class="brand" id="brandHome" data-ci-skip aria-label="처음 화면으로" title="처음 화면으로">
-        <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
-        <span class="brand-txt">ONCOFFEELOG <span>·</span> 온커피로그</span>
-      </button>
-      <nav class="mainnav" aria-label="주요 메뉴">
-        <a href="qr.html" class="nav-qr">QR 만들기</a>
-        <a href="log.html">내 커피 기록</a>
-        <a href="farms.html">농장 아카이브</a>
-        <div class="navdrop" data-navdrop>
-          <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
-          <div class="navdrop-menu" role="menu" hidden>
-            <a role="menuitem" href="guide.html">가이드</a>
-            <a role="menuitem" href="columns/">칼럼</a>
-            <a role="menuitem" href="competitions.html">커피대회</a>
-            <a role="menuitem" href="research.html">학술자료</a>
-            <a role="menuitem" href="hotissues.html">핫이슈</a>
-            <a role="menuitem" href="importers.html">수입사 안내</a>
-          </div>
-        </div>
-      </nav>
-      <div class="topright">
-        <span class="ci-langslot" data-cilang></span>
-        <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
+  <!-- v2.0 슬림 헤더 (모바일 52px / 데스크톱 56px) — 로고 · 통합 검색 + 인라인 카메라 · 메뉴 · KO/EN/JA -->
+  <header class="head v2head" id="sitehead">
+    <button type="button" class="brand" id="brandHome" data-ci-skip aria-label="처음 화면으로" title="처음 화면으로">
+      <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
+      <span class="brand-txt" data-ci-skip>온커피로그</span>
+    </button>
+
+    <form class="search" id="searchForm" autocomplete="off">
+      <div class="search-box">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" enterkeyhint="search" placeholder="농장·산지·품종 검색" aria-label="커피 검색" data-ci-skip />
+        <button class="cam" type="button" id="camBtn" aria-label="사진으로 검색" aria-haspopup="dialog" aria-expanded="false" title="사진으로 검색">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg>
+        </button>
+        <button class="go" type="submit">검색</button>
       </div>
+      <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
+    </form>
+
+    <nav class="mainnav" aria-label="주요 메뉴">
+      <a href="qr.html" class="nav-qr">QR 만들기</a>
+      <a href="log.html">내 커피 기록</a>
+      <a href="farms.html">농장 아카이브</a>
+      <div class="navdrop" data-navdrop>
+        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
+        <div class="navdrop-menu" role="menu" hidden>
+          <a role="menuitem" href="guide.html">가이드</a>
+          <a role="menuitem" href="columns/">칼럼</a>
+          <a role="menuitem" href="competitions.html">커피대회</a>
+          <a role="menuitem" href="research.html">학술자료</a>
+          <a role="menuitem" href="hotissues.html">핫이슈</a>
+          <a role="menuitem" href="importers.html">수입사 안내</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="topright">
+      <span class="ci-langslot" data-cilang></span>
+      <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
     </div>
 
     <div class="frombadge" id="fromBadge" hidden>
@@ -1301,7 +1316,32 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     </div>
   </header>
 
-  <!-- 첫 화면 — 세계 지도가 화면을 채우고, 검색창과 가공방식 5칩이 그 위에 떠 있습니다 -->
+  <!-- v2.0 필터 바 — 지도 위를 덮던 다단 필터를 44px 한 줄로 정리했습니다 -->
+  <div class="v2filter" id="v2filter" role="region" aria-label="지도 필터">
+    <div class="v2strip" id="v2strip">
+      <div class="v2kind" id="kindChips" role="tablist" aria-label="지도에 표시할 대상" data-ci-skip>
+        <button type="button" data-kind="all" class="on" role="tab" aria-selected="true">전체</button>
+        <button type="button" data-kind="farm" role="tab" aria-selected="false">농장</button>
+        <button type="button" data-kind="region" role="tab" aria-selected="false">산지</button>
+      </div>
+      <label class="v2country">
+        <span class="v2sr">국가</span>
+        <select id="countrySelect" aria-label="국가로 좁히기">
+          <option value="all">국가 · 전체</option>
+        </select>
+      </label>
+      <div class="pfilter" id="procFilter" hidden>
+        <span class="v2plabel" aria-hidden="true" data-ci-skip>가공</span>
+        <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터"></div>
+        <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
+      </div>
+      <button type="button" class="v2award" id="awardChip" aria-pressed="false" data-ci-skip><span aria-hidden="true">🏆</span> 옥션·수상작</button>
+      <button type="button" class="v2reset" id="resetChip" hidden data-ci-skip>초기화</button>
+    </div>
+    <span class="v2count" id="v2Count" aria-live="polite"></span>
+  </div>
+
+  <!-- 첫 화면 — 헤더·필터 바 아래 남은 화면을 지도가 채웁니다 -->
   <section class="hero" id="hero" aria-label="커피 산지 지도">
     <div class="mapwrap">
       <div id="map" aria-label="커피 산지 지도"></div>
@@ -1309,24 +1349,42 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
         <b>핀</b>을 눌러 산지를, 검색으로 원두를 찾아보세요
       </div>
     </div>
-    <div class="herofloat">
-      <form class="search" id="searchForm" autocomplete="off">
-        <div class="search-box">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="q" type="search" enterkeyhint="search" placeholder="원두·산지·농장·컵노트 검색" aria-label="커피 검색" />
-          <button class="cam" type="button" id="camBtn" aria-label="사진으로 검색" aria-haspopup="dialog" aria-expanded="false" title="사진으로 검색">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 8.3h2.7l1.3-2h8.8l1.3 2h2.7v10.2H3.6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13.2" r="3.2" stroke="currentColor" stroke-width="1.7"/></svg>
-          </button>
-          <button class="go" type="submit">검색</button>
-        </div>
-        <div class="sugg" id="sugg" role="listbox" aria-label="검색 제안"></div>
-      </form>
-      <div class="pfilter" id="procFilter" hidden>
-        <div class="chips pf" id="procChips" role="tablist" aria-label="가공방식 필터"></div>
-        <div class="pmenu" id="procMoreMenu" role="menu" aria-label="특수·기타 가공방식" hidden></div>
+
+    <!-- 수확 레이더 독 — 지도 아래 일반 플렉스 흐름(겹치지 않음). 접으면 38px 한 줄 -->
+    <div class="rdock" id="radarDock" data-ci-skip>
+      <div class="rdhead">
+        <button type="button" class="rdtoggle" id="rdToggle" aria-pressed="true" title="수확 레이더">
+          <span class="rddot" aria-hidden="true"></span><span id="rdToggleLabel">수확 레이더 ON</span>
+        </button>
+        <span class="rdmonth" id="rdMonth">12월</span>
+        <span class="rdseason" id="rdSeason">북반구 수확 피크</span>
+        <span class="rdcount" id="rdCount" aria-live="polite"></span>
+        <button type="button" class="rdplay" id="rdPlay" aria-pressed="false">
+          <span class="ic" id="rdPlayIc" aria-hidden="true">▶</span><span class="tx" id="rdPlayTx">1년 타임랩스</span>
+        </button>
+        <button type="button" class="rdfold" id="rdFold" aria-expanded="false" aria-controls="rdBody">
+          <span class="ar" id="rdFoldAr" aria-hidden="true">▴</span><span class="tx" id="rdFoldTx">펼치기</span>
+        </button>
       </div>
-      <div class="chips detail" id="procDetail" role="tablist" aria-label="세부 가공방식" hidden></div>
-      <!-- 사장님·로스터리 QR 진입 배너 — 지도 위, 검색창·가공 5칩 바로 아래. 닫으면 다시 뜨지 않습니다 (localStorage) -->
+      <div class="rdbody" id="rdBody" hidden>
+        <div class="rdmodes" id="rdModes" role="tablist" aria-label="수확 레이더 모드">
+          <button type="button" class="rdmode on" data-mode="harvest" role="tab" aria-selected="true"><span class="d" aria-hidden="true"></span><span class="tx">체리 수확</span></button>
+          <button type="button" class="rdmode" data-mode="newcrop" role="tab" aria-selected="false"><span class="d" aria-hidden="true"></span><span class="tx">한국 제철</span></button>
+          <button type="button" class="rdmode" data-mode="upcoming" role="tab" aria-selected="false"><span class="d" aria-hidden="true"></span><span class="tx">뉴크롭 예고</span></button>
+        </div>
+        <div class="rdup" id="rdUp" hidden></div>
+        <div class="rdmonths" id="rdMonths" role="group" aria-label="수확 기준 월"></div>
+        <div class="rdlegend" id="rdLegend"></div>
+        <div class="rdzoom" id="rdZoom"><span class="zl">지역</span>
+          <button type="button" data-zoom="all" class="on">전체</button>
+          <button type="button" data-zoom="latam">중남미</button>
+          <button type="button" data-zoom="africa">아프리카</button>
+          <button type="button" data-zoom="asia">아시아·호주</button>
+        </div>
+      </div>
+    </div>
+    <div class="herofloat">
+      <!-- 사장님·로스터리 QR 진입 배너 — 지도 위 한 줄. 닫으면 다시 뜨지 않습니다 (localStorage) -->
       <div class="qrband" id="qrBand">
         <a class="qrband-in" href="qr.html">
           <span class="ic" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2603C" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.5v3.5H14zM21 14v3.5M14 21h3.5M21 21h.01" stroke-linecap="round"/></svg></span>
@@ -1361,6 +1419,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     </aside>
 
     <!-- 사장님·로스터리 1줄 진입 배너는 첫 화면 지도 위(#qrBand)로 옮겼습니다 -->
+    <!-- v2.0: 산지·가공방식 칩은 헤더 아래 필터 바(#v2filter)로 올렸습니다.
+         renderChips()가 그대로 쓰는 자리라 #chips 는 남겨 두고 화면에서만 감춥니다. -->
     <p class="flt-label">산지 · 가공방식으로 좁혀 보기</p>
     <div class="topstack">
       <div class="chips" id="chips" role="tablist" aria-label="산지 필터"></div>
@@ -1476,6 +1536,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
 const state = {
   filter: "all",        // all | auction | country:<name>
+  kind: "all",          // v2.0: all | farm | region (지도에 표시할 대상)
   query: "",
   bean: null,           // 선택된 카탈로그 생두
   place: null,          // 선택된 장소
@@ -1684,6 +1745,9 @@ function visibleItems() {
   for (const p of CAT.places) {
     if (state.filter.startsWith("country:") && p.country !== state.filter.slice(8)) continue;
     if (state.filter === "auction" && !p.auctionCount) continue;
+    /* v2.0 필터 바 — 전체 / 농장 / 산지 */
+    if (state.kind === "farm" && p.kind !== "farm") continue;
+    if (state.kind === "region" && p.kind !== "region") continue;
     const n = p.beanCount || (beansByPlace.get(p.id) || []).length;
     let count = n;
     if (procFilterOn()) {
@@ -1859,14 +1923,41 @@ function procLabelOf(b) {
   return canonProcLabel(procIdOf(b)) || tidyProcText(b.process);
 }
 
-/* 목록·카드의 가공방식 값. 누르면명 모달이 열립니다. */
+/* 목록·카드의 가공방식 값. 누르면명 모달이 열립니다.
+   v2.0: 가공 갈래별 컬러 배지(pbg-washed 등)를 함께 답니다. */
 function processBadge(b, cls) {
   if (!b) return "";
   const id = procIdOf(b);
   const label = procLabelOf(b);
   if (!label) return "";
-  if (!id) return esc(label);
-  return `<span class="proc${cls ? " " + cls : ""}" role="button" tabindex="0" data-proc="${esc(id)}" data-ci-skip aria-label="${esc(label)}">${esc(label)}</span>`;
+  const group = b.processGroup || "none";
+  if (!id) return `<span class="pbg pbg-${esc(group)}">${esc(label)}</span>`;
+  return `<span class="proc pbg pbg-${esc(group)}${cls ? " " + cls : ""}" role="button" tabindex="0" data-proc="${esc(id)}" data-ci-skip aria-label="${esc(label)}">${esc(label)}</span>`;
+}
+
+/* 가공방식 배지 묶음 — 상세 카드의 '주요 가공' 자리에 색으로 보여 줍니다.
+   갈래(processGroup)별로 생두 수를 세고, 그 갈래에서 가장 많이 쓴 표기를 라벨로 씁니다. */
+function procBadgesHTML(beans, max) {
+  const tally = new Map();
+  for (const b of beans || []) {
+    const g = b.processGroup;
+    if (!g) continue;
+    let e = tally.get(g);
+    if (!e) { e = { n: 0, labels: new Map(), ids: new Map() }; tally.set(g, e); }
+    e.n++;
+    const l = procLabelOf(b);
+    if (l) e.labels.set(l, (e.labels.get(l) || 0) + 1);
+    if (b.processId) e.ids.set(b.processId, (e.ids.get(b.processId) || 0) + 1);
+  }
+  const rows = [...tally.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, max || 4);
+  if (!rows.length) return "";
+  return rows.map(([g, e]) => {
+    const lab = [...e.labels.entries()].sort((a, b) => b[1] - a[1])[0];
+    const pid = [...e.ids.entries()].sort((a, b) => b[1] - a[1])[0];
+    const label = lab ? lab[0] : g;
+    const attrs = pid ? ` role="button" tabindex="0" data-proc="${esc(pid[0])}" data-ci-skip` : "";
+    return `<span class="pbg pbg-${esc(g)}"${attrs}>${esc(label)}<b>${e.n}</b></span>`;
+  }).join("");
 }
 
 function beanMatchesProc(b) {
@@ -2337,8 +2428,8 @@ function cardForPlace(p0) {
     <dl class="stats">
       <div class="stat"><dt>국가</dt><dd>${esc(p.country)}</dd></div>
       <div class="stat"><dt>지역</dt><dd>${esc(p.kind === "country" ? "—" : p.name)}</dd></div>
-      <div class="stat wide"><dt>주요 가공</dt><dd>${proc.slice(0, 4).map(([k, v]) => `${esc(k)} <small style="color:#9A8F80">${v}</small>`).join(" · ") || esc(p.processes || "—")}</dd></div>
     </dl>
+    ${procBadgesHTML(beans, 6) ? `<div class="procrow" aria-label="이곳에서 온 생두의 가공방식"><span class="proclb">주요 가공</span>${procBadgesHTML(beans, 6)}</div>` : ""}
     ${notes.length ? `<div class="notes">${notes.slice(0, 10).map(([n, c]) => `<span class="note">${esc(n)}${c > 1 ? ` <small style="opacity:.6">${c}</small>` : ""}</span>`).join("")}</div>` : ""}
     ${vars.length ? `<p class="story">품종: ${vars.slice(0, 6).map(([k, v]) => `${esc(k)} <small style="color:#9A8F80">${v}</small>`).join(" · ")}</p>` : ""}
     ${terroirBlock(p)}
@@ -2819,10 +2910,52 @@ function loadingSheet() {
 /* 불러오기 실패 — 개발자용 오류 문구 대신 안내와 다시 시도 버튼만 보여 줍니다.
    (실제 오류 내용은 콘솔에만 남깁니다) */
 function errorSheet() {
-  return `<div class="loadfail" role="alert">
-    <h3>농장 데이터를 불러오지 못했습니다</h3>
-    <p>잠시 후 다시 시도해 주세요.</p>
-    <button class="retry" type="button" data-retry>다시 시도</button>
+  return errCard("NETWORK_ERROR");
+}
+
+/* ---------- v2.0 친절한 에러 카드 ----------
+ * 영문 코드·개발자 문구 대신 상황 설명과 해결 버튼(CTA)을 보여 줍니다.
+ * 버튼 동작은 v2-preview.js가 [data-v2act] 위임으로 연결합니다(boot 이전에도 그려지므로). */
+const V2ERR = {
+  SEARCH_EMPTY: {
+    ico: "☕", act: "reset", act2: "farmreq",
+    ko: { t: "이 이름으로는 찾지 못했어요", d: "원두 봉투의 산지·농장 이름만 넣어 보세요. 예: 예가체프, 보케테, 케라모. 지금 고른 필터 때문에 빠졌을 수도 있습니다.", cta: "필터 초기화", cta2: "농장 추가 요청" },
+    en: { t: "We couldn’t find that name", d: "Try just the origin or farm name on the bag — for example Yirgacheffe, Boquete, Keramo. A filter may also be hiding it.", cta: "Clear filters", cta2: "Request a farm" },
+    ja: { t: "その名前では見つかりませんでした", d: "袋の産地・農園名だけを入れてみてください（例：イルガチェフェ、ボケテ、ケラモ）。フィルターで隠れている場合もあります。", cta: "フィルターを解除", cta2: "農園の追加を依頼" }
+  },
+  OCR_PARSE_FAILED: {
+    ico: "🔍", act: "ocr-again", act2: "manual",
+    ko: { t: "사진에서 글자를 찾지 못했어요", d: "라벨이 크게 보이게 다시 찍거나, 봉투 앞면의 산지·농장 이름이 화면에 꽉 차게 맞춰 보세요. 사진은 기기 밖으로 나가지 않습니다.", cta: "다른 사진으로 찾기", cta2: "검색창에서 직접 찾기" },
+    en: { t: "No readable text in that photo", d: "Take it again with the label filling the frame, or upload a shot where the origin or farm name is large. Photos never leave your device.", cta: "Try another photo", cta2: "Search by name" },
+    ja: { t: "写真から文字を読み取れませんでした", d: "ラベルを大きく写し直すか、袋の産地・農園名が画面いっぱいに来るように合わせてください。写真は端末の外に出ません。", cta: "別の写真で探す", cta2: "検索欄で直接探す" }
+  },
+  NETWORK_ERROR: {
+    ico: "☕", act: "retry",
+    ko: { t: "농장 데이터를 불러오지 못했어요", d: "네트워크가 잠깐 끊겼거나 서버가 응답하지 않았습니다. 잠시 뒤 다시 시도해 주세요.", cta: "다시 시도" },
+    en: { t: "We couldn’t load the farm data", d: "The network dropped or the server didn’t answer. Please try again in a moment.", cta: "Try again" },
+    ja: { t: "農園データを読み込めませんでした", d: "通信が途切れたか、サーバーが応答していません。しばらくしてからもう一度お試しください。", cta: "もう一度試す" }
+  },
+  CAMERA_PERMISSION: {
+    ico: "📷", act: "ocr-lib", act2: "manual",
+    ko: { t: "카메라를 쓸 수 없어요", d: "브라우저 설정에서 카메라 권한을 허용하거나, 이미 찍어 둔 사진을 보관함에서 골라 주세요.", cta: "사진 보관함에서 고르기", cta2: "검색창에서 직접 찾기" },
+    en: { t: "Camera isn’t available", d: "Allow camera access in your browser settings, or pick a photo you already took from your library.", cta: "Choose from library", cta2: "Search by name" },
+    ja: { t: "カメラを使えません", d: "ブラウザの設定でカメラを許可するか、撮っておいた写真をライブラリから選んでください。", cta: "ライブラリから選ぶ", cta2: "検索欄で直接探す" }
+  }
+};
+function errCard(code, opts) {
+  const e = V2ERR[code];
+  if (!e) return "";
+  const l = uiLang();
+  const x = e[l] || e.ko;
+  const act2 = e.act2 || "";
+  const btns =
+    `<button class="v2btn${e.act === "retry" ? " retry" : ""}" type="button" ${e.act === "retry" ? "data-retry" : `data-v2act="${e.act}"`}>${esc(x.cta)}</button>` +
+    (act2 ? `<button class="v2btn ghost" type="button" data-v2act="${act2}">${esc(x.cta2)}</button>` : "");
+  return `<div class="v2err${opts && opts.compact ? " compact" : ""}" role="status">
+    <span class="ic" aria-hidden="true">${e.ico}</span>
+    <h3>${esc(x.t)}</h3>
+    <p>${esc(x.d)}</p>
+    <div class="acts">${btns}</div>
   </div>`;
 }
 function renderSheet() {
@@ -2839,7 +2972,7 @@ function renderSheet() {
       ${ps.length ? `<div class="sec-h">산지 · 농장</div>
         ${ps.map(placeRow).join("")}
         <div class="sec-h">원두</div>` : ""}
-      ${r.length ? r.slice(0, 60).map(beanRow).join("") : `<p class="qr-note">${procFilterOn() ? esc(procFilterName()) + " 안에서는 찾지 못했습니다. 가공 칩의 '전체'를 누르면 전체 카탈로그에서 다시 찾습니다." : (ps.length ? "이 농장·산지에서 온 생두는 아직 카탈로그에 없습니다. 위 카드를 눌러 위치와 이야기를 보세요." : "이 이름의 생두는 카탈로그에 없습니다. 농장·산지 이름으로 다시 검색해 보세요.")}</p>`}
+      ${r.length ? r.slice(0, 60).map(beanRow).join("") : (ps.length ? `<p class="qr-note">이 농장·산지에서 온 생두는 아직 카탈로그에 없습니다. 위 카드를 눌러 위치와 이야기를 보세요.</p>` : errCard("SEARCH_EMPTY"))}
       ${r.length > 60 ? `<p class="qr-note">상위 60종만 표시합니다. 검색어를 좁혀 보세요.</p>` : ""}
     </div>`;
   } else if (procFilterOn()) {
@@ -2856,19 +2989,24 @@ function renderSheet() {
   appEl.classList.toggle("mode-browse", !detailMode);
   appEl.classList.toggle("has-sel", detailMode);
   // 문서 전체가 스크롤되는 화면이므로, 검색·필터·선택 뒤에는 결과(카드) 머리로 자연스럽게 내려 줍니다.
+  // v2.0: 헤더·필터 바가 sticky라서 그 높이만큼 비워 두고 맞춰야 카드 머리가 가려지지 않습니다.
   if (getComputedStyle(sheetEl).overflowY === "visible") {
     const want = REVEAL_NEXT;
     REVEAL_NEXT = null;
+    const stickyOffset = () => {
+      const h = $(".v2head"), b = $(".v2filter");
+      return (h ? h.offsetHeight : 0) + (b ? b.offsetHeight : 0) + 8;
+    };
     const alignSheetTop = () => {
       if (Date.now() < SKIP_ALIGN || !want) return false;
       const r = sheetEl.getBoundingClientRect();
-      window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 8), behavior: "smooth" });
+      window.scrollTo({ top: Math.max(0, window.scrollY + r.top - stickyOffset()), behavior: "smooth" });
       return true;
     };
     alignSheetTop();
     // 선택하면 첫 화면 지도가 줄어들어(.3s) 시트가 위로 밀리므로 한 번 더 맞춰 줍니다.
     if (want) {
-      setTimeout(() => { if (Date.now() >= SKIP_ALIGN) window.scrollTo({ top: Math.max(0, window.scrollY + sheetEl.getBoundingClientRect().top - 8), behavior: "auto" }); }, 420);
+      setTimeout(() => { if (Date.now() >= SKIP_ALIGN) window.scrollTo({ top: Math.max(0, window.scrollY + sheetEl.getBoundingClientRect().top - stickyOffset()), behavior: "auto" }); }, 420);
     }
   }
   bindSheet();
@@ -3015,6 +3153,7 @@ function goHome() {
   state.results = null;
   state.query = "";
   state.filter = "all";
+  state.kind = "all";
   state.proc = "all";
   state.procDetail = "";
   state._back = null;
@@ -4020,7 +4159,7 @@ function psMount() {
   }
   if (getComputedStyle(sheetEl).overflowY === "visible") {
     const r = sheetEl.getBoundingClientRect();
-    if (r.top < -4) window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 6), behavior: "auto" });
+    if (r.top < -4) window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 6 - (($(".v2head")?.offsetHeight || 0) + ($(".v2filter")?.offsetHeight || 0))), behavior: "auto" });
   } else {
     sheetEl.scrollTop = 0;
   }
@@ -4192,5 +4331,26 @@ boot();
 <script src="i18n-places.js?v=20261201b"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>
 <script src="i18n.js?v=20261205a"></script>
+
+<!-- v2.0 모바일 하단 탭바 — 기존 주요 메뉴(지도·내 커피 기록·카페 QR·농장 아카이브)를 그대로 연결 -->
+<nav class="v2tabbar" aria-label="주요 메뉴">
+  <a href="./" class="on" aria-current="page" data-v2tab="map">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+    <span>커피 지도</span>
+  </a>
+  <a href="log.html" data-v2tab="log">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/></svg>
+    <span>내 커피 기록</span>
+  </a>
+  <a href="qr.html" data-v2tab="qr">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.2v3.2H14zM18.2 18.2H21M14 20.2h2"/></svg>
+    <span>카페 QR</span>
+  </a>
+  <a href="farms.html" data-v2tab="farms">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V9l9-5 9 5v11"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/></svg>
+    <span>농장 아카이브</span>
+  </a>
+</nav>
+<script src="v2-preview.js?v=20261208b"></script>
 </body>
 </html>
