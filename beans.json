@@ -22,14 +22,14 @@
 },
 "coordSource": "Photon/OpenStreetMap (ODbL), 일부 주요 산지는 관리 중심지 좌표로 보정",
 "profileFill": {
-"elevation": 433,
+"elevation": 438,
 "harvest": 415,
 "terroir": 417,
 "varieties": 730,
 "processes": 729,
 "flavorProfile": 414,
 "trend": 408,
-"story": 687
+"story": 734
 },
 "profileFallback": 58,
 "process": {
@@ -4989,7 +4989,7 @@
 "EL PORVENIR"
 ],
 "producer": "Abdias Lasso Muñoz",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 2위(A)(90.02)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 압디아스 라쏘 무뇨스가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 2위(2A·2B, 90.02점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -5055,6 +5055,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"압디아스 라쏘 무뇨스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -5087,15 +5090,26 @@
 "alias": [
 "Altieri Specialty Coffee"
 ],
-"varieties": "게이샤",
-"processes": "내추럴·무산소 내추럴",
+"varieties": "게이샤 · 티피카 · 카투아이 · 카투라",
+"processes": "내추럴 · 무산소 내추럴 · 워시드",
 "refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://www.altiericoffee.com/"
+},
 {
 "t": "경매 기록",
 "u": "https://roasttocup.coffee/markets/auctions/best-of-panama-2025/"
 }
 ],
 "beanCount": 8,
+"story": "1973년 파나마로 이주한 이탈리아계 미국인 유진 알티에리가 2005년 보케테에 두 곳의 농장을 매입하면서 시작한 가족 농장입니다. 현재는 자녀들이 전문 팀과 함께 알토 리노와 키엘 일대의 피핌·미마 에스테이트 등을 운영하며 게이샤, 티피카, 카투아이, 카투라를 재배합니다. 2014년 이후 베스트 오브 파나마(BoP)에서 여러 차례 입상했고, 2025년 게이샤 내추럴 13위(92.38점)에 이어 2026년에도 사토리 랏으로 게이샤 내추럴 13위(92.63점), 니르바나 랏으로 게이샤 워시드 16위(92.75점)에 올랐습니다.",
+"producer": "알티에리 가문 (유진 알티에리 설립)",
+"founded": "2005년",
+"elevation": "1,300~1,800m (피핌·미마 에스테이트 등)",
+"producerHighlight": [
+"유진 알티에리"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7222,14 +7236,22 @@
 ],
 "producer": "Cafe Solis&Cordero S.A.",
 "varieties": "카투아이",
-"processes": "발효 · 내추럴",
+"processes": "캔디 내추럴 · 내추럴",
 "refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://sagazcoffee.com/finca-voo/"
+},
 {
 "t": "경매 기록",
 "u": "https://allianceforcoffeeexcellence.org/costa-rica-2024/"
 }
 ],
 "beanCount": 5,
+"story": "코스타리카 로스 산토스 권역 코페이 데 도타(Copey de Dota)에서 카페 솔리스 앤 코르데로(Cafe Solis&Cordero S.A.)가 운영하는 커피 농장입니다. 카투아이 품종을 중심으로 재배하며, 내추럴과 캔디 내추럴(Candy Natural) 방식으로 가공해 생산합니다. 2023년 코스타리카 컵 오브 엑설런스(CoE)에서 2위(91.00점)에 오른 데 이어, 2024년(91.19점)과 2025년(90.47점)에는 실험 가공 부문에서 2년 연속 1위를 차지했고 2026년에도 같은 부문 7위(89.39점)를 기록했습니다.",
+"producerHighlight": [
+"카페 솔리스 앤 코르데로(Cafe Solis&Cordero S.A.)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7812,7 +7834,7 @@
 "Niguse"
 ],
 "producer": "Niguse Jilo Dima",
-"story": "남부 에티오피아에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.41)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역에서 니구세 질로 디마가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.41점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -7836,15 +7858,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -7852,15 +7870,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -7868,15 +7882,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -7887,6 +7897,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"니구세 질로 디마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8351,7 +8364,7 @@
 "LAS BRISAS"
 ],
 "producer": "EDMUNDO ALVEAR TORO",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 11위(87.59)에 올랐습니다. 출품 랏의 품종은 핑크 버번, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 에드문도 알베아르 토로가 운영하는 커피 농장입니다. 핑크 버번 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 11위(87.59점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "핑크 버번",
 "processes": "워시드",
 "refs": [
@@ -8391,6 +8404,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에드문도 알베아르 토로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11145,8 +11161,8 @@
 "Betania"
 ],
 "producer": "Teresa de Jesus Ospina de Rodriguez",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 14위(87.82)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado, 가공은 허니입니다.",
-"varieties": "Bourbon Rosado",
+"story": "콜롬비아 우일라 지역에서 테레사 데 헤수스 오스피나 데 로드리게스가 운영하는 커피 농장입니다. 핑크 버번 품종을 허니 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 핑크 버번으로 14위(87.82점)에 올랐습니다. 경매에서는 하루 인터내셔널에 낙찰되었습니다.",
+"varieties": "핑크 버번",
 "processes": "허니",
 "refs": [
 {
@@ -11185,6 +11201,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"테레사 데 헤수스 오스피나 데 로드리게스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11218,7 +11237,7 @@
 "Buenos Aires"
 ],
 "producer": "Israel Hernandez",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 7위(89.50)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다.",
+"story": "콜롬비아 톨리마 지역에서 이스라엘 에르난데스가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 7위(89.50점)에 올랐습니다. 경매에서는 타카무라 커피(마루카이)에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "refs": [
@@ -11258,6 +11277,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"이스라엘 에르난데스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11761,6 +11783,8 @@
 "varieties": "게이샤",
 "processes": "워시드",
 "beanCount": 2,
+"story": "과테말라 프라이하네스 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -13592,6 +13616,14 @@
 ],
 "processes": "워시드",
 "beanCount": 2,
+"story": "케냐 키리냐가 주 기추구(Gichugu) 지역에 있는 구아마 팩토리(Guama Factory)로, 지역 소농들의 체리를 모아 워시드 방식으로 커피를 가공해 생산합니다.",
+"refs": [
+{
+"t": "농장 참고 자료",
+"u": "https://m.namusairo.com/article/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/13/5782/"
+}
+],
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14397,10 +14429,19 @@
 "alias": [
 "Romesas"
 ],
-"elevation": "1,600m",
+"elevation": "1,650m 이상",
 "varieties": "게이샤",
-"processes": "내추럴(ASD) · 워시드(모스토)",
+"processes": "ASD 내추럴 · 모스토 워시드 · 리버 플로우 · 무산소 발효",
 "beanCount": 2,
+"story": "파나마 보케테 하라미요(Jaramillo) 지역 해발 1,650m 이상 고지대에 자리한 스페셜티 커피 농장입니다. 수확 단계부터 당도(Brix) 측정과 손 선별을 거치며, 무산소 저온 건조(ASD)와 리버 플로우(River Flow), 모스토 워시드 등 다양한 가공 방식으로 게이샤를 생산합니다. 가공 이후에는 중력 선별기와 AI 광학 선별기를 활용해 결점두를 걸러낸 뒤 진공 포장해 출하합니다.",
+"producer": "아그로페쿠아리아 로메사스 (Agropecuaria Romesas)",
+"refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://romesascoffee.com/"
+}
+],
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14436,6 +14477,8 @@
 "varieties": "게이샤",
 "processes": "내추럴",
 "beanCount": 2,
+"story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14643,6 +14686,10 @@
 }
 ],
 "beanCount": 2,
+"story": "페루 북부 아마조나스와 카하마르카 산지에서 히틀러 탄탈리안 발키가 운영하는 커피 농장입니다. 게이샤와 빌라 사르치 품종을 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 페루 컵 오브 엑설런스(CoE)에서 내추럴 가공 빌라 사르치로 24위(87.25점)에 올랐고, 2024년 페루 컵 오브 엑설런스(CoE)에서 86.18점을 받아 내셔널 위너(National Winners)에 뽑혔습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"히틀러 탄탈리안 발키"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15500,6 +15547,8 @@
 "varieties": "카투라",
 "processes": "내추럴(디카페인)",
 "beanCount": 1,
+"story": "멕시코 남부 치아파스 지역에 자리한 커피 농장입니다. 카투라 품종을 재배하며, 내추럴 방식의 디카페인 커피를 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16472,7 +16521,7 @@
 "Belaineh"
 ],
 "producer": "Belaineh Beriso Yabato",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 15위(87.57)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 벨라이네 베리소 야바토가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 15위(87.57점)에 올랐습니다. 경매에서는 파디에 사사구리 로스터리에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -16508,6 +16557,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"벨라이네 베리소 야바토"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16598,7 +16650,7 @@
 "Birhanu Dido Awacho"
 ],
 "producer": "Birhanu Dido Awacho",
-"story": "게데오 게뎁에 있는 커피 농가입니다. CoE Ethiopia 2021에서 19위(88.06)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 게데오 게뎁 지역에서 비르하누 디도 아와초가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 19위(88.06점)에 올랐습니다. 경매에서는 타카무라 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -16638,6 +16690,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"비르하누 디도 아와초"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16708,7 +16763,7 @@
 "Samuel"
 ],
 "producer": "Samuel Zerihun Belachew",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 5위(90.08)에 올랐습니다. 출품 랏의 품종은 74158 · 74110, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "에티오피아 시다마 지역에서 사무엘 제리훈 벨라추가 운영하는 소농 농가입니다. 74158과 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 5위(90.08점)에 올랐고, 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 8위(89.00점)에 올랐습니다. 경매에서는 슬로프 로스터리와 사루타히코 커피에 낙찰되었습니다.",
 "varieties": "74158 · 74110",
 "processes": "내추럴",
 "refs": [
@@ -16775,6 +16830,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"사무엘 제리훈 벨라추"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16901,7 +16959,7 @@
 "Abebe"
 ],
 "producer": "Abebe Hewiso Wicho",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 9위(89.36)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아베베 헤위소 위초가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 9위(89.36점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -16941,6 +16999,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아베베 헤위소 위초"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17174,7 +17235,7 @@
 "Tadesse"
 ],
 "producer": "Tadesse Teko Teero",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 25위(87.86)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 타데세 테코 테로가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 25위(87.86점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -17214,6 +17275,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타데세 테코 테로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18513,9 +18577,9 @@
 "La Esperanza"
 ],
 "producer": "Gildardo Arias Mamian",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 23위(87.11)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 아나이로빅 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 힐다르도 아리아스 마미안이 운영하는 커피 농장입니다. 버번 품종을 무산소 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 내추럴 가공 버번으로 23위(87.11점)에 올랐습니다. 경매에서는 KVN 임포트 익스포트에 낙찰되었습니다.",
 "varieties": "버번",
-"processes": "아나이로빅 내추럴",
+"processes": "무산소 내추럴",
 "refs": [
 {
 "t": "대회 결과",
@@ -18553,6 +18617,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"힐다르도 아리아스 마미안"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18708,7 +18775,7 @@
 "Buena Vista"
 ],
 "producer": "Gilberto Galindez Galindo",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 11위(88.17)에 올랐습니다. 출품 랏의 품종은 타비 · 게이샤, 가공은 워시드 · 허니입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 우일라 지역에서 힐베르토 갈린데스 갈린도가 운영하는 커피 농장입니다. 타비와 게이샤 품종을 재배하며 워시드와 허니 방식으로 커피를 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 타비로 22위(87.14점)에 올랐고, 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 11위(88.17점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "타비 · 게이샤",
 "processes": "워시드 · 허니",
 "refs": [
@@ -18775,6 +18842,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"힐베르토 갈린데스 갈린도"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18808,7 +18878,7 @@
 "San Pedro"
 ],
 "producer": "Milton Monroy",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 17위(87.89)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 밀톤 몬로이가 운영하는 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 게이샤로 17위(87.89점)에 올랐고, 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 내추럴 가공 게이샤를 출품했습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "내추럴",
 "refs": [
@@ -18875,6 +18945,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"밀톤 몬로이"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18944,7 +19017,7 @@
 "EL GUAYABO"
 ],
 "producer": "JOSE DUBER BURBANO MUÑOZ",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 8위(88.35)에 올랐습니다. 출품 랏의 품종은 핑크 버번 · 버번, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 우일라 지역에서 호세 두베르 부르바노 무뇨스가 운영하는 커피 농장입니다. 핑크 버번과 버번 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 8위(88.35점)에 올랐고, 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 버번으로 16위(88.00점)에 올랐습니다. 경매에서는 와타루(Wataru)와 미커피에 낙찰되었습니다.",
 "varieties": "핑크 버번 · 버번",
 "processes": "워시드",
 "refs": [
@@ -19011,6 +19084,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"호세 두베르 부르바노 무뇨스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19097,7 +19173,7 @@
 "El Refugio"
 ],
 "producer": "Carmen Alica Ruiz",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 26위(87.22)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 카르멘 알리시아 루이스가 운영하는 커피 농장입니다. 버번 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 버번으로 26위(87.22점)에 올랐습니다. 경매에서는 커피필(BPC)에 낙찰되었습니다.",
 "varieties": "버번",
 "processes": "워시드",
 "refs": [
@@ -19137,6 +19213,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"카르멘 알리시아 루이스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19170,8 +19249,8 @@
 "El Bosque"
 ],
 "producer": "Linarco Rodriguez Ospina",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 13위(87.86)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado · 핑크 버번, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
-"varieties": "Bourbon Rosado · 핑크 버번",
+"story": "콜롬비아 우일라 지역에서 리나르코 로드리게스 오스피나가 운영하는 커피 농장입니다. 핑크 버번 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 13위(87.86점)에 올랐고, 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 18위(87.13점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"varieties": "핑크 버번",
 "processes": "워시드",
 "refs": [
 {
@@ -19255,6 +19334,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"리나르코 로드리게스 오스피나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19622,8 +19704,19 @@
 ],
 "elevation": "1,870~2,350m",
 "varieties": "게이샤",
-"processes": "내추럴",
+"processes": "내추럴 · 허니 · 워시드",
 "beanCount": 1,
+"story": "파나마 보케테 볼칸시토 해발 1,870~2,350m 고지대에서 그라시아노 크루스가 운영하는 커피 농장입니다. 전체 부지의 3분의 2 이상이 원시림으로 보존된 운무림 지대에 자리하며, 물을 쓰지 않는 친환경 허니와 내추럴 가공의 선구적 농장으로 알려져 있습니다. 2025년 베스트 오브 파나마(BoP)에서 밤부 게이샤 내추럴로 6위(93.88점)에 올랐고, 2026년에는 미라도르 랏으로 게이샤 워시드 9위(94.00점)를 기록했습니다.",
+"producer": "그라시아노 크루스 (Graciano Cruz)",
+"refs": [
+{
+"t": "농장 참고 자료",
+"u": "https://unionroasted.com/blogs/our-farmer-partners/los-lajones-panama"
+}
+],
+"producerHighlight": [
+"그라시아노 크루스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19659,8 +19752,18 @@
 "producer": "헌터 테드먼",
 "elevation": "1,700~1,780m",
 "varieties": "게이샤 · 치로소",
-"processes": "무산소 내추럴",
+"processes": "무산소 내추럴 · 내추럴 · 워시드",
 "beanCount": 1,
+"story": "파나마 보케테 알토 키엘 해발 1,700~1,780m 지대에서 파나마 스페셜티커피협회(SCAP) 회장 헌터 테드먼이 운영하는 커피 농장입니다. 열대우림 생태계를 보존하는 방식으로 게이샤와 치로소 품종을 재배하며 무산소 내추럴, 내추럴, 워시드 방식으로 커피를 생산합니다. 2024년 베스트 오브 파나마(BoP) 버라이어티 부문에서 치로소 내추럴(92.38점)로 1위에 오른 데 이어 게이샤 워시드 10위(91.88점)를 기록했고, 2025년에도 치로소 내추럴(92.63점)로 버라이어티 부문 2위에 올랐습니다.",
+"refs": [
+{
+"t": "농장 참고 자료",
+"u": "https://archerscoffee.com/collections/panama-black-moon-2026"
+}
+],
+"producerHighlight": [
+"헌터 테드먼"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20187,6 +20290,10 @@
 }
 ],
 "beanCount": 0,
+"story": "과테말라 우에우에테낭고 쿠일코 지역에서 아르세니오 카스티요 비야토로가 운영하는 커피 농장입니다. 옐로 버번, 카투아이 아마리요, 카투라 품종을 워시드 방식으로 가공해 생산합니다. 2025년 과테말라 컵 오브 엑설런스(CoE) 원 오브 어 카인드 부문에서 워시드 가공 옐로 버번·카투아이 아마리요로 3위(89.06점)에 올랐고, 2026년 과테말라 컵 오브 엑설런스(CoE) 원 오브 어 카인드 부문에서 워시드 가공 옐로 버번·카투라로 6위(87.11점)에 올랐습니다. 경매에서는 와타루에 낙찰되었습니다.",
+"producerHighlight": [
+"아르세니오 카스티요 비야토로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20229,6 +20336,10 @@
 }
 ],
 "beanCount": 0,
+"story": "과테말라 우에우에테낭고 지역에서 앙헬 알레한드로 모랄레스 데 라 페냐가 운영하는 커피 농장입니다. 게이샤 품종을 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 과테말라 컵 오브 엑설런스(CoE) 익조틱 내추럴·허니 부문에서 내추럴 가공 게이샤로 3위(89.80점)에 올랐고, 2025년 과테말라 컵 오브 엑설런스(CoE) 익조틱 워시드 부문에서 워시드 가공 게이샤로 1위(1B, 91.15점)에 올랐습니다. 이어 2026년 과테말라 컵 오브 엑설런스(CoE) 익조틱 워시드 부문에서 워시드 가공 게이샤로 10위(87.46점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"앙헬 알레한드로 모랄레스 데 라 페냐"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20451,8 +20562,8 @@
 "Las Macadamias"
 ],
 "producer": "Las Macadamias, Sociedad Anonima",
-"varieties": "게이샤",
-"processes": "워시드",
+"varieties": "게이샤 · 파카마라",
+"processes": "워시드 · 내추럴",
 "refs": [
 {
 "t": "경매 기록",
@@ -20460,6 +20571,10 @@
 }
 ],
 "beanCount": 0,
+"story": "과테말라 우에우에테낭고 지역에서 라스 마카다미아스(Las Macadamias S.A.)가 운영하는 커피 농장입니다. 게이샤와 파카마라 품종을 재배하며 워시드와 내추럴 방식으로 커피를 가공해 생산합니다. 2024년 과테말라 컵 오브 엑설런스(CoE) 익조틱 워시드 부문에서 워시드 가공 파카마라로 2위(90.56점)에 올랐고, 2025년 과테말라 컵 오브 엑설런스(CoE) 익조틱 내추럴·허니 부문에서 내추럴 가공 게이샤로 공동 1위(1A·1B, 91.04점)에 올랐습니다. 이어 2026년 과테말라 컵 오브 엑설런스(CoE) 익조틱 워시드 부문에서 워시드 가공 게이샤로 공동 1위(1A·1B·1C, 90.77점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"라스 마카다미아스(Las Macadamias S.A.)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21348,6 +21463,10 @@
 }
 ],
 "beanCount": 0,
+"story": "과테말라 우에우에테낭고 지역에서 에르윈 움베르토 아르구에타 에레라가 운영하는 커피 농장입니다. 버번, 카투라, 마라고지페, 파카마라 품종을 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 과테말라 컵 오브 엑설런스(CoE) 원 오브 어 카인드 부문에서 내추럴 가공 버번·카투라로 2위(89.28점)에 올랐고, 2026년 과테말라 컵 오브 엑설런스(CoE) 익조틱 워시드 부문에서 워시드 가공 마라고지페·파카마라로 7위(87.79점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"에르윈 움베르토 아르구에타 에레라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21574,6 +21693,10 @@
 }
 ],
 "beanCount": 0,
+"story": "니카라과 누에바 세고비아 디필토 지역에서 인베르시오네스 바야다레스 아세베도(Inversiones Valladarez Acevedo S.A.)가 운영하는 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 니카라과 컵 오브 엑설런스(CoE)에서 내추럴 가공 게이샤로 1위(1B, 91.10점)에 올랐고, 2026년 니카라과 컵 오브 엑설런스(CoE) 허니·내추럴 부문에서 내추럴 가공 게이샤로 1위(1B, 92.00점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"인베르시오네스 바야다레스 아세베도(Inversiones Valladarez Acevedo S.A.)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21616,6 +21739,10 @@
 }
 ],
 "beanCount": 0,
+"story": "니카라과 누에바 세고비아 모손테 지역에서 레이만 아론 블란디노 로메로가 운영하는 커피 농장입니다. 핑크 버번 품종을 내추럴 방식으로 가공해 생산합니다. 2025년 니카라과 컵 오브 엑설런스(CoE) 허니·내추럴 부문에서 내추럴 가공 핑크 버번으로 10위(88.00점)에 올랐고, 2026년 니카라과 컵 오브 엑설런스(CoE) 허니·내추럴 부문에서 내추럴 가공 핑크 버번으로 16위(87.28점)에 올랐습니다. 경매에서는 칼디 커피 팜과 와타루에 낙찰되었습니다.",
+"producerHighlight": [
+"레이만 아론 블란디노 로메로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21916,6 +22043,10 @@
 }
 ],
 "beanCount": 0,
+"story": "니카라과 누에바 세고비아 지역에서 루이스 호아킨 로보 구티에레스가 운영하는 커피 농장입니다. 마라카투라 품종을 워시드 방식으로 가공해 생산합니다. 2024년 니카라과 컵 오브 엑설런스(CoE)에서 워시드 가공 마라카투라로 17위(87.80점)에 올랐고, 2025년 니카라과 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 마라카투라로 15위(87.05점)에 올랐습니다. 경매에서는 와타루와 보일라 커피에 낙찰되었습니다.",
+"producerHighlight": [
+"루이스 호아킨 로보 구티에레스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22159,6 +22290,10 @@
 }
 ],
 "beanCount": 0,
+"story": "니카라과 누에바 세고비아 산 페르난도 지역에서 마르타 마르가리타 마린 로드리게스가 운영하는 커피 농장입니다. 마라고지페, 파카마라, 파카마라 아마리요 품종을 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 니카라과 컵 오브 엑설런스(CoE)에서 워시드 가공 파카마라로 6위(89.35점)에 올랐고, 2024년 니카라과 컵 오브 엑설런스(CoE)에서 워시드 가공 마라고지페로 18위(87.75점)에 올랐습니다. 이후 2025년 니카라과 컵 오브 엑설런스(CoE) 허니·내추럴 부문에서 내추럴 가공 파카마라로 2위(90.59점)에 올랐으며, 2026년 니카라과 컵 오브 엑설런스(CoE) 허니·내추럴 부문에서 내추럴 가공 파카마라 아마리요로 12위(87.72점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"마르타 마르가리타 마린 로드리게스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22254,6 +22389,10 @@
 }
 ],
 "beanCount": 0,
+"story": "니카라과 히노테가 지역에서 야디라 메디나 데 모르간이 운영하는 커피 농장입니다. 파카마라 품종을 워시드 방식으로 가공해 생산합니다. 2024년 니카라과 컵 오브 엑설런스(CoE)에서 워시드 가공 파카마라로 25위(87.45점)에 올랐고, 2025년 니카라과 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 파카마라로 8위(87.59점)에 올랐습니다. 경매에서는 마루카이, 슈러브 커피 등 해외 로스터리에 낙찰되었습니다.",
+"producerHighlight": [
+"야디라 메디나 데 모르간"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22449,8 +22588,16 @@
 ],
 "elevation": "1,400m",
 "varieties": "게이샤",
-"processes": "콜드룸 내추럴",
+"processes": "콜드룸 내추럴 · 워시드",
 "beanCount": 0,
+"story": "대만 자이현 아리산 해발 1,400m 고지대에 자리한 커피 농장(璟隆咖啡莊園)입니다. 게이샤 품종을 재배하며, 저온 건조실을 활용한 콜드룸 내추럴과 워시드 방식으로 커피를 가공해 생산합니다.",
+"refs": [
+{
+"t": "농장 참고 자료",
+"u": "https://beannbeancoffee.com/products/taiwan-alishan-jing-long-gesha-washed"
+}
+],
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23430,6 +23577,10 @@
 }
 ],
 "beanCount": 0,
+"story": "멕시코 베라크루즈 지역에서 마리아 델 로사리오 이라이스 발디비아 오르티스가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2026년 멕시코 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 1위(1A, 91.22점)에 올랐고, 2026년 멕시코 컵 오브 엑설런스(CoE) 실험 가공 부문에서 게이샤로 2위(90.22점)에 올랐습니다. 경매에서는 스노우빈스, 이콤 재팬 등 해외 로스터리에 낙찰되었습니다.",
+"producerHighlight": [
+"마리아 델 로사리오 이라이스 발디비아 오르티스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23599,11 +23750,20 @@
 "processes": "내추럴 · 워시드",
 "refs": [
 {
+"t": "농장 참고 자료",
+"u": "https://onyxcoffeelab.com/products/mexico-finca-santa-cruz-gesha"
+},
+{
 "t": "경매 기록",
 "u": "https://allianceforcoffeeexcellence.org/mexico-2025/"
 }
 ],
 "beanCount": 0,
+"story": "멕시코 치아파스 엘 트리운포 생물권보전지역 인근 해발 1,650m 산지에서 3대째 생산자인 크루스 호세 '페페' 아르게요가 운영하는 가족 농장입니다. 게이샤 품종을 중심으로 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 멕시코 컵 오브 엑설런스(CoE) 허니·내추럴 부문 2위(90.53점)에 이어 2025년 같은 부문 공동 1위(90.83점)를 차지했고, 2026년에도 실험 가공 부문 공동 1위(91.33점)와 워시드 부문 7위(88.08점)에 오르며 꾸준히 정상을 지키고 있습니다.",
+"elevation": "1,650m",
+"producerHighlight": [
+"크루스 호세 '페페' 아르게요"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23646,6 +23806,10 @@
 }
 ],
 "beanCount": 0,
+"story": "멕시코 베라크루즈 지역에서 구스타보 아돌포 타피아 바스케스가 운영하는 커피 농장입니다. 아나카페 14와 마르셀레사 품종을 워시드 방식으로 가공해 생산합니다. 2025년 멕시코 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 아나카페 14·마르셀레사로 4위(88.11점)에 올랐고, 2026년 멕시코 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 아나카페 14로 8위(88.00점)에 올랐습니다. 경매에서는 호누 카토 커피, 마루미 커피 등 해외 로스터리에 낙찰되었습니다.",
+"producerHighlight": [
+"구스타보 아돌포 타피아 바스케스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23679,8 +23843,10 @@
 "Finca Pocitos"
 ],
 "varieties": "게이샤",
-"processes": "워시드",
+"processes": "워시드 · 내추럴",
 "beanCount": 0,
+"story": "멕시코 베라크루즈 테소나파(포시토스) 지역에 자리한 커피 농장입니다. 게이샤 품종을 재배하며 워시드와 내추럴 방식으로 커피를 가공해 생산합니다. 2024년 멕시코 컵 오브 엑설런스(CoE) 실험 가공 부문에서 내추럴 가공 게이샤로 1위(1A, 90.66점)에 올랐고, 2026년 멕시코 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 게이샤로 2위(90.67점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25394,13 +25560,13 @@
 "lat": 5.6399,
 "lon": 38.2394,
 "precision": "village",
-"evidence": "서서구지 하라 웨라보 워레다 중심",
+"evidence": "서구지 하라 웨라보 워레다 중심",
 "source": "https://allianceforcoffeeexcellence.org/ethiopia-2021/",
 "alias": [
 "Gano Adula Sutiya"
 ],
 "producer": "Gano Adula Sutiya",
-"story": "서서구지 하라 웨라보에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (87.32)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 하라 웨라보 지역에서 가노 아둘라 수티야가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 87.32점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -25430,6 +25596,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"가노 아둘라 수티야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25464,8 +25633,8 @@
 "Gare Ware Jilo"
 ],
 "producer": "Gare Ware Jilo",
-"story": "서구지 하라 웨라보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 5위(89.43)에 올랐습니다. 출품 랏의 품종은 쿠르메, 가공은 내추럴입니다.",
-"varieties": "쿠르메",
+"story": "에티오피아 서구지 하라 웨라보 지역에서 가레 와레 질로가 운영하는 소농 농가입니다. 쿠루메 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 쿠루메로 5위(89.43점)에 올랐습니다. 경매에서는 오닉스 커피 랩에 낙찰되었습니다.",
+"varieties": "쿠루메",
 "processes": "내추럴",
 "refs": [
 {
@@ -25504,6 +25673,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"가레 와레 질로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25538,7 +25710,7 @@
 "Genale Gamada"
 ],
 "producer": "Genale Gameda Mude",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 19위(88.11)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 게날레 가메다 무데가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 19위(88.11점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -25578,6 +25750,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"게날레 가메다 무데"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25612,7 +25787,7 @@
 "Geno"
 ],
 "producer": "Geno Adula Sutiya",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 30위(87.17)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 게노 아둘라 수티야가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 30위(87.17점)에 올랐습니다. 경매에서는 호누 카토 커피에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -25652,6 +25827,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"게노 아둘라 수티야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25686,7 +25864,7 @@
 "Gemeda"
 ],
 "producer": "Gemeda Kumi Qannoo",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 27위(87.75)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 게메다 쿠미 카노가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 27위(87.75점)에 올랐습니다. 경매에서는 와타루(보일라 커피)에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -25726,6 +25904,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"게메다 쿠미 카노"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25760,8 +25941,8 @@
 "Gemeda Elias Dube"
 ],
 "producer": "Gemeda Elias Dube",
-"story": "서구지 샤키소에 있는 커피 농가입니다. CoE Ethiopia 2020에서 19위(87.79)에 올랐습니다. 출품 랏의 품종은 쿠르메, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
-"varieties": "쿠르메",
+"story": "에티오피아 서구지 샤키소 지역에서 게메다 엘리아스 두베가 운영하는 소농 농가입니다. 쿠루메 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 쿠루메로 19위(87.79점)에 올랐고, 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 쿠루메로 24위(87.43점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
+"varieties": "쿠루메",
 "processes": "내추럴",
 "refs": [
 {
@@ -25823,6 +26004,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"게메다 엘리아스 두베"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25985,7 +26169,7 @@
 "Girma"
 ],
 "producer": "Girma Bekele Degoma",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (85.75)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 기르마 베켈레 데고마가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 85.75점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -26015,6 +26199,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"기르마 베켈레 데고마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26103,7 +26290,7 @@
 "Nareware Chemba"
 ],
 "producer": "Nareware Chemba",
-"story": "시다모 보나에 있는 커피 농가입니다. CoE Ethiopia 2020에서 11위(88.75)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 보나 지역에서 나레와레 쳄바가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 11위(88.75점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -26143,6 +26330,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"나레와레 쳄바"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26177,7 +26367,7 @@
 "Nareware Chemba"
 ],
 "producer": "Nare Ware Chimba",
-"story": "보나 주리아 보나 주리아에 있는 커피 농가입니다. CoE Ethiopia 2021에서 4위(90.20)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 보나 주리아 지역에서 나레 와레 침바가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 4위(90.20점)에 올랐습니다. 경매에서는 글로벌 빈 홀딩에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -26217,6 +26407,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"나레 와레 침바"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26288,7 +26481,7 @@
 "Negussie"
 ],
 "producer": "Negusu kayemo Woraso",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.91)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 네구수 카예모 워라소가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.91점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -26312,15 +26505,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -26328,15 +26517,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -26344,15 +26529,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -26363,6 +26544,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"네구수 카예모 워라소"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26571,7 +26755,7 @@
 "Nigussie Nare Ataro"
 ],
 "producer": "Nigussie Nare Ataro",
-"story": "벤사 벤사에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (86.88)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 벤사 지역에서 니구시에 나레 아타로가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 86.88점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -26601,6 +26785,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"니구시에 나레 아타로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26635,7 +26822,7 @@
 "Nigussie Nare Ataro"
 ],
 "producer": "Nare Ware Chinba",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 10위(88.78)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 나레 와레 친바(Nare Ware Chinba) 명의로 출품된 니구시에 나레 아타로 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 10위(88.78점)에 올랐습니다. 경매에서는 링킹 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -26675,6 +26862,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"나레 와레 친바(Nare Ware Chinba)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26745,7 +26935,7 @@
 "Dawencho G/H/D Bunna Amrach"
 ],
 "producer": "Dawencho G/H/D Bunna Amrach",
-"story": "아르베고나 아르베고나에 있는 커피 농가입니다. CoE Ethiopia 2021에서 2위(A)(90.50)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "에티오피아 시다마 아르베고나 지역에서 다웬초 분나 암라크(Dawencho G/H/D Bunna Amrach)가 운영하는 커피 생산자 그룹입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 공동 2위(2A·2B, 90.50점)에 올랐습니다. 경매에서는 오르시르 커피와 글로벌 빈 홀딩에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "awards": [
@@ -26811,6 +27001,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"다웬초 분나 암라크(Dawencho G/H/D Bunna Amrach)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26845,7 +27038,7 @@
 "Desalegn"
 ],
 "producer": "Desalegn Abebe Adela",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 21위(88.06)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 데살레그 아베베 아델라가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 21위(88.06점)에 올랐습니다. 경매에서는 브륄르리 뒤 케에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -26885,6 +27078,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"데살레그 아베베 아델라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26919,7 +27115,7 @@
 "Dush"
 ],
 "producer": "Dush Lemiso Uke",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 14위(88.33)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 두시 레미소 우케가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 14위(88.33점)에 올랐습니다. 경매에서는 케파 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -26959,6 +27155,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"두시 레미소 우케"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26993,7 +27192,7 @@
 "Layo Hibret Sera Mahber"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 라요 히브레트 세라 마흐베르 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -27023,6 +27222,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27057,7 +27257,7 @@
 "Legese"
 ],
 "producer": "Legese Botosa Dikale",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 1위(A)(90.69)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다. 이 대회들에 모두 4개 랏을 올렸습니다.",
+"story": "에티오피아 시다마 지역에서 레게세 보토사 디칼레가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 공동 1위(1A·1B, 90.69점)에 올랐고, 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 15위(88.31점)에 올랐습니다. 이어 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 23위(87.24점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "awards": [
@@ -27173,6 +27373,9 @@
 }
 ],
 "auctionCount": 4,
+"producerHighlight": [
+"레게세 보토사 디칼레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27207,7 +27410,7 @@
 "Leikun"
 ],
 "producer": "Leikun Zegeye Dagnachew",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 20위(87.46)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 레이쿤 제게예 다그나추가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 20위(87.46점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -27243,6 +27446,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"레이쿤 제게예 다그나추"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27277,7 +27483,7 @@
 "Robe Iticha Gurumu"
 ],
 "producer": "Robe Iticha Gurumu",
-"story": "동웰레가 리무에 있는 커피 농가입니다. CoE Ethiopia 2021에서 11위(88.40)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 동웰레가 리무 지역에서 로베 이티차 구루무가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 11위(88.40점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -27317,6 +27523,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"로베 이티차 구루무"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27675,7 +27884,7 @@
 "Mairegnesh"
 ],
 "producer": "Mairegnesh kebede Kawise",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.26)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 마이레그네시 케베데 카위세가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.26점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -27699,15 +27908,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -27715,15 +27920,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -27731,15 +27932,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -27750,6 +27947,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"마이레그네시 케베데 카위세"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27784,7 +27984,7 @@
 "Mate Matewos Lemisso"
 ],
 "producer": "Mate Matewos Lemisso",
-"story": "부라 부라에 있는 커피 농가입니다. CoE Ethiopia 2021에서 29위(87.44)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 부라 지역에서 마테 마테워스 레미소가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 29위(87.44점)에 올랐습니다. 경매에서는 아리야드 로스터에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -27824,6 +28024,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"마테 마테워스 레미소"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27953,7 +28156,7 @@
 "alias": [
 "Meswat Shimeles Abera"
 ],
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.59)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 메스와트 시멜레스 아베라가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.59점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -27977,15 +28180,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -27993,15 +28192,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -28009,15 +28204,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -28028,6 +28219,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"메스와트 시멜레스 아베라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28062,7 +28256,7 @@
 "Mekuria"
 ],
 "producer": "Mekuria Wako Bare",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.75)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 메쿠리아 와코 바레가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.75점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -28092,6 +28286,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"메쿠리아 와코 바레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28126,7 +28323,7 @@
 "Mengestu Demese Beraso"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 멩게스투 데메세 베라소 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -28156,6 +28353,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28190,7 +28388,7 @@
 "Mustefa"
 ],
 "producer": "Mustefa Kediro Gabechu",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2024에서 10위(88.72)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 무스테파 케디로 가베추가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 10위(88.72점)에 올랐습니다. 경매에서는 호누 카토 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -28226,6 +28424,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"무스테파 케디로 가베추"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28260,7 +28461,7 @@
 "Mulugeta Tsege Beraso"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 물루게타 체게 베라소 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -28290,6 +28491,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28324,7 +28526,7 @@
 "Muluneh"
 ],
 "producer": "Muluneh Tute Galcho",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 8위(89.56)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 물루네 투테 갈초가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 8위(89.56점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -28388,6 +28590,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"물루네 투테 갈초"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28422,7 +28627,7 @@
 "Mitiku Kawiso"
 ],
 "producer": "Mitiku Kawiso Nuna",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 6위(89.33)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 미티쿠 카위소 누나가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 6위(89.33점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -28458,6 +28663,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"미티쿠 카위소 누나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28492,7 +28700,7 @@
 "Bayene"
 ],
 "producer": "Bayene Tadesse Yunka",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 19위(87.48)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 바예네 타데세 윤카가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 19위(87.48점)에 올랐습니다. 경매에서는 풀 스위트 커피에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -28528,6 +28736,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"바예네 타데세 윤카"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28634,7 +28845,7 @@
 "Bekele Butusha"
 ],
 "producer": "Bekele Yutute Gosoma",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 4위(89.61)에 올랐습니다. 출품 랏의 품종은 74158 · 74110, 가공은 내추럴입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
+"story": "에티오피아 시다마 지역에서 베켈레 유투테 고소마가 운영하는 소농 농가입니다. 74158과 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 4위(89.61점)에 올랐고, 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 5위(89.41점)에 올랐습니다. 이어 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.65점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158 · 74110",
 "processes": "내추럴",
 "refs": [
@@ -28704,15 +28915,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -28720,15 +28927,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -28736,15 +28939,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -28755,6 +28954,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"베켈레 유투테 고소마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28789,7 +28991,7 @@
 "Bekele Ado Tero"
 ],
 "producer": "Bekele Ado Tero",
-"story": "게데오 게뎁에 있는 커피 농가입니다. CoE Ethiopia 2020에서 17위(87.86)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 게데오 게뎁 지역에서 베켈레 아도 테로가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 17위(87.86점)에 올랐습니다. 경매에서는 교쿠토 파디에와 아랍 커피에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -28829,6 +29031,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"베켈레 아도 테로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29011,7 +29216,7 @@
 "Burtekan"
 ],
 "producer": "Burtekan Zewde Checo",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.98)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 부르테칸 제우데 체코가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.98점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -29035,15 +29240,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29051,15 +29252,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29067,15 +29264,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29086,6 +29279,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"부르테칸 제우데 체코"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29120,7 +29316,7 @@
 "Burtukan"
 ],
 "producer": "Burtukan Mersha Lemma",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.69)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 부르투칸 메르샤 렘마가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.69점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -29150,6 +29346,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"부르투칸 메르샤 렘마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29381,7 +29580,7 @@
 "Bukku Abele"
 ],
 "producer": "Kebede Genalle Arrare",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 22위(88.03)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "에티오피아 오로미아 지역에서 케베데 게날레 아라레가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 22위(88.03점)에 올랐고, 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.97점을 받아 내셔널 위너(National Winners)에 뽑혔습니다. 경매에서는 풀 스위트 커피에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -29438,6 +29637,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"케베데 게날레 아라레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29472,7 +29674,7 @@
 "Butu Gelcha"
 ],
 "producer": "Butu Galcha Bora",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 16위(88.22)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 부투 갈차 보라가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 16위(88.22점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -29512,6 +29714,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"부투 갈차 보라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29619,7 +29824,7 @@
 "Biruk"
 ],
 "producer": "Biruk Girma Wondimu",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.33)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 비루크 기르마 원디무가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.33점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -29643,15 +29848,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29659,15 +29860,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29675,15 +29872,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -29694,6 +29887,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"비루크 기르마 원디무"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29728,7 +29924,7 @@
 "Birhanu Teklu"
 ],
 "producer": "Birhanu Tekelu Meribo",
-"story": "서아르시 코코사에 있는 커피 농가입니다. CoE Ethiopia 2020에서 4위(89.86)에 올랐습니다. 출품 랏의 품종은 티피카 · 74158, 가공은 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "에티오피아 웨스트 아르시 코코사 지역에서 비르하누 테클루 메리보가 운영하는 소농 농가입니다. 티피카와 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 4위(89.86점)에 올랐고, 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 21위(87.85점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "티피카 · 74158",
 "processes": "내추럴",
 "refs": [
@@ -29795,6 +29991,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"비르하누 테클루 메리보"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29865,7 +30064,7 @@
 "Semira Negash Kedir"
 ],
 "producer": "Semira Negash Kedir",
-"story": "게데오 예가체프에 있는 커피 농가입니다. CoE Ethiopia 2021에서 23위(87.59)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 게데오 예가체프 지역에서 세미라 네가시 케디르가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 23위(87.59점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -29905,6 +30104,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"세미라 네가시 케디르"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29939,7 +30141,7 @@
 "Sebeto"
 ],
 "producer": "Senbeto Dingeto wico",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 11위(87.67)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 센베토 딩게토 위코가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 11위(87.67점)에 올랐습니다. 경매에서는 부나(Bunah)에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -29975,6 +30177,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"센베토 딩게토 위코"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30009,7 +30214,7 @@
 "Sentayehu"
 ],
 "producer": "Sentayehu Mesele Yirgu",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 20위(88.11)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 센타예후 메셀레 이르구가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 20위(88.11점)에 올랐습니다. 경매에서는 난징 에코 팜 트레이딩에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -30049,6 +30254,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"센타예후 메셀레 이르구"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30083,7 +30291,7 @@
 "Seli Gelgelu Bare"
 ],
 "producer": "Seli Gelgelu Bare",
-"story": "게데오 게뎁에 있는 커피 농가입니다. CoE Ethiopia 2020에서 27위(87.07)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 게데오 게뎁 지역에서 셀리 겔겔루 바레가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 27위(87.07점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -30123,6 +30331,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"셀리 겔겔루 바레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30221,7 +30432,7 @@
 "Shimelis Obise Mamo"
 ],
 "producer": "Shimelis Obise Mamo",
-"story": "구지 켈차에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (86.88)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 구지 켈차 지역에서 시멜리스 오비세 마모가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 86.88점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -30251,6 +30462,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"시멜리스 오비세 마모"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30349,8 +30563,8 @@
 "Shiferaw Kursu"
 ],
 "producer": "Sheferaw Kurse Roba",
-"story": "게데오 예가체프에 있는 커피 농가입니다. CoE Ethiopia 2020에서 13위(88.57)에 올랐습니다. 출품 랏의 품종은 쿠르메, 가공은 내추럴입니다.",
-"varieties": "쿠르메",
+"story": "에티오피아 게데오 예가체프 지역에서 시페라우 쿠르세 로바가 운영하는 소농 농가입니다. 쿠루메 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 쿠루메로 13위(88.57점)에 올랐습니다. 경매에서는 빅블랙박스에 낙찰되었습니다.",
+"varieties": "쿠루메",
 "processes": "내추럴",
 "refs": [
 {
@@ -30389,6 +30603,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"시페라우 쿠르세 로바"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30423,7 +30640,7 @@
 "Sintayehu Mesele"
 ],
 "producer": "Sintayehu Mesele Yirgu",
-"story": "부라 부라에 있는 커피 농가입니다. CoE Ethiopia 2021에서 7위(88.76)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 부라 지역에서 신타예후 메셀레 이르구가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 7위(88.76점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -30505,6 +30722,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"신타예후 메셀레 이르구"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30539,7 +30759,7 @@
 "Sintayehu Mesele"
 ],
 "producer": "Sintayehu Mesele Yiregu",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 7위(89.02)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 신타예후 메셀레 이르구가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 7위(89.02점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -30575,6 +30795,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"신타예후 메셀레 이르구"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30609,7 +30832,7 @@
 "Agana"
 ],
 "producer": "Agana Adora Tona",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 21위(87.41)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아가나 아도라 토나가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 21위(87.41점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -30645,6 +30868,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아가나 아도라 토나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30679,7 +30905,7 @@
 "Adem Baneta Sute"
 ],
 "producer": "Adem Banta Sute",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 22위(87.64)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 아뎀 반타 수테가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 22위(87.64점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -30743,6 +30969,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아뎀 반타 수테"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30777,7 +31006,7 @@
 "Adisu"
 ],
 "producer": "Adisu Ararso Kifile",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (85.72)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아디수 아라르소 키필레가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 85.72점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -30801,15 +31030,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -30817,15 +31042,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -30833,15 +31054,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -30852,6 +31069,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아디수 아라르소 키필레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30922,7 +31142,7 @@
 "Aman"
 ],
 "producer": "Aman Gemeda Galcho",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 11위(88.44)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 아만 게메다 갈초가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 11위(88.44점)에 올랐습니다. 경매에서는 카페브레네리에트(Kaffebrenneriet)에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -30962,6 +31182,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아만 게메다 갈초"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30996,7 +31219,7 @@
 "Aberashe"
 ],
 "producer": "Aberash Tabato Utala",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 28위(87.28)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 아베라시 타바토 우탈라가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 28위(87.28점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -31036,6 +31259,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아베라시 타바토 우탈라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31070,7 +31296,7 @@
 "Abebe Ware"
 ],
 "producer": "Abebe Ware Udesa",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.89)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 아베베 와레 우데사가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.89점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -31100,6 +31326,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아베베 와레 우데사"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31134,7 +31363,7 @@
 "Abriham"
 ],
 "producer": "Abriham Kifle Gange",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 18위(87.50)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아브리함 키플레 강게가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 18위(87.50점)에 올랐습니다. 경매에서는 라바짜(1895 by Lavazza)에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -31170,6 +31399,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아브리함 키플레 강게"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31204,7 +31436,7 @@
 "Abiot Boru Gubana"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 아비오트 보루 구바나 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -31234,6 +31466,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31268,7 +31501,7 @@
 "Abiyot"
 ],
 "producer": "Abiyot Shonto Gelgele",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 13위(88.42)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 아비요트 숀토 겔겔레가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 13위(88.42점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -31329,6 +31562,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아비요트 숀토 겔겔레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31363,7 +31599,7 @@
 "Asefa"
 ],
 "producer": "Asefa Amenu Garmamo",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.39)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아세파 아메누 가르마모가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -31393,6 +31629,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아세파 아메누 가르마모"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31427,7 +31666,7 @@
 "Assefa"
 ],
 "producer": "Assefa Dengisso Horisa",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.43)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아세파 뎅기소 호리사가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.43점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -31451,15 +31690,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -31467,15 +31702,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -31483,15 +31714,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -31502,6 +31729,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아세파 뎅기소 호리사"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31530,13 +31760,13 @@
 "lat": 6.5195947,
 "lon": 38.6875528,
 "precision": "village",
-"evidence": "시다모 본사 워레다 중심",
+"evidence": "시다마 벤사 워레다 중심",
 "source": "https://allianceforcoffeeexcellence.org/ethiopia-2020/",
 "alias": [
 "Assefa Dukamo"
 ],
 "producer": "Asefa Dukamo Orma",
-"story": "시다모 본사에 있는 커피 농가입니다. CoE Ethiopia 2020에서 7위(89.21)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 벤사 지역에서 아세파 두카모 오르마가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 7위(89.21점)에 올랐습니다. 경매에서는 미커피에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -31576,6 +31806,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아세파 두카모 오르마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31610,7 +31843,7 @@
 "Assefa Dukamo"
 ],
 "producer": "Assefa Dukamo Kerma",
-"story": "벤사 벤사에 있는 커피 농가입니다. CoE Ethiopia 2021에서 8위(88.57)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 워시드입니다.",
+"story": "에티오피아 시다마 벤사 지역에서 아세파 두카모 케르마가 운영하는 소농 농가입니다. 74158 품종을 워시드 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 워시드 가공 74158로 8위(88.57점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "워시드",
 "refs": [
@@ -31653,6 +31886,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아세파 두카모 케르마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31761,7 +31997,7 @@
 "Asnakech"
 ],
 "producer": "Asnakech Tegegn Reta",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.31)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 아스나케치 테게그 레타가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.31점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -31791,6 +32027,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아스나케치 테게그 레타"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31825,7 +32064,7 @@
 "Asmamaw Abebayehu"
 ],
 "producer": "Asmamaw Abebayehu",
-"story": "구지 우라가에 있는 커피 농가입니다. CoE Ethiopia 2021에서 27위(87.50)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 허니입니다.",
+"story": "에티오피아 구지 우라가 지역에서 아스마마우 아베바예후가 운영하는 소농 농가입니다. 74110 품종을 허니 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 허니 가공 74110으로 27위(87.50점)에 올랐습니다. 경매에서는 글로벌 빈 홀딩에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "허니",
 "refs": [
@@ -31865,6 +32104,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아스마마우 아베바예후"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31996,9 +32238,9 @@
 "Ayele"
 ],
 "producer": "Ayel Naramo Shalamo",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 26위(87.81)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 아나이로빅입니다.",
+"story": "에티오피아 시다마 지역에서 아옐 나라모 샬라모가 운영하는 소농 농가입니다. 74158 품종을 무산소 발효 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 무산소 발효 가공 74158로 26위(87.81점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "74158",
-"processes": "아나이로빅",
+"processes": "무산소 발효",
 "refs": [
 {
 "t": "대회 결과",
@@ -32036,6 +32278,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아옐 나라모 샬라모"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32070,7 +32315,7 @@
 "Awol"
 ],
 "producer": "Awol Siraj Abdella",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 23위(87.92)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 아월 시라즈 압델라가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 23위(87.92점)에 올랐습니다. 경매에서는 난징 에코 팜 트레이딩에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -32110,6 +32355,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아월 시라즈 압델라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32144,7 +32392,7 @@
 "Azalech"
 ],
 "producer": "Azalech Getahun Mengistu",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 14위(87.61)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 아잘레치 게타훈 멩기스투가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 14위(87.61점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -32180,6 +32428,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아잘레치 게타훈 멩기스투"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32214,7 +32465,7 @@
 "Alemayehu"
 ],
 "producer": "Alemayehu Gosaye Gobena",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 18위(88.17)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 알레마예후 고사예 고베나가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 18위(88.17점)에 올랐습니다. 경매에서는 링킹 커피에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -32254,6 +32505,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"알레마예후 고사예 고베나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32288,7 +32542,7 @@
 "Alemayehu Tilahun Butucho"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 알레마예후 틸라훈 부투초 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -32318,6 +32572,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32352,9 +32607,9 @@
 "Alem"
 ],
 "producer": "Alema Shalo Gocha",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 29위(87.17)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 아나이로빅입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 알레마 샬로 고차가 운영하는 소농 농가입니다. 74158 품종을 무산소 발효 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 무산소 발효 가공 74158로 29위(87.17점)에 올랐습니다. 경매에서는 아티스트 허브 커피에 낙찰되었습니다.",
 "varieties": "74158",
-"processes": "아나이로빅",
+"processes": "무산소 발효",
 "refs": [
 {
 "t": "대회 결과",
@@ -32392,6 +32647,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"알레마 샬로 고차"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32426,7 +32684,7 @@
 "Aliyie Gobena Hessa"
 ],
 "producer": "Aliyie Gobena Hessa",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2021에서 12위(88.38)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 알리이 고베나 헤사가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 12위(88.38점)에 올랐습니다. 경매에서는 타시로 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -32466,6 +32724,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"알리이 고베나 헤사"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32500,7 +32761,7 @@
 "Almaz"
 ],
 "producer": "Almaz Gujo Ergiso",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 26위(87.04)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 알마즈 구조 에르기소가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 26위(87.04점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -32536,6 +32797,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"알마즈 구조 에르기소"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32570,7 +32834,7 @@
 "Abdurahman HajiKabato Sadin"
 ],
 "producer": "Abdurahman HajiKabato Sadin",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (87.21)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 압두라만 하지카바토 사딘이 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 87.21점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -32600,6 +32864,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"압두라만 하지카바토 사딘"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32634,7 +32901,7 @@
 "Abdulkaf Teyib Kedir"
 ],
 "producer": "Abdulkaf Teyib Kedir",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 16위(88.18)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 압둘카프 테이브 케디르가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 16위(88.18점)에 올랐습니다. 경매에서는 파리시 아티산 커피에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -32674,6 +32941,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"압둘카프 테이브 케디르"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32708,7 +32978,7 @@
 "Ermias"
 ],
 "producer": "Ermias Garo Naremo",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 13위(87.63)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 에르미아스 가로 나레모가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 13위(87.63점)에 올랐습니다. 경매에서는 사자 커피에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -32744,6 +33014,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에르미아스 가로 나레모"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32778,7 +33051,7 @@
 "Eshetu Mergiya"
 ],
 "producer": "Eshetu Mergiya Tekele Gorgis",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 6위(89.21)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 에세투 메르기야 테켈레 고르기스가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 6위(89.21점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -32818,6 +33091,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에세투 메르기야 테켈레 고르기스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32852,7 +33128,7 @@
 "Esyas"
 ],
 "producer": "Esyas Berso Arere",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.04)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 에시아스 베르소 아레레가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.04점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -32876,15 +33152,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -32892,15 +33164,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -32908,15 +33176,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -32927,6 +33191,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에시아스 베르소 아레레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32961,7 +33228,7 @@
 "Ejigu"
 ],
 "producer": "Ejigu Hankaro Shera",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 25위(87.09)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 에지구 한카로 셰라가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 25위(87.09점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -32997,6 +33264,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에지구 한카로 셰라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33031,7 +33301,7 @@
 "Etenesh"
 ],
 "producer": "Etenesh Gudura Guye",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 9위(88.96)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 에테네시 구두라 구예가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 9위(88.96점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -33067,6 +33337,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에테네시 구두라 구예"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33137,7 +33410,7 @@
 "Yednkachew"
 ],
 "producer": "Yednkachew Kebede",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.43)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 예드네카추 케베데가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.43점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -33161,15 +33434,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33177,15 +33446,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33193,15 +33458,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33212,6 +33473,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"예드네카추 케베데"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33283,7 +33547,7 @@
 "Yosefe Kasaye"
 ],
 "producer": "Yosefe Kasaye Bora",
-"story": "남부민족주에 있는 커피 농가입니다. CoE Ethiopia 2022에서 12위(88.44)에 올랐습니다. 출품 랏의 품종은 744, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역(옛 남부민족주)에서 요세페 카사예 보라가 운영하는 소농 농가입니다. 744 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 744로 12위(88.44점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "744",
 "processes": "내추럴",
 "refs": [
@@ -33323,6 +33587,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"요세페 카사예 보라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33357,7 +33624,7 @@
 "Yohannes"
 ],
 "producer": "Yohannis Tadesse Taayee",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 17위(88.17)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 요하니스 타데세 타예가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 17위(88.17점)에 올랐습니다. 경매에서는 오르시르 인터내셔널에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -33397,6 +33664,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"요하니스 타데세 타예"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33431,7 +33701,7 @@
 "Yohannes Degoma Gumi"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 요하네스 데고마 구미 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -33461,6 +33731,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33495,7 +33766,7 @@
 "W/ro Buja"
 ],
 "producer": "W/ro Buja G/Genamo",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.74)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 워이로 부자 게나모가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.74점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -33519,15 +33790,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33535,15 +33802,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33551,15 +33814,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33570,6 +33829,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"워이로 부자 게나모"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33604,7 +33866,7 @@
 "Wolde"
 ],
 "producer": "Wolde Faye Koricha",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 7위(89.78)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 월데 파예 코리차가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 7위(89.78점)에 올랐습니다. 경매에서는 블루보틀 커피에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -33644,6 +33906,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"월데 파예 코리차"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33678,7 +33943,7 @@
 "Yidnekachew Selshi Alemu"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역에서 이드네카추 셀시 알레무가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -33708,6 +33973,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"이드네카추 셀시 알레무"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33742,7 +34010,7 @@
 "Yiromnesh"
 ],
 "producer": "Yiromnesh Roba Woticha",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2024 · National Winners에서 (86.89)에 올랐습니다. 출품 랏의 품종은 74112 · 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 이롬네시 로바 워티차가 운영하는 소농 농가입니다. 74112와 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 86.89점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112 · 74110",
 "processes": "내추럴",
 "refs": [
@@ -33766,15 +34034,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33782,15 +34046,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33798,15 +34058,11 @@
 "Brew92",
 "NOZY COFFEE",
 "Linking Coffee. Billy Roaster",
-"Brew92",
-"Brew92",
 "Wataru & Co., Ltd.",
 "Linking Coffee. 樂波波珈琲 Le BoBo Coffee. 失親兒福利基金會 TOWF 「有光咖啡」Taipei Orphan Welfare Foundation",
 "Yehi’or",
 "Sulalat Coffee Trading",
-"Sulalat Coffee Trading",
 "L’escargot d’or cosmetocafe",
-"Sulalat Coffee Trading",
 "What’s Brewing",
 "Gil-coffee"
 ],
@@ -33817,6 +34073,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"이롬네시 로바 워티차"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33851,7 +34110,7 @@
 "Jemal"
 ],
 "producer": "Jemal Ali Mohammed",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.14)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 제말 알리 모하메드가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.14점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -33881,6 +34140,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"제말 알리 모하메드"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33915,7 +34177,7 @@
 "Zewuditu"
 ],
 "producer": "Zewuditu Zinabe Genale",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 22위(87.26)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 제우디투 지나베 게날레가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 22위(87.26점)에 올랐습니다. 경매에서는 프로디갈 커피에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -33951,6 +34213,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"제우디투 지나베 게날레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33985,7 +34250,7 @@
 "Chafa Hadessa"
 ],
 "producer": "Dr.Hussein Ambo Dubie",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (86.94)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 워시드입니다.",
+"story": "에티오피아 오로미아 지역에서 후세인 암보 두비에가 운영하는 소농 농가입니다. 74112 품종을 워시드 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 86.94점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "워시드",
 "refs": [
@@ -34015,6 +34280,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"후세인 암보 두비에"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34123,8 +34391,8 @@
 "Kassahun Jebo Kurso"
 ],
 "producer": "Kassahun Jebo Kurso",
-"story": "게데오 예가체프에 있는 커피 농가입니다. CoE Ethiopia 2020에서 25위(87.36)에 올랐습니다. 출품 랏의 품종은 쿠르메, 가공은 내추럴입니다.",
-"varieties": "쿠르메",
+"story": "에티오피아 게데오 예가체프 지역에서 카사훈 제보 쿠르소가 운영하는 소농 농가입니다. 쿠루메 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 쿠루메로 25위(87.36점)에 올랐습니다. 경매에서는 더 커피 랩에 낙찰되었습니다.",
+"varieties": "쿠루메",
 "processes": "내추럴",
 "refs": [
 {
@@ -34163,6 +34431,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"카사훈 제보 쿠르소"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34197,7 +34468,7 @@
 "Kassim Kero Bati"
 ],
 "producer": "Kassim Kero Bati",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 28위(87.04)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 카심 케로 바티가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 28위(87.04점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -34237,6 +34508,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"카심 케로 바티"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34271,9 +34545,9 @@
 "Kenean"
 ],
 "producer": "Kenean Assefa Dukem",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 2위(90.25)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 아나이로빅입니다.",
+"story": "에티오피아 시다마 지역에서 케네안 아세파 두켐이 운영하는 소농 농가입니다. 74112 품종을 무산소 발효 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 무산소 발효 가공 74112로 2위(90.25점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "74112",
-"processes": "아나이로빅",
+"processes": "무산소 발효",
 "awards": [
 "CoE Ethiopia 2022 2위 — 90.25점"
 ],
@@ -34314,6 +34588,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"케네안 아세파 두켐"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34403,7 +34680,7 @@
 "Kemer Ibrahim Usman"
 ],
 "producer": "Kemer Ibrahim Usman",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 9위(89.00)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 케메르 이브라힘 우스만이 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 9위(89.00점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -34443,6 +34720,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"케메르 이브라힘 우스만"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34477,7 +34757,7 @@
 "Kebede Godo Loni"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 케베데 고도 로니 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -34507,6 +34787,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34632,7 +34913,7 @@
 "Tagel Alemayehu Aferu"
 ],
 "producer": "Tagel Alemayehu Aferu",
-"story": "서구지 켈차에 있는 커피 농가입니다. CoE Ethiopia 2020에서 18위(87.82)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 켈차 지역에서 타겔 알레마예후 아페루가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 18위(87.82점)에 올랐습니다. 경매에서는 수카피나 스페셜티에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -34672,6 +34953,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타겔 알레마예후 아페루"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34806,7 +35090,7 @@
 "Tadess"
 ],
 "producer": "Tadesse Teko Tero",
-"story": "남부 에티오피아에 있는 커피 농가입니다. CoE Ethiopia 2024에서 27위(87.02)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 남부 지역에서 타데세 테코 테로가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 27위(87.02점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -34842,6 +35126,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타데세 테코 테로"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34876,7 +35163,7 @@
 "Tadele Demise Tola"
 ],
 "producer": "Tadele Demse Tola",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 10위(88.89)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 타델레 데미세 톨라가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 10위(88.89점)에 올랐습니다. 경매에서는 와타루(커피 톤야)에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -34916,6 +35203,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타델레 데미세 톨라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34950,7 +35240,7 @@
 "Tamerat Edema Basaye"
 ],
 "producer": "Yidnekachew Selshi Alemu",
-"story": "서구지 함벨라 와마나에 있는 커피 농가입니다. CoE Ethiopia 2020 · National Winners에서 (85.39)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 서구지 함벨라 와메나 지역의 타메라트 에데마 바사예 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 85.39점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -34980,6 +35270,7 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35107,9 +35398,9 @@
 "Tamiru Tadesse Tesema"
 ],
 "producer": "Tamiru Tadesse Tesema",
-"story": "벤사 벤사에 있는 커피 농가입니다. CoE Ethiopia 2021에서 1위(A)(90.60)에 올랐습니다. 출품 랏의 품종은 74165 · 74158, 가공은 아나이로빅 · 내추럴입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
+"story": "에티오피아 시다마 벤사 지역에서 타미루 타데세 테세마가 운영하는 소농 농가입니다. 74165와 74158 품종을 재배하며 무산소 발효와 내추럴 방식으로 커피를 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 무산소 발효 가공 74165로 공동 1위(1A·1B, 90.60점)에 올랐고, 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 5위(90.10점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74165 · 74158",
-"processes": "아나이로빅 · 내추럴",
+"processes": "무산소 발효 · 내추럴",
 "awards": [
 "CoE Ethiopia 2021 1위 — 90.60점"
 ],
@@ -35205,6 +35496,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"타미루 타데세 테세마"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35239,7 +35533,7 @@
 "Tamirt"
 ],
 "producer": "Tamirat Edoma Basaye",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022 · National Winners에서 (87.08)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 타미라트 에도마 바사예가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 87.08점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -35269,6 +35563,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타미라트 에도마 바사예"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35303,8 +35600,8 @@
 "Tatek Alemayehu"
 ],
 "producer": "Tatek Alemayehu",
-"story": "구지 우라가에 있는 커피 농가입니다. CoE Ethiopia 2021에서 10위(88.40)에 올랐습니다. 출품 랏의 품종은 Heirloom typica, 가공은 내추럴입니다.",
-"varieties": "Heirloom typica",
+"story": "에티오피아 구지 우라가 지역에서 타테크 알레마예후가 운영하는 소농 농가입니다. 에티오피아 재래종 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 에티오피아 재래종 티피카로 10위(88.40점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
+"varieties": "에티오피아 재래종 티피카",
 "processes": "내추럴",
 "refs": [
 {
@@ -35343,6 +35640,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타테크 알레마예후"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35377,7 +35677,7 @@
 "Tafo"
 ],
 "producer": "Tafo Hero Gurajche",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 17위(87.50)에 올랐습니다. 출품 랏의 품종은 74158, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 타포 헤로 구라체가 운영하는 소농 농가입니다. 74158 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74158로 17위(87.50점)에 올랐습니다. 경매에서는 프로디갈 커피에 낙찰되었습니다.",
 "varieties": "74158",
 "processes": "내추럴",
 "refs": [
@@ -35413,6 +35713,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"타포 헤로 구라체"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35447,7 +35750,7 @@
 "A/ Temam"
 ],
 "producer": "A/Tamam A/Oli A/Gojam",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 3위(A)(90.19)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "에티오피아 오로미아 지역에서 아바 테맘 아바 올리 아바 고잠(A/Tamam)이 운영하는 소농 농가입니다. 74110 품종을 워시드 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 워시드 가공 74110으로 공동 3위(3A·3B, 90.19점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "워시드",
 "awards": [
@@ -35513,6 +35816,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"아바 테맘 아바 올리 아바 고잠(A/Tamam)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35784,7 +36090,7 @@
 "Tesfaye"
 ],
 "producer": "Tesfaye Tesema Alemu",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2024에서 12위(87.65)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 테스파예 테세마 알레무가 운영하는 소농 농가입니다. 74110 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74110으로 12위(87.65점)에 올랐습니다. 경매에서는 칼디 커피 팜에 낙찰되었습니다.",
 "varieties": "74110",
 "processes": "내추럴",
 "refs": [
@@ -35820,6 +36126,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"테스파예 테세마 알레무"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35854,7 +36163,7 @@
 "Thewodros Nigusse Gemeda"
 ],
 "producer": "Thewodros Nigusse Gemeda",
-"story": "부라 부라에 있는 커피 농가입니다. CoE Ethiopia 2021에서 16위(88.18)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 부라 지역에서 테워드로스 니구세 게메다가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 16위(88.18점)에 올랐습니다. 경매에서는 미커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -35894,6 +36203,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"테워드로스 니구세 게메다"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35928,7 +36240,7 @@
 "Teklye Bogale Weldemariam"
 ],
 "producer": "Teklye Bogale Weldemariam",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 15위(88.29)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 테클리에 보갈레 웰데마리암이 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 15위(88.29점)에 올랐습니다. 경매에서는 술랄라트 커피 트레이딩에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -35968,6 +36280,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"테클리에 보갈레 웰데마리암"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36224,7 +36539,7 @@
 "Tilahune"
 ],
 "producer": "Tilahune Horsa Fata",
-"story": "시다모에 있는 커피 농가입니다. CoE Ethiopia 2022에서 6위(89.92)에 올랐습니다. 출품 랏의 품종은 74165, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 지역에서 틸라훈 호르사 파타가 운영하는 소농 농가입니다. 74165 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74165로 6위(89.92점)에 올랐습니다. 경매에서는 교쿠토 파디에에 낙찰되었습니다.",
 "varieties": "74165",
 "processes": "내추럴",
 "refs": [
@@ -36264,6 +36579,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"틸라훈 호르사 파타"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36436,7 +36754,7 @@
 "Faysel Abdosh Yonis"
 ],
 "producer": "Faysel Abdosh Yonis",
-"story": "벤사 벤사에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (87.26)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 시다마 벤사 지역에서 파이셀 압도시 요니스가 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 87.26점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -36466,6 +36784,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"파이셀 압도시 요니스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36500,7 +36821,7 @@
 "Fuad"
 ],
 "producer": "Fuad Feku Jibril",
-"story": "오로미야에 있는 커피 농가입니다. CoE Ethiopia 2022에서 24위(87.92)에 올랐습니다. 출품 랏의 품종은 74112, 가공은 내추럴입니다.",
+"story": "에티오피아 오로미아 지역에서 푸아드 페쿠 지브릴이 운영하는 소농 농가입니다. 74112 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 74112로 24위(87.92점)에 올랐습니다. 경매에서는 링킹 커피에 낙찰되었습니다.",
 "varieties": "74112",
 "processes": "내추럴",
 "refs": [
@@ -36540,6 +36861,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"푸아드 페쿠 지브릴"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36574,7 +36898,7 @@
 "Fisa Dike Bare"
 ],
 "producer": "Fisa Dike Bare",
-"story": "서아르시 난세보에 있는 커피 농가입니다. CoE Ethiopia 2020에서 23위(87.64)에 올랐습니다. 출품 랏의 품종은 티피카, 가공은 내추럴입니다.",
+"story": "에티오피아 웨스트 아르시 넨세보 지역에서 피사 디케 바레가 운영하는 소농 농가입니다. 티피카 품종을 내추럴 방식으로 가공해 생산합니다. 2020년 에티오피아 컵 오브 엑설런스(CoE)에서 내추럴 가공 티피카로 23위(87.64점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "티피카",
 "processes": "내추럴",
 "refs": [
@@ -36614,6 +36938,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"피사 디케 바레"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36703,7 +37030,7 @@
 "Hanna Asrat Tilahun"
 ],
 "producer": "Hanna Asrat Tilahun",
-"story": "구지 우라가에 있는 커피 농가입니다. CoE Ethiopia 2021 · National Winners에서 (86.79)에 올랐습니다. 출품 랏의 품종은 74110, 가공은 허니입니다.",
+"story": "에티오피아 구지 우라가 지역에서 한나 아스라트 틸라훈이 운영하는 소농 농가입니다. 74110 품종을 허니 방식으로 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 86.79점을 받아 내셔널 위너(National Winners)에 뽑혔습니다.",
 "varieties": "74110",
 "processes": "허니",
 "refs": [
@@ -36733,6 +37060,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"한나 아스라트 틸라훈"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36812,6 +37142,10 @@
 }
 ],
 "beanCount": 0,
+"story": "엘살바도르 북부 알로테펙-메타판 지역에서 엔리케 메나 구티에레스가 운영하는 커피 농장입니다. 파카마라 품종을 워시드 방식으로 가공해 생산합니다. 2024년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 워시드 가공 파카마라로 11위(87.91점)에 올랐고, 2025년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 워시드 가공 파카마라로 1위(1B, 90.18점)에 올랐습니다. 이어 2026년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 워시드 가공 파카마라로 12위(87.20점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"엔리케 메나 구티에레스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36854,6 +37188,10 @@
 }
 ],
 "beanCount": 0,
+"story": "엘살바도르 북부 알로테펙-메타판 지역에서 엔리 밀톤 모랄레스 우마냐가 운영하는 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다. 2025년 엘살바도르 컵 오브 엑설런스(CoE) 내추럴 부문에서 내추럴 가공 게이샤로 2위(89.79점)에 올랐고, 2026년 엘살바도르 컵 오브 엑설런스(CoE) 내추럴 부문에서 내추럴 가공 게이샤로 1위(1B, 91.70점)에 올랐습니다. 경매에서는 플러스원 커피와 사루타히코 커피에 낙찰되었습니다.",
+"producerHighlight": [
+"엔리 밀톤 모랄레스 우마냐"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37475,6 +37813,10 @@
 }
 ],
 "beanCount": 0,
+"story": "엘살바도르 북부 알로테펙-메타판 지역에서 노에 아킬레스 차콘 무르시아가 운영하는 커피 농장입니다. 파카마라 품종을 재배하며 내추럴과 워시드 방식으로 커피를 가공해 생산합니다. 2024년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 워시드 가공 파카마라로 9위(88.07점)에 올랐고, 2026년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 내추럴 가공 파카마라로 11위(87.60점)에 올랐습니다. 경매에서는 와타루에 낙찰되었습니다.",
+"producerHighlight": [
+"노에 아킬레스 차콘 무르시아"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37517,6 +37859,10 @@
 }
 ],
 "beanCount": 0,
+"story": "엘살바도르 서부 아파네카-이라마테펙 지역에서 카를로스 알프레도 멘데스 플로레스 카베사스가 운영하는 커피 농장입니다. 파카마라와 파카마라 아마리요 품종을 내추럴 방식으로 가공해 생산합니다. 2024년 엘살바도르 컵 오브 엑설런스(CoE) 내추럴 부문에서 내추럴 가공 파카마라로 10위(87.27점)에 올랐고, 2025년 엘살바도르 컵 오브 엑설런스(CoE) 내추럴 부문에서 내추럴 가공 파카마라 아마리요로 4위(89.21점)에 올랐습니다. 경매에서는 호누 카토 커피에 낙찰되었습니다.",
+"producerHighlight": [
+"카를로스 알프레도 멘데스 플로레스 카베사스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37552,6 +37898,8 @@
 "varieties": "게이샤",
 "processes": "워시드",
 "beanCount": 0,
+"story": "엘살바도르 산타 아나 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37657,6 +38005,10 @@
 }
 ],
 "beanCount": 0,
+"story": "엘살바도르 서부 아파네카-이라마테펙 지역에서 산드라 시오마라 벨라스케스 모레노가 운영하는 커피 농장입니다. 버번, 게이샤, SL28 품종을 재배하며 허니와 내추럴 방식으로 커피를 가공해 생산합니다. 2024년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 내추럴 가공 게이샤로 2위(91.02점)에 올랐고, 2024년 엘살바도르 컵 오브 엑설런스(CoE) 내추럴 부문에서 86.95점을 받아 내셔널 위너(National Winners)에 뽑혔습니다. 이후 2025년 엘살바도르 컵 오브 엑설런스(CoE) 실험 가공 부문에서 내추럴 가공 SL28로 7위(87.96점)에 올랐으며, 2026년 엘살바도르 컵 오브 엑설런스(CoE) 워시드 부문에서 허니 가공 게이샤로 4위(88.65점)에 올랐습니다. 경매에서는 노지 커피에 낙찰되었습니다.",
+"producerHighlight": [
+"산드라 시오마라 벨라스케스 모레노"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39346,6 +39698,10 @@
 }
 ],
 "beanCount": 0,
+"story": "코스타리카 타라수 지역에서 리스베트 베네가스 감보아가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2024년 코스타리카 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 게이샤로 8위(87.04점)에 올랐습니다. 경매에서는 웨이비 커피와 골든나인에 낙찰되었습니다.",
+"producerHighlight": [
+"리스베트 베네가스 감보아"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39388,6 +39744,10 @@
 }
 ],
 "beanCount": 0,
+"story": "코스타리카 타라수(로스 산토스) 지역에서 로헤르 우레냐 이달고가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2024년 코스타리카 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 게이샤로 1위(1A, 92.04점)에 올랐고, 2026년 코스타리카 컵 오브 엑설런스(CoE) 워시드 부문에서 워시드 가공 게이샤로 6위(88.83점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
+"producerHighlight": [
+"로헤르 우레냐 이달고"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39576,15 +39936,25 @@
 "Hacienda Copey – Itadaki"
 ],
 "producer": "Daito Giken Costa Rica, S.A.",
-"varieties": "게이샤",
-"processes": "워시드",
+"varieties": "게이샤 · 레드 카투아이 · 옐로 카투아이 · 빌라 사르치 · 비야로보스",
+"processes": "워시드 · 허니 · 내추럴 · 무산소 발효",
 "refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://haciendacopey.com/"
+},
 {
 "t": "경매 기록",
 "u": "https://allianceforcoffeeexcellence.org/costa-rica-2024/"
 }
 ],
 "beanCount": 0,
+"story": "2011년 코스타리카 타라수 해발 1,840~2,195m 고지대에 설립된 스페셜티 커피 농장으로, 다이토 기켄 코스타리카(Daito Giken Costa Rica)가 운영합니다. 게이샤를 중심으로 카투아이, 빌라 사르치, 비야로보스를 재배하며 워시드, 허니, 내추럴, 무산소 발효 등 다양한 방식으로 가공합니다. 과거 코스타리카 컵 오브 엑설런스(CoE)에서 두 차례 우승했고, 대표 랏인 '이타다키(Itadaki)' 워시드 게이샤로 2024년 4위(89.50점), 2025년 8위(87.53점)에 올랐습니다.",
+"founded": "2011년",
+"elevation": "1,840~2,195m",
+"producerHighlight": [
+"다이토 기켄 코스타리카(Daito Giken Costa Rica)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39704,7 +40074,7 @@
 "Guayacanes – El Tejar"
 ],
 "producer": "Beatriz Elena Vélez Restrepo",
-"story": "안티오키아에 있는 커피 농장입니다. CoE Colombia 2021에서 4위(89.43)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다.",
+"story": "콜롬비아 안티오키아 지역에서 베아트리스 엘레나 벨레스 레스트레포가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 4위(89.43점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "refs": [
@@ -39744,6 +40114,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"베아트리스 엘레나 벨레스 레스트레포"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40071,9 +40444,9 @@
 "Diamante"
 ],
 "producer": "Diego Campos",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 23위(87.44)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 아나이로빅 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 디에고 캄포스가 운영하는 커피 농장입니다. 버번 품종을 무산소 내추럴 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 내추럴 가공 버번으로 23위(87.44점)에 올랐습니다. 경매에서는 밸리 커피 로스터스에 낙찰되었습니다.",
 "varieties": "버번",
-"processes": "아나이로빅 내추럴",
+"processes": "무산소 내추럴",
 "refs": [
 {
 "t": "대회 결과",
@@ -40111,6 +40484,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"디에고 캄포스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40144,8 +40520,8 @@
 "La Guaca"
 ],
 "producer": "Jose Herman Salazar",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 6위(89.32)에 올랐습니다. 출품 랏의 품종은 Aji**, 가공은 워시드입니다.",
-"varieties": "Aji**",
+"story": "콜롬비아 우일라 지역에서 호세 에르만 살라사르가 운영하는 커피 농장입니다. 아지(Ají) 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 아지(Ají)로 6위(89.32점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
+"varieties": "아지(Ají)",
 "processes": "워시드",
 "refs": [
 {
@@ -40184,6 +40560,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"호세 에르만 살라사르"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40289,7 +40668,7 @@
 "La Roca"
 ],
 "producer": "Jorge Elías Rojas Vásquez",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 24위(87.44)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 호르헤 엘리아스 로하스 바스케스가 운영하는 커피 농장입니다. 게이샤 품종을 허니 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 24위(87.44점)에 올랐고, 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 허니 가공 게이샤를 출품했습니다. 경매에서는 차이나 루이스 그룹, ECOFARM COFFEE (CHINA) for 有容乃大 SmallArmsBigHeart 등 해외 로스터리에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니",
 "refs": [
@@ -40359,6 +40738,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"호르헤 엘리아스 로하스 바스케스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40392,7 +40774,7 @@
 "La Meliza"
 ],
 "producer": "Maria Emilcen Sanchez Uribe",
-"story": "쿤디나마르카에 있는 커피 농장입니다. CoE Colombia 2021에서 12위(87.86)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 내추럴입니다.",
+"story": "콜롬비아 쿤디나마르카 지역에서 마리아 에밀센 산체스 우리베가 운영하는 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 게이샤로 12위(87.86점)에 올랐습니다. 경매에서는 블랙 십 커피에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "내추럴",
 "refs": [
@@ -40432,6 +40814,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"마리아 에밀센 산체스 우리베"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40465,7 +40850,7 @@
 "La Mina"
 ],
 "producer": "Jeison Libano Lopez",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2023에서 19위(87.78)에 올랐습니다. 출품 랏의 품종은 카투라 · 카스티요 · 콜롬비아, 가공은 워시드입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 헤이손 리바노 로페스가 운영하는 커피 농장입니다. 카투라, 카스티요, 콜롬비아 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 카투라·카스티요·콜롬비아로 19위(87.78점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "카투라 · 카스티요 · 콜롬비아",
 "processes": "워시드",
 "refs": [
@@ -40505,6 +40890,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"헤이손 리바노 로페스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40538,9 +40926,9 @@
 "La Miel"
 ],
 "producer": "Miguel Angel Botina Ceron",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 8위(88.64)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado, 가공은 Honey Anaerobic입니다.",
-"varieties": "Bourbon Rosado",
-"processes": "Honey Anaerobic",
+"story": "콜롬비아 우일라 지역에서 미겔 앙헬 보티나 세론이 운영하는 커피 농장입니다. 핑크 버번 품종을 무산소 허니 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 허니 가공 핑크 버번으로 8위(88.64점)에 올랐습니다. 경매에서는 사루타히코 커피에 낙찰되었습니다.",
+"varieties": "핑크 버번",
+"processes": "무산소 허니",
 "refs": [
 {
 "t": "대회 결과",
@@ -40578,6 +40966,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"미겔 앙헬 보티나 세론"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40680,9 +41071,9 @@
 "La Vega"
 ],
 "producer": "Teresa De Jesus Ospina De Rodriguez",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 14위(88.00)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado, 가공은 아나이로빅 워시드입니다.",
-"varieties": "Bourbon Rosado",
-"processes": "아나이로빅 워시드",
+"story": "콜롬비아 우일라 지역에서 테레사 데 헤수스 오스피나 데 로드리게스가 운영하는 커피 농장입니다. 핑크 버번 품종을 무산소 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 핑크 버번으로 14위(88.00점)에 올랐습니다. 경매에서는 커피필(BPC)에 낙찰되었습니다.",
+"varieties": "핑크 버번",
+"processes": "무산소 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -40720,6 +41111,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"테레사 데 헤수스 오스피나 데 로드리게스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40753,7 +41147,7 @@
 "LA BOHEMIA"
 ],
 "producer": "Carlos Alberto Belalcázar",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 1위(A)(90.65)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 카를로스 알베르토 벨랄카사르가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 1위(1A·1B, 90.65점)에 올랐고, 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 5위(89.78점)에 올랐습니다. 경매에서는 울핑 커피와 도리스 커피 랩, 커브 스페셜티 커피 등 해외 로스터리에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -40846,6 +41240,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"카를로스 알베르토 벨랄카사르"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40879,7 +41276,7 @@
 "La Siria"
 ],
 "producer": "Anibal Celestino Sanchez Burbano",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 2위(A)(90.07)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 우일라 지역에서 아니발 셀레스티노 산체스 부르바노가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 2위(2A·2B, 90.07점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -40945,6 +41342,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"아니발 셀레스티노 산체스 부르바노"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41047,9 +41447,9 @@
 "La Siberia"
 ],
 "producer": "Einar Ortiz Falla",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2022에서 10위(87.74)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 Washed Anaerobic · ANAEROBIC WASH · 워시드입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 에이나르 오르티스 파야가 운영하는 커피 농장입니다. 게이샤 품종을 재배하며 무산소 워시드와 워시드 방식으로 커피를 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 게이샤로 18위(87.64점)에 올랐고, 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 게이샤로 10위(87.74점)에 올랐습니다. 이어 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 28위(87.06점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
-"processes": "Washed Anaerobic · ANAEROBIC WASH · 워시드",
+"processes": "무산소 워시드 · 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -41161,6 +41561,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"에이나르 오르티스 파야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41263,7 +41666,7 @@
 "LA AZUCENA"
 ],
 "producer": "TITO AUGUSTO BURBANO MUÑOZ",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 13위(87.35)에 올랐습니다. 출품 랏의 품종은 콜롬비아, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 티토 아우구스토 부르바노 무뇨스가 운영하는 커피 농장입니다. 콜롬비아 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 콜롬비아로 13위(87.35점)에 올랐습니다. 경매에서는 테라로사에 낙찰되었습니다.",
 "varieties": "콜롬비아",
 "processes": "워시드",
 "refs": [
@@ -41303,6 +41706,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"티토 아우구스토 부르바노 무뇨스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41474,9 +41880,9 @@
 "La Carolina"
 ],
 "producer": "Cesar Augusto Ospina",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 21위(87.36)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado, 가공은 아나이로빅 내추럴입니다.",
-"varieties": "Bourbon Rosado",
-"processes": "아나이로빅 내추럴",
+"story": "콜롬비아 우일라 지역에서 세사르 아우구스토 오스피나가 운영하는 커피 농장입니다. 핑크 버번 품종을 무산소 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 내추럴 가공 핑크 버번으로 21위(87.36점)에 올랐습니다. 경매에서는 KVN 임포트 익스포트에 낙찰되었습니다.",
+"varieties": "핑크 버번",
+"processes": "무산소 내추럴",
 "refs": [
 {
 "t": "대회 결과",
@@ -41514,6 +41920,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"세사르 아우구스토 오스피나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41547,7 +41956,7 @@
 "LA CUEVITA"
 ],
 "producer": "Libardo Martinez Gomez",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 21위(87.02)에 올랐습니다. 출품 랏의 품종은 카투라 · 카스티요, 가공은 허니입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 리바르도 마르티네스 고메스가 운영하는 커피 농장입니다. 카투라와 카스티요 품종을 허니 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 카투라·카스티요로 21위(87.02점)에 올랐습니다. 경매에서는 카페인랩에 낙찰되었습니다.",
 "varieties": "카투라 · 카스티요",
 "processes": "허니",
 "refs": [
@@ -41587,6 +41996,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"리바르도 마르티네스 고메스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41620,9 +42032,9 @@
 "La cruz"
 ],
 "producer": "ARTEMIO LIBARDO LOPEZ LOAIZA",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 4위(89.09)에 올랐습니다. 출품 랏의 품종은 카투라 · 카스티요 · 콜롬비아, 가공은 ANAEROBIC WASH · 아나이로빅 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 아르테미오 리바르도 로페스 로아이사가 운영하는 커피 농장입니다. 카투라, 카스티요, 콜롬비아 품종을 무산소 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 카투라·카스티요로 4위(89.09점)에 올랐고, 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 카투라·카스티요·콜롬비아로 12위(88.06점)에 올랐습니다. 경매에서는 페블 커피와 커브 스페셜티 커피에 낙찰되었습니다.",
 "varieties": "카투라 · 카스티요 · 콜롬비아",
-"processes": "ANAEROBIC WASH · 아나이로빅 워시드",
+"processes": "무산소 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -41687,6 +42099,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"아르테미오 리바르도 로페스 로아이사"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41720,7 +42135,7 @@
 "La Falda"
 ],
 "producer": "Jose Arcadio Caso",
-"story": "안티오키아에 있는 커피 농장입니다. CoE Colombia 2021에서 15위(87.82)에 올랐습니다. 출품 랏의 품종은 치로소, 가공은 워시드입니다.",
+"story": "콜롬비아 안티오키아 지역에서 호세 아르카디오 카소가 운영하는 커피 농장입니다. 치로소 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 치로소로 15위(87.82점)에 올랐습니다. 경매에서는 KVN 임포트 익스포트에 낙찰되었습니다.",
 "varieties": "치로소",
 "processes": "워시드",
 "refs": [
@@ -41760,6 +42175,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"호세 아르카디오 카소"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41793,7 +42211,7 @@
 "LA PALMA"
 ],
 "producer": "DUBERNEY CIFUENTES FAJARDO",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2022에서 9위(88.28)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 두베르네이 시푸엔테스 파하르도가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 9위(88.28점)에 올랐고, 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 워시드 가공 게이샤를 출품했습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "refs": [
@@ -41860,6 +42278,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"두베르네이 시푸엔테스 파하르도"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41893,7 +42314,7 @@
 "La Palma"
 ],
 "producer": "Pedro Miguel Echavarria",
-"story": "안티오키아에 있는 커피 농장입니다. CoE Colombia 2023에서 8위(89.39)에 올랐습니다. 출품 랏의 품종은 치로소, 가공은 워시드입니다.",
+"story": "콜롬비아 안티오키아 지역에서 페드로 미겔 에차바리아가 운영하는 커피 농장입니다. 치로소 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 치로소로 8위(89.39점)에 올랐습니다. 경매에서는 엘브골드(elbgold)에 낙찰되었습니다.",
 "varieties": "치로소",
 "processes": "워시드",
 "refs": [
@@ -41933,6 +42354,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"페드로 미겔 에차바리아"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41966,7 +42390,7 @@
 "LA PELOTA"
 ],
 "producer": "MARIA ROVIRA MUÑOZ DE BURBANO",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 6위(88.89)에 올랐습니다. 출품 랏의 품종은 핑크 버번, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 마리아 로비라 무뇨스 데 부르바노가 운영하는 커피 농장입니다. 핑크 버번 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 6위(88.89점)에 올랐습니다. 경매에서는 수프레모 커피에 낙찰되었습니다.",
 "varieties": "핑크 버번",
 "processes": "워시드",
 "refs": [
@@ -42006,6 +42430,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"마리아 로비라 무뇨스 데 부르바노"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42039,7 +42466,7 @@
 "La Fortuna"
 ],
 "producer": "Victor Feliz Ramirez Cruz",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 5위(89.09)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드 · 허니입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
+"story": "콜롬비아 우일라 지역에서 빅토르 펠리스 라미레스 크루스가 운영하는 커피 농장입니다. 게이샤 품종을 재배하며 워시드와 허니 방식으로 커피를 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 10위(88.39점)에 올랐고, 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 5위(89.09점)에 올랐습니다. 이어 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 22위(87.50점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드 · 허니",
 "refs": [
@@ -42129,6 +42556,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"빅토르 펠리스 라미레스 크루스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42225,9 +42655,9 @@
 "La Piragua"
 ],
 "producer": "Alexander Vargas Osorio",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 7위(88.86)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado · 핑크 버번, 가공은 워시드 · 아나이로빅 워시드입니다. 이 대회들에 모두 3개 랏을 올렸습니다.",
-"varieties": "Bourbon Rosado · 핑크 버번",
-"processes": "워시드 · 아나이로빅 워시드",
+"story": "콜롬비아 우일라 지역에서 알렉산데르 바르가스 오소리오가 운영하는 커피 농장입니다. 핑크 버번 품종을 재배하며 워시드와 무산소 워시드 방식으로 커피를 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 7위(88.86점)에 올랐고, 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 22위(87.00점)에 올랐습니다. 이어 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 핑크 버번으로 25위(87.28점)에 올랐습니다. 경매에서는 호누 카토 커피, 와타루(Wataru) 등 해외 로스터리에 낙찰되었습니다.",
+"varieties": "핑크 버번",
+"processes": "워시드 · 무산소 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -42315,6 +42745,9 @@
 }
 ],
 "auctionCount": 3,
+"producerHighlight": [
+"알렉산데르 바르가스 오소리오"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42486,7 +42919,7 @@
 "Las Palmas"
 ],
 "producer": "Adriana Patricia Mora Anacona",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 17위(87.68)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 아드리아나 파트리시아 모라 아나코나가 운영하는 커피 농장입니다. 버번 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 버번으로 17위(87.68점)에 올랐습니다. 경매에서는 KVN 임포트 익스포트에 낙찰되었습니다.",
 "varieties": "버번",
 "processes": "내추럴",
 "refs": [
@@ -42526,6 +42959,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아드리아나 파트리시아 모라 아나코나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42559,7 +42995,7 @@
 "Los Guayacanes"
 ],
 "producer": "Evelio Audias Lasso",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2023에서 15위(88.00)에 올랐습니다. 출품 랏의 품종은 카투라 치로소, 가공은 워시드입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 에벨리오 아우디아스 라쏘가 운영하는 커피 농장입니다. 카투라 치로소 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 카투라 치로소로 15위(88.00점)에 올랐습니다. 경매에서는 울핑 커피와 도리스 커피 랩에 낙찰되었습니다.",
 "varieties": "카투라 치로소",
 "processes": "워시드",
 "refs": [
@@ -42599,6 +43035,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에벨리오 아우디아스 라쏘"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42833,7 +43272,7 @@
 "Los Aguacates"
 ],
 "producer": "Doris Maria Cacais",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 4위(90.06)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니 · 내추럴입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 도리스 마리아 카카이스가 운영하는 커피 농장입니다. 게이샤 품종을 재배하며 허니와 내추럴 방식으로 커피를 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 4위(90.06점)에 올랐고, 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 내추럴 가공 게이샤를 출품했습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니 · 내추럴",
 "refs": [
@@ -42900,6 +43339,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"도리스 마리아 카카이스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42933,7 +43375,7 @@
 "LOS ANGELES"
 ],
 "producer": "Jose Ignacio Gomez Lopez",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 20위(87.07)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 호세 이그나시오 고메스 로페스가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 20위(87.07점)에 올랐습니다. 경매에서는 와타루(보일라 커피)에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "refs": [
@@ -42973,6 +43415,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"호세 이그나시오 고메스 로페스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43006,7 +43451,7 @@
 "Los Eucaliptos"
 ],
 "producer": "Edinson Ramirez Lopez",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 20위(87.39)에 올랐습니다. 출품 랏의 품종은 카투라, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 에딘손 라미레스 로페스가 운영하는 커피 농장입니다. 카투라 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 카투라로 20위(87.39점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "카투라",
 "processes": "워시드",
 "refs": [
@@ -43046,6 +43491,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에딘손 라미레스 로페스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43079,8 +43527,8 @@
 "Los Cachingos"
 ],
 "producer": "Blanca Rubys Lopez Ibata",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 20위(87.61)에 올랐습니다. 출품 랏의 품종은 Ají, 가공은 워시드입니다.",
-"varieties": "Ají",
+"story": "콜롬비아 우일라 지역에서 블랑카 루비스 로페스 이바타가 운영하는 커피 농장입니다. 아지(Ají) 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 아지(Ají)로 20위(87.61점)에 올랐습니다. 경매에서는 커피필(BPC)에 낙찰되었습니다.",
+"varieties": "아지(Ají)",
 "processes": "워시드",
 "refs": [
 {
@@ -43119,6 +43567,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"블랑카 루비스 로페스 이바타"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43152,7 +43603,7 @@
 "Los Palomos"
 ],
 "producer": "Leonardo Henao Triana",
-"story": "안티오키아에 있는 커피 농장입니다. CoE Colombia 2021에서 16위(87.68)에 올랐습니다. 출품 랏의 품종은 치로소, 가공은 워시드입니다.",
+"story": "콜롬비아 안티오키아 지역에서 레오나르도 에나오 트리아나가 운영하는 커피 농장입니다. 치로소 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 치로소로 16위(87.68점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "치로소",
 "processes": "워시드",
 "refs": [
@@ -43192,6 +43643,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"레오나르도 에나오 트리아나"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43432,7 +43886,7 @@
 "Manantiales del Frontino"
 ],
 "producer": "ANDRES FELIPE LONDOÑO MONTOYA",
-"story": "바예 델 카우카에 있는 커피 농장입니다. CoE Colombia 2022에서 12위(87.37)에 올랐습니다. 출품 랏의 품종은 카투라 · 버번, 가공은 내추럴입니다.",
+"story": "콜롬비아 바예 델 카우카 지역에서 안드레스 펠리페 론도뇨 몬토야가 운영하는 커피 농장입니다. 카투라와 버번 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 카투라·버번으로 12위(87.37점)에 올랐습니다. 경매에서는 메르칸타와 19그램스에 낙찰되었습니다.",
 "varieties": "카투라 · 버번",
 "processes": "내추럴",
 "refs": [
@@ -43472,6 +43926,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"안드레스 펠리페 론도뇨 몬토야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43541,7 +43998,7 @@
 "Monteverde"
 ],
 "producer": "Johan Gutierrez Falla",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 21위(87.56)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니입니다.",
+"story": "콜롬비아 톨리마 지역에서 요한 구티에레스 파야가 운영하는 커피 농장입니다. 게이샤 품종을 허니 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 21위(87.56점)에 올랐습니다. 경매에서는 다보브 스페셜티 커피와 커피미업에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니",
 "refs": [
@@ -43581,6 +44038,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"요한 구티에레스 파야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43614,7 +44074,7 @@
 "MONTREAL"
 ],
 "producer": "DUBERNEY CIFUENTES FAJARDO",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 1위(A)(90.61)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 4개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 두베르네이 시푸엔테스 파하르도가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 7위(88.37점)에 올랐고, 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 1위(1A·1B, 90.61점)에 올랐습니다. 이어 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 워시드 가공 게이샤를 출품했습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -43730,6 +44190,9 @@
 }
 ],
 "auctionCount": 4,
+"producerHighlight": [
+"두베르네이 시푸엔테스 파하르도"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44241,7 +44704,7 @@
 "Villa del Prado"
 ],
 "producer": "Javier Muñoz",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 19위(87.46)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 하비에르 무뇨스가 운영하는 커피 농장입니다. 버번 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 버번으로 19위(87.46점)에 올랐습니다. 경매에서는 칼디 커피 팜에 낙찰되었습니다.",
 "varieties": "버번",
 "processes": "내추럴",
 "refs": [
@@ -44281,6 +44744,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"하비에르 무뇨스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44314,7 +44780,7 @@
 "Zamora"
 ],
 "producer": "German Sanchez Peñuela",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 13위(88.00)에 올랐습니다. 출품 랏의 품종은 카투라, 가공은 워시드입니다.",
+"story": "콜롬비아 톨리마 지역에서 헤르만 산체스 페뉴엘라가 운영하는 커피 농장입니다. 카투라 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 카투라로 13위(88.00점)에 올랐습니다. 경매에서는 와타루(Wataru)에 낙찰되었습니다.",
 "varieties": "카투라",
 "processes": "워시드",
 "refs": [
@@ -44354,6 +44820,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"헤르만 산체스 페뉴엘라"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44387,7 +44856,7 @@
 "San Jose"
 ],
 "producer": "Consuelo Maria Garcia Marin",
-"story": "킨디오에 있는 커피 농장입니다. CoE Colombia 2021에서 11위(87.93)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니입니다.",
+"story": "콜롬비아 퀸디오 지역에서 콘수엘로 마리아 가르시아 마린이 운영하는 커피 농장입니다. 게이샤 품종을 허니 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 11위(87.93점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니",
 "refs": [
@@ -44427,6 +44896,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"콘수엘로 마리아 가르시아 마린"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44460,7 +44932,7 @@
 "Santa Ana"
 ],
 "producer": "Carlos Alberto Belalcazar",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2023에서 2위(A)(90.39)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 카를로스 알베르토 벨랄카사르가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 2위(2A·2B, 90.39점)에 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -44527,18 +44999,18 @@
 ],
 "buyersEn": [
 "MUSEO Co., Ltd.",
-"",
+"정헌식",
 "Haewool coffee",
-"",
+"블루문 커피",
 "Junto coffee roasters",
 "COFFEE HWA",
 "Birosocoffee (South Korea)"
 ],
 "buyersJa": [
 "MUSEO Co., Ltd.",
-"",
+"정헌식",
 "Haewool coffee",
-"",
+"블루문 커피",
 "Junto coffee roasters",
 "COFFEE HWA",
 "Birosocoffee (South Korea)"
@@ -44550,6 +45022,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"카를로스 알베르토 벨랄카사르"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44583,7 +45058,7 @@
 "SANTA HELENA"
 ],
 "producer": "ARY JOSE SOLIS",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 17위(87.15)에 올랐습니다. 출품 랏의 품종은 콜롬비아, 가공은 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 아리 호세 솔리스가 운영하는 커피 농장입니다. 콜롬비아 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 콜롬비아로 17위(87.15점)에 올랐습니다. 경매에서는 카페인랩에 낙찰되었습니다.",
 "varieties": "콜롬비아",
 "processes": "내추럴",
 "refs": [
@@ -44623,6 +45098,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아리 호세 솔리스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45517,9 +45995,9 @@
 "EL MIRADOR"
 ],
 "producer": "ALBA DIELA LOPEZ RIASCOS",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2022에서 15위(87.22)에 올랐습니다. 출품 랏의 품종은 카투라 · 콜롬비아 · 게이샤, 가공은 ANAEROBIC WASH · 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 알바 디엘라 로페스 리아스코스가 운영하는 커피 농장입니다. 카투라, 콜롬비아, 게이샤 품종을 재배하며 무산소 워시드와 워시드 방식으로 커피를 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 카투라·콜롬비아로 15위(87.22점)에 올랐고, 2025년 콜롬비아 랜드 오브 다이버시티(Land of Diversity) 경매에 워시드 가공 게이샤를 출품했습니다. 경매에서는 피조이 커피와 스튜디오 카페인에 낙찰되었습니다.",
 "varieties": "카투라 · 콜롬비아 · 게이샤",
-"processes": "ANAEROBIC WASH · 워시드",
+"processes": "무산소 워시드 · 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -45584,6 +46062,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"알바 디엘라 로페스 리아스코스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45617,7 +46098,7 @@
 "EL MIRADOR"
 ],
 "producer": "LUIS GUTIERREZ RODRIGUEZ",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2022에서 19위(87.13)에 올랐습니다. 출품 랏의 품종은 핑크 버번, 가공은 내추럴입니다.",
+"story": "콜롬비아 우일라 지역에서 루이스 구티에레스 로드리게스가 운영하는 커피 농장입니다. 핑크 버번 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 핑크 버번으로 19위(87.13점)에 올랐습니다. 경매에서는 와타루(골피 커피)에 낙찰되었습니다.",
 "varieties": "핑크 버번",
 "processes": "내추럴",
 "refs": [
@@ -45657,6 +46138,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"루이스 구티에레스 로드리게스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45759,7 +46243,7 @@
 "El Zafiro"
 ],
 "producer": "Nancy Liliana Maca Pinilla",
-"story": "카우카에 있는 커피 농장입니다. CoE Colombia 2021에서 3위(89.46)에 올랐습니다. 출품 랏의 품종은 카스티요, 가공은 내추럴입니다.",
+"story": "콜롬비아 카우카 지역에서 낸시 릴리아나 마카 피니야가 운영하는 커피 농장입니다. 카스티요 품종을 내추럴 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 카스티요로 3위(89.46점)에 올랐습니다. 경매에서는 칼디 커피 팜에 낙찰되었습니다.",
 "varieties": "카스티요",
 "processes": "내추럴",
 "awards": [
@@ -45802,6 +46286,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"낸시 릴리아나 마카 피니야"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45835,7 +46322,7 @@
 "El Cedral"
 ],
 "producer": "Ángel María Rojas Vásquez",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2023에서 3위(A)(90.33)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 톨리마 지역에서 앙헬 마리아 로하스 바스케스가 운영하는 커피 농장입니다. 게이샤 품종을 허니 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 공동 3위(3A·3B, 90.33점)에 올랐습니다. 경매에서는 페블 커피와 멜 커피 로스터스에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니",
 "awards": [
@@ -45901,6 +46388,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"앙헬 마리아 로하스 바스케스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45934,7 +46424,7 @@
 "El Cedro"
 ],
 "producer": "Servio Tulio Botina Quinayos",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 9위(88.57)에 올랐습니다. 출품 랏의 품종은 버번 · 핑크 버번, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 우일라 지역에서 세르비오 툴리오 보티나 키나요스가 운영하는 커피 농장입니다. 버번과 핑크 버번 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 버번으로 9위(88.57점)에 올랐고, 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 16위(87.17점)에 올랐습니다. 경매에서는 호누 카토 커피와 미커피에 낙찰되었습니다.",
 "varieties": "버번 · 핑크 버번",
 "processes": "워시드",
 "refs": [
@@ -46001,6 +46491,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"세르비오 툴리오 보티나 키나요스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46155,8 +46648,8 @@
 "El Casino"
 ],
 "producer": "Jose Elcías Martinez Guzmán",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2021에서 5위(89.39)에 올랐습니다. 출품 랏의 품종은 Bourbon Rosado, 가공은 워시드입니다.",
-"varieties": "Bourbon Rosado",
+"story": "콜롬비아 우일라 지역에서 호세 엘시아스 마르티네스 구스만이 운영하는 커피 농장입니다. 핑크 버번 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 핑크 버번으로 5위(89.39점)에 올랐습니다. 경매에서는 테라로사에 낙찰되었습니다.",
+"varieties": "핑크 버번",
 "processes": "워시드",
 "refs": [
 {
@@ -46195,6 +46688,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"호세 엘시아스 마르티네스 구스만"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46297,7 +46793,7 @@
 "El Cairo"
 ],
 "producer": "Lucas German Melo Pinchao",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2023에서 27위(87.11)에 올랐습니다. 출품 랏의 품종은 콜롬비아 · 티피카, 가공은 워시드입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 루카스 헤르만 멜로 핀차오가 운영하는 커피 농장입니다. 콜롬비아와 티피카 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 콜롬비아·티피카로 27위(87.11점)에 올랐습니다. 경매에서는 와타루(커피 카운티)에 낙찰되었습니다.",
 "varieties": "콜롬비아 · 티피카",
 "processes": "워시드",
 "refs": [
@@ -46337,6 +46833,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"루카스 헤르만 멜로 핀차오"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46370,7 +46869,7 @@
 "El Cachingo"
 ],
 "producer": "Edinson Ricardo Bravo Urbano",
-"story": "우일라에 있는 커피 농장입니다. CoE Colombia 2023에서 18위(87.89)에 올랐습니다. 출품 랏의 품종은 버번, 가공은 워시드입니다.",
+"story": "콜롬비아 우일라 지역에서 에딘손 리카르도 브라보 우르바노가 운영하는 커피 농장입니다. 버번 품종을 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 버번으로 18위(87.89점)에 올랐습니다. 경매에서는 와타루(보일라 커피)에 낙찰되었습니다.",
 "varieties": "버번",
 "processes": "워시드",
 "refs": [
@@ -46410,6 +46909,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"에딘손 리카르도 브라보 우르바노"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46604,7 +47106,7 @@
 "EL PORVENIR"
 ],
 "producer": "OSCAR EDUARDO REALPE",
-"story": "카우카에 있는 커피 농장입니다. CoE Colombia 2022에서 14위(87.35)에 올랐습니다. 출품 랏의 품종은 카스티요, 가공은 내추럴입니다.",
+"story": "콜롬비아 카우카 지역에서 오스카르 에두아르도 레알페가 운영하는 커피 농장입니다. 카스티요 품종을 내추럴 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 내추럴 가공 카스티요로 14위(87.35점)에 올랐습니다. 경매에서는 사루타히코 커피에 낙찰되었습니다.",
 "varieties": "카스티요",
 "processes": "내추럴",
 "refs": [
@@ -46644,6 +47146,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"오스카르 에두아르도 레알페"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46746,7 +47251,7 @@
 "EL JARDIN"
 ],
 "producer": "Jorge Elias Rojas Vasquez (lote 8)",
-"story": "톨리마에 있는 커피 농장입니다. CoE Colombia 2022에서 3위(89.43)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 허니입니다.",
+"story": "콜롬비아 톨리마 지역에서 호르헤 엘리아스 로하스 바스케스가 운영하는 커피 농장입니다. 게이샤 품종을 허니 방식으로 가공해 생산합니다. 2022년 콜롬비아 컵 오브 엑설런스(CoE)에서 허니 가공 게이샤로 3위(89.43점)에 올랐습니다. 경매에서는 오닉스 커피 랩에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "허니",
 "awards": [
@@ -46789,6 +47294,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"호르헤 엘리아스 로하스 바스케스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46960,7 +47468,7 @@
 "Obraje"
 ],
 "producer": "Pablo Andrés Guerrero Pérez",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2021에서 1위(A)(90.61)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 워시드입니다. 이 대회들에 모두 2개 랏을 올렸습니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 파블로 안드레스 게레로 페레스가 운영하는 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2021년 콜롬비아 컵 오브 엑설런스(CoE)에서 워시드 가공 게이샤로 공동 1위(1A·1B, 90.61점)에 올랐습니다. 경매에서는 KVN 임포트 익스포트에 낙찰되었습니다.",
 "varieties": "게이샤",
 "processes": "워시드",
 "awards": [
@@ -47026,6 +47534,9 @@
 }
 ],
 "auctionCount": 2,
+"producerHighlight": [
+"파블로 안드레스 게레로 페레스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47728,9 +48239,9 @@
 "Juan Martin"
 ],
 "producer": "Banexport",
-"story": "카우카에 있는 커피 농장입니다. CoE Colombia 2023에서 10위(88.83)에 올랐습니다. 출품 랏의 품종은 게이샤, 가공은 아나이로빅 워시드입니다.",
+"story": "콜롬비아 카우카 지역에서 반엑스포트(Banexport)가 운영하는 커피 농장입니다. 게이샤 품종을 무산소 워시드 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 워시드 가공 게이샤로 10위(88.83점)에 올랐습니다. 경매에서는 미커피에 낙찰되었습니다.",
 "varieties": "게이샤",
-"processes": "아나이로빅 워시드",
+"processes": "무산소 워시드",
 "refs": [
 {
 "t": "대회 결과",
@@ -47768,6 +48279,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"반엑스포트(Banexport)"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47801,9 +48315,9 @@
 "Juanambú"
 ],
 "producer": "Anayda Ximena Martinez Enriquez",
-"story": "나리뇨에 있는 커피 농장입니다. CoE Colombia 2023에서 9위(88.89)에 올랐습니다. 출품 랏의 품종은 카투라, 가공은 아나이로빅 허니입니다.",
+"story": "콜롬비아 남부 나리뇨 지역에서 아나이다 히메나 마르티네스 엔리케스가 운영하는 커피 농장입니다. 카투라 품종을 무산소 허니 방식으로 가공해 생산합니다. 2023년 콜롬비아 컵 오브 엑설런스(CoE)에서 무산소 허니 가공 카투라로 9위(88.89점)에 올랐습니다. 경매에서는 라바짜(1895 by Lavazza)에 낙찰되었습니다.",
 "varieties": "카투라",
-"processes": "아나이로빅 허니",
+"processes": "무산소 허니",
 "refs": [
 {
 "t": "대회 결과",
@@ -47841,6 +48355,9 @@
 }
 ],
 "auctionCount": 1,
+"producerHighlight": [
+"아나이다 히메나 마르티네스 엔리케스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48423,6 +48940,8 @@
 "varieties": "게이샤",
 "processes": "내추럴",
 "beanCount": 0,
+"story": "파나마 치리키 주 코르디예라 지역 해발 1,400m 지대에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48568,6 +49087,8 @@
 "varieties": "게이샤",
 "processes": "내추럴",
 "beanCount": 0,
+"story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48751,6 +49272,17 @@
 "varieties": "버본×게이샤",
 "processes": "내추럴",
 "beanCount": 0,
+"story": "엘리다 에스테이트로 잘 알려진 라마스투스 가문이 파나마 보케테 최북단 해발 1,600~1,750m 지대에서 운영하는 커피 농장입니다. 농장 부지 일부가 유네스코 세계자연유산인 라 아미스타드 국제공원(PILA) 안에 걸쳐 있으며, 산맥과 맞닿아 건기에도 비가 꾸준히 내리는 독특한 기후를 가지고 있습니다. 이러한 환경 덕분에 보케테의 다른 농장들과 개화 시기가 다르며, 버본과 게이샤 교배종 등을 내추럴 방식으로 가공해 생산합니다.",
+"producer": "라마스투스 가문 (윌포드 라마스투스)",
+"refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://lamastusfamilyestates.com/pages/luito-geisha-estates"
+}
+],
+"producerHighlight": [
+"라마스투스 가문"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48823,6 +49355,8 @@
 "varieties": "게이샤",
 "processes": "워시드",
 "beanCount": 0,
+"story": "파나마 티에라스 알타스 밤비토 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48983,6 +49517,10 @@
 "varieties": "게이샤",
 "processes": "내추럴",
 "beanCount": 0,
+"story": "파나마 티에라스 알타스 볼칸 지역 해발 1,600m 지대에서 마누엘 부락이 운영하는 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
+"producerHighlight": [
+"마누엘 부락"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49248,6 +49786,8 @@
 "varieties": "게이샤",
 "processes": "워시드 · 허니 · 내추럴",
 "beanCount": 0,
+"story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 재배하며 워시드, 허니, 내추럴 방식으로 커피를 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49284,6 +49824,8 @@
 "varieties": "카투라",
 "processes": "내추럴",
 "beanCount": 0,
+"story": "파나마 티에라스 알타스 볼칸 지역 해발 1,650m 지대에 자리한 커피 농장입니다. 카투라 품종을 내추럴 방식으로 가공해 생산합니다.",
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49615,9 +50157,22 @@
 "alias": [
 "Finca El Pergamino"
 ],
-"varieties": "버본 · 카투아이 · 게이샤",
-"processes": "내추럴 · 허니 · 워시드",
+"varieties": "게이샤 · 버번 · 카투아이",
+"processes": "내추럴 · 무산소 내추럴 · 허니 · 워시드 · 무산소 워시드",
 "beanCount": 0,
+"story": "파나마 치리키 티에라스 알타스 밤비토의 알토 데 로스 게라(Alto de los Guerra) 해발 1,800m 이상 고지대에서 루시치 게라 가족이 운영하는 농장입니다. 숲을 복원하며 유기농 방식으로 게이샤, 버번, 카투아이를 재배하고, 밀폐 탱크 발효와 아프리칸 베드·저온실 건조를 활용해 소규모 마이크로 랏으로 가공합니다. 2023년 아시아 시장에 처음 커피를 수출하면서 '엘 페르가미노' 브랜드로 본격적으로 알려졌습니다.",
+"producer": "루시치 게라 가족 (Lucich Guerra family)",
+"founded": "2023년 브랜드 출범",
+"elevation": "1,800m 이상",
+"refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://elpergamino.com.pa/"
+}
+],
+"producerHighlight": [
+"루시치 게라 가족"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49714,14 +50269,23 @@
 "Finca Los Cenizos"
 ],
 "varieties": "게이샤",
-"processes": "내추럴·무산소 내추럴",
+"processes": "내추럴 · 무산소 내추럴",
 "refs": [
+{
+"t": "SCAP 공식 프로필",
+"u": "https://scap-panama.com/finca-los-cenizos/"
+},
 {
 "t": "경매 기록",
 "u": "https://bestofpanama.auction/auction-2024"
 }
 ],
 "beanCount": 0,
+"story": "파나마 치리키 티에라스 알타스 세로 푼타의 화산 토양 협곡 지대에서 에스텔라 피티 가족이 직접 운영하는 커피 농장(Finca Los Cenizos)입니다. 게이샤 품종을 재배하며 내추럴과 무산소 내추럴 방식으로 커피를 가공해 생산합니다. 2024년 베스트 오브 파나마(BoP)에서 게이샤 내추럴 12위(92.50점)에 올랐고, 2026년에도 게이샤 내추럴 5위(94.88점)를 기록하며 꾸준히 상위권에 이름을 올리고 있습니다.",
+"producer": "핀카 로스 세니소스 (가족 운영 · 에스텔라 피티)",
+"producerHighlight": [
+"에스텔라 피티"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49947,9 +50511,22 @@
 "Corpachi Coffee Company"
 ],
 "elevation": "1,400~1,600m",
-"varieties": "ET-47",
-"processes": "슈퍼 내추럴",
+"varieties": "ET-47 · 파카마라",
+"processes": "슈퍼 내추럴 · 실험 내추럴",
 "beanCount": 0,
+"story": "파나마 보케테 해발 1,400~1,600m 지대에서 구티에레스 가문이 3대째 운영하던 낙농 목장을 커피 농장으로 바꾼 곳입니다. 2017년부터 에드가르 구티에레스가 방목지 일부에 커피나무를 심고 재생농업과 재조림 방식으로 밭을 가꾸고 있습니다. ET-47과 파카마라 등의 품종을 재배하며, 슈퍼 내추럴 같은 실험적인 내추럴 가공 방식으로 커피를 생산합니다.",
+"producer": "구티에레스 가문 (에드가르 구티에레스)",
+"founded": "2017년 커피 재배 전환",
+"refs": [
+{
+"t": "농장 참고 자료",
+"u": "https://createcoffeeroasters.com/product/corpachi-panama/"
+}
+],
+"producerHighlight": [
+"구티에레스 가문",
+"에드가르 구티에레스"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50175,9 +50752,19 @@
 "alias": [
 "Mount Totumas"
 ],
-"varieties": "게이샤",
-"processes": "워시드 계열",
+"varieties": "게이샤 · 티피카 · 카투라 · 카투아이 · 파카마라",
+"processes": "내추럴 · 무산소 내추럴 · 워시드",
 "beanCount": 0,
+"story": "파나마 치리키 티에라스 알타스의 140헥타르 규모 마운트 토투마스 운무림 보호구역 안, 해발 1,900m 지대에 자리한 농장입니다. 2008년 옛 목초지를 매입해 30헥타르를 다시 숲으로 가꾸면서 그 안에 6헥타르 규모의 커피밭을 조성해 게이샤, 티피카, 카투라, 카투아이, 파카마라를 친환경 방식으로 재배합니다. 2023년 베스트 오브 파나마(BoP) 게이샤 내추럴 1위와 2024년 6위에 이어, 2026년에도 게이샤 내추럴 7위(94.38점)와 게이샤 워시드 10위(94.00점)에 올랐습니다.",
+"founded": "2008년 목초지 매입·재조림",
+"elevation": "1,900m",
+"refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://www.totumascoffee.com/about"
+}
+],
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50214,6 +50801,15 @@
 "varieties": "게이샤",
 "processes": "내추럴 · 하프 워시드",
 "beanCount": 0,
+"story": "2017년 파나마 바루 화산 지대에 설립된 뒤 현재 파나마 전역에 여섯 곳의 농장으로 규모를 넓힌 게이샤 전문 농장입니다. 치리키 코르디예라 등 해발 1,900m 고지대에서 친환경·저탄소 방식으로 게이샤를 재배하며, 내추럴과 하프 워시드 방식으로 커피를 가공해 생산합니다.",
+"founded": "2017년",
+"refs": [
+{
+"t": "농장 공식 홈페이지",
+"u": "https://www.tierrablancacoffee.com/es"
+}
+],
+"producerHighlight": [],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50379,8 +50975,20 @@
 "Finca Maya"
 ],
 "varieties": "게이샤",
-"processes": "워시드",
+"processes": "워시드 · 내추럴",
 "beanCount": 0,
+"story": "파나마 보케테 알토 하라미요(Alto Jaramillo)에서 마르고트 푸엔테스와 마리오 기옌이 운영하는 커피 농장(Maya Coffee Estate)입니다. 게이샤 품종을 재배하며 워시드와 내추럴 방식으로 커피를 가공해 생산합니다. 2025년 베스트 오브 파나마(BoP)에서 카이로스(Kairós) 랏으로 94.75점을 받아 게이샤 내추럴 5위에 올랐고, 경매에서 국내 커피미업에 낙찰되었습니다.",
+"producer": "마르고트 푸엔테스 · 마리오 기옌 (Maya Coffee Estate)",
+"refs": [
+{
+"t": "SCAP 공식 프로필",
+"u": "https://scap-panama.com/maya-coffee/"
+}
+],
+"producerHighlight": [
+"마르고트 푸엔테스",
+"마리오 기옌"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50595,6 +51203,10 @@
 }
 ],
 "beanCount": 0,
+"story": "페루 남부 쿠스코 지역에서 윌프레도 아리아스 칸디아가 운영하는 커피 농장입니다. 버번과 게이샤 품종을 워시드 방식으로 가공해 생산합니다. 2024년 페루 컵 오브 엑설런스(CoE)에서 워시드 가공 버번·게이샤로 공동 2위(2A·2B, 90.21점)에 올랐습니다. 경매에서는 와타루와 스노우빈스에 낙찰되었습니다.",
+"producerHighlight": [
+"윌프레도 아리아스 칸디아"
+],
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",

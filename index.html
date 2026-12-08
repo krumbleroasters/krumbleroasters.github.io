@@ -646,6 +646,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .story2{margin:16px 0 0;padding:14px;background:#FFFDF6;border:1px solid #EADFCB;border-radius:12px}
   .story2 h3,.awards h3,.revbox h3{margin:0 0 8px;font-size:10.5px;font-weight:800;letter-spacing:.13em;color:#9A8F80;text-transform:uppercase}
   .story2 p{margin:0;font-size:12.5px;line-height:1.75;color:#3D372F;word-break:keep-all}
+  .story2 p strong{font-weight:700;color:#2A2620}
   /* 산지 정보(테루아) 패널 — 고도·수확기·토양·품종·가공·향미·동향 */
   .terra{margin:16px 0 0;padding:13px 13px 11px;background:#F7F4EC;border:1px solid #E6DDCD;border-radius:12px}
   .terra h3{margin:0 0 9px;font-size:10.5px;font-weight:800;letter-spacing:.13em;color:#9A8F80;text-transform:uppercase}
@@ -2529,11 +2530,46 @@ function terroirBlock(p) {
   </div>`;
 }
 
+/* 농장 이야기에서 생산자 이름만 굵게 (검수본의 producerHighlight).
+   먼저 HTML을 이스케이프한 뒤, 이스케이프된 글 안에서 그 이름과 정확히 같은 구간만 <strong>으로 감쌉니다.
+   이름은 정규식이 아니라 문자열 비교로 찾으므로 괄호·점·& 같은 글자가 들어 있어도 그대로 동작하고,
+   겹치는 구간은 하나로 합쳐 태그가 겹치지 않게 합니다. */
+function storyHtml(p) {
+  const text = esc((p && p.story) || "");
+  if (!text) return "";
+  const marks = Array.from(new Set(((p && p.producerHighlight) || [])
+    .map((s) => esc(String(s == null ? "" : s).trim()))
+    .filter((s) => s.length >= 2)));
+  if (!marks.length) return text;
+  const spans = [];
+  for (const m of marks) {
+    let from = 0, at;
+    while ((at = text.indexOf(m, from)) !== -1) {
+      spans.push([at, at + m.length]);
+      from = at + m.length;
+    }
+  }
+  if (!spans.length) return text;
+  spans.sort((a, b) => a[0] - b[0] || b[1] - a[1]);
+  const merged = [];
+  for (const s of spans) {
+    const last = merged[merged.length - 1];
+    if (last && s[0] <= last[1]) { if (s[1] > last[1]) last[1] = s[1]; }
+    else merged.push([s[0], s[1]]);
+  }
+  let html = "", pos = 0;
+  for (const [a, b] of merged) {
+    html += text.slice(pos, a) + "<strong>" + text.slice(a, b) + "</strong>";
+    pos = b;
+  }
+  return html + text.slice(pos);
+}
+
 function storyBlock(p) {
   if (!p.story) return "";
   return `<div class="story2">
     <h3>${p.kind === "farm" ? "농장 이야기" : "산지 이야기"}</h3>
-    <p>${esc(p.story)}</p>
+    <p>${storyHtml(p)}</p>
     ${factsBlock(p)}
   </div>`;
 }
