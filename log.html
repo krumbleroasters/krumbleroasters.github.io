@@ -1085,12 +1085,18 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
   }
   var WD = ["일", "월", "화", "수", "목", "금", "토"];
+  var WD_EN = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  var WD_JA = ["日", "月", "火", "水", "木", "金", "土"];
+  function uiLangNow() { return document.documentElement.getAttribute("data-lang") || "ko"; }
   function fmtDate(iso) {
     if (!iso) return "";
     var p = String(iso).split("-");
     if (p.length !== 3) return iso;
     var d = new Date(+p[0], +p[1] - 1, +p[2]);
-    return p[0] + "." + p[1] + "." + p[2] + " (" + WD[d.getDay()] + ")";
+    /* 요일도 화면 언어로 — 영어 Sun… / 일본어 日… */
+    var l = uiLangNow();
+    var wd = l === "en" ? WD_EN[d.getDay()] : l === "ja" ? WD_JA[d.getDay()] : WD[d.getDay()];
+    return p[0] + "." + p[1] + "." + p[2] + " (" + wd + ")";
   }
   function fmtShort(iso) {
     if (!iso) return "";
