@@ -312,7 +312,7 @@ window.CI_PROCESS = {
 "ja": "湿らせた生豆を高圧容器に入れ、液体に近い状態のCO2を通します。CO2がカフェインを溶かし、分離後は回収して再利用します。"
 },
 "cup": {
-"ko": "카페인 외 성분을 덜 건드려 원두의 향과 바디가 가장 잘 남는다고 평가됩니다. 다만 설비가 커 소량 로트에서는 보기 드뭅니다.",
+"ko": "카페인 외 성분을 덜 건드려 원두의 향과 바디가 가장 잘 남는다고 평가됩니다. 다만 설비가 커 소량 랏에서는 보기 드뭅니다.",
 "en": "It disturbs less beyond caffeine, so aroma and body are said to survive best; large equipment keeps it rare in small lots.",
 "ja": "カフェイン以外の成分をあまり触らないため、香りとボディが最も残ると評価されます。設備が大きいため少量ロットではまれです。"
 },
@@ -539,7 +539,7 @@ window.CI_PROCESS = {
 "ja": "ヨーグルトやバターのようなやわらかな酸味、クリーミーなボディ、桃やあんずの甘さ。苦味が減って飲みやすいです。"
 },
 "roast": {
-"ko": "산이 부드러워 중배전까지 안정적입니다. 다만 과발효된 로트는 배전 후반에 시큼한 냄새가 올라옵니다.",
+"ko": "산이 부드러워 중배전까지 안정적입니다. 다만 과발효된 랏은 배전 후반에 시큼한 냄새가 올라옵니다.",
 "en": "Soft acidity holds to medium. Over-fermented lots, though, throw a sour note late in the roast.",
 "ja": "酸がやわらかく中煎りまで安定します。ただし過発酵ロットは焙煎後半に酸っぱい臭いが上がります。"
 },
@@ -879,7 +879,7 @@ window.CI_PROCESS = {
 "ja": "エチオピアのグジ・イルガチェフェ、パナマのエリダ（ラマストゥス）。ラマストゥスは120時間発酵と5週間乾燥で知られます。"
 },
 "caution": {
-"ko": "ASD는 단체 표준이 아니라 생산자·수입사가 쓰는 이름입니다. 발효 4~10일, 건조 3~5주처럼 로트마다 숫자가 달라, 이름보다 숫자를 함께 봐야 합니다.",
+"ko": "ASD는 단체 표준이 아니라 생산자·수입사가 쓰는 이름입니다. 발효 4~10일, 건조 3~5주처럼 랏마다 숫자가 달라, 이름보다 숫자를 함께 봐야 합니다.",
 "en": "ASD is a producer and importer term, not a standard. Fermentation of four to ten days and drying of three to five weeks vary by lot, so read the numbers with the name.",
 "ja": "ASDは団体の標準ではなく、生産者や輸入業者が使う名称です。発酵4〜10日、乾燥3〜5週間のようにロットごとに数字が違うため、名前より数字も一緒に見る必要があります。"
 }
@@ -1982,7 +1982,7 @@ window.CI_PROCESS = {
 "ja": "精製ではなく表面の仕上げなので、カップの変化は小さいです。見た目がきれいになり、雑味が少し減る程度です。"
 },
 "roast": {
-"ko": "일반 생두와 같은 프로파일로 볶습니다. 다만 재건조가 덜 된 로트는 수분이 높아 초반 열량을 조금 줄입니다.",
+"ko": "일반 생두와 같은 프로파일로 볶습니다. 다만 재건조가 덜 된 랏은 수분이 높아 초반 열량을 조금 줄입니다.",
 "en": "Roast it like any green bean. If re-drying was incomplete, moisture runs high, so ease the early heat.",
 "ja": "通常の生豆と同じプロファイルで焙煎します。再乾燥が不十分なロットは水分が高いので、序盤の熱量を少し下げます。"
 },
