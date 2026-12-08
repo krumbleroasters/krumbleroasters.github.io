@@ -1384,6 +1384,7 @@
 "존 로드리게스"
 ],
 "terroir": "우일라 남부 아세베도 산 아돌포 · 안데스 중부 산맥 동사면 · 화산성 토양 · 잦은 안개와 큰 일교차",
+"tagline": "과일 모스토 공동발효로 빚는 우일라 3대째 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -1601,6 +1602,7 @@
 "피터슨 가족"
 ],
 "terroir": "보케테 팔미라·카냐스 베르데스 + 바루 화산 자락 자라미요",
+"tagline": "파나마 게이샤의 시대를 연 보케테의 전설",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -2910,6 +2912,7 @@
 "베르무데스 가족"
 ],
 "terroir": "카우카 피엔다모 협곡 · 화산성 토양 · 잦은 안개",
+"tagline": "열충격·더블 무산소 정밀 발효의 개척자",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -3174,6 +3177,7 @@
 "테디 김"
 ],
 "terroir": "치아파스 라스 마르가리타스 · 멕시코 남부 고지 · 에티오피아 원종 게이샤가 자리 잡은 밭",
+"tagline": "좌표까지 투명한 치아파스의 게이샤·SL28 전문 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -3299,6 +3303,7 @@
 "스테파노 엄"
 ],
 "terroir": "미나스 제라이스 남부 상 곤살루 두 사푸카이의 구릉 · 나무 절반가량을 그늘로 길러 해를 가림 · 화산성 토양",
+"tagline": "세계 바리스타 챔피언이 빚는 그늘 재배 브라질",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -3500,6 +3505,7 @@
 "올긴 가문"
 ],
 "terroir": "칼리 피친데 · 파라요네스 데 칼리 국립공원 기슭 · 구름숲",
+"tagline": "수단 루메·에우헤니오이데스로 WBC를 석권한 희귀 품종의 보고",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -3720,6 +3726,7 @@
 "다예 벤사"
 ],
 "terroir": "봄베 산맥 고지 · 큰 일교차로 늦게 익는 체리 · 붉은 화산성 토양",
+"tagline": "봄베 산맥 2,300m 고지의 단단한 소립 74158 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -4294,6 +4301,7 @@
 "루이스 노르베르투 파스코알"
 ],
 "terroir": "세라두 미네이루 파트로시니우 · 평지와 완만한 구릉 · 건기가 수확기와 겹침 · 커피밭 70% 관개",
+"tagline": "560여 구획을 정밀 관리하는 세계 첫 B콥 커피 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -4437,6 +4445,7 @@
 "엑토르 보니야"
 ],
 "terroir": "타라수 산 마르코스 · 화산성 토양 · 고지",
+"tagline": "CoE 두 차례 1위, 타라수 마이크로밀의 원조",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -4489,6 +4498,7 @@
 "호세 다비드 포사다"
 ],
 "terroir": "메데인 로데오 알토 · 안티오키아 산간 · 도시와 가까운 고도 1,650~2,000m 밭",
+"tagline": "10년 배양 '마더 브로스'로 빚는 메데인의 과일 공동발효",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -4545,6 +4555,7 @@
 "브라이안 알베아르"
 ],
 "terroir": "아세베도 산 아돌포 · 우일라 남부 산간 · 과수 그늘과 계곡 안개",
+"tagline": "60여 농가와 4대째 이어가는 아세베도 과일 발효 허브",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -4646,6 +4657,7 @@
 "레이첼 새뮤얼"
 ],
 "terroir": "원생림 그늘 · 적갈색 양토 · 벤치 마지 고지",
+"tagline": "고리 게샤 원생림 곁에서 자라는 야생 게이샤의 계보",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-hand-sorting.jpg",
@@ -4698,6 +4710,7 @@
 "기롤라 가문"
 ],
 "terroir": "산살바도르 화산 자락 · 화산재 토양",
+"tagline": "1886년부터 산살바도르 화산 자락을 지켜온 기롤라 가문",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -4790,6 +4803,7 @@
 "호세 우리베 라쏘"
 ],
 "terroir": "우일라 피탈리토 브루셀라스 · 노르만디아 마을",
+"tagline": "긴 무산소 발효와 시드라로 WBC 우승을 이끈 라쏘 가문",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -4950,6 +4964,7 @@
 "trend": "소농이 직접 수출하며 자기 이름으로 랏을 내는 새 세대의 대표 사례입니다.",
 "producerHighlight": [],
 "terroir": "벤사 동쪽 고지 · 그늘 건조 · 반원생림",
+"tagline": "2024 CoE 공동 1위, 벤사 고지 소농 직수출의 상징",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -5041,6 +5056,7 @@
 "오스카르 차콘"
 ],
 "terroir": "포아스 화산 기슭 사바니야 데 알라후엘라",
+"tagline": "지진 위기를 기회로 바꾼 포아스 화산 허니·내추럴의 선구자",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -5143,6 +5159,7 @@
 "producerHighlight": [
 "압디아스 라쏘 무뇨스"
 ],
+"tagline": "2022 CoE 공동 2위(90.02점), 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -5195,6 +5212,7 @@
 "producerHighlight": [
 "유진 알티에리"
 ],
+"tagline": "보케테 알토 리노·키엘에서 사토리·니르바나를 빚는 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -5285,6 +5303,7 @@
 "trend": "무산소·카보닉 매서레이션 실험으로 지역 대회 상위에 꾸준히 오릅니다.",
 "producerHighlight": [],
 "terroir": "산타 로사 데 리마 엘 카리살 · 안아카페 지역",
+"tagline": "무산소·카보닉 매서레이션으로 지역 대회를 누비는 산타 로사 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -5775,6 +5794,7 @@
 "SNAP"
 ],
 "terroir": "웨스트 아르시 고지 · 수확기 이슬비 · 유기농 재배",
+"tagline": "웨스트 아르시 800여 소농의 과일향·홍차 결 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-warehouse-bags.jpg",
@@ -5891,6 +5911,7 @@
 "데게푸 물루게타"
 ],
 "terroir": "아르베고나 고지 · 큰 일교차 · 유기질 많은 토양",
+"tagline": "트럭 운전사에서 CoE 상위권까지, 부르사 다크룸 건조의 주역",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -5984,6 +6005,7 @@
 "trend": "74158 단일 품종 랏과 무산소 계열로 벤사 고지의 기준을 보여 주는 스테이션입니다.",
 "producerHighlight": [],
 "terroir": "봄베 칠라카·케라모 사이 고지 · 낮은 습도 · 큰 일교차",
+"tagline": "해발 2,400m 벤사 최고 고지대의 74158 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -6148,6 +6170,7 @@
 "이사벨 로하스"
 ],
 "terroir": "브룬카 치리포 산지 · 세로 데 라 무에르테와 세로 치리포 사이 · 보호림에 둘러싸인 고지",
+"tagline": "물을 쓰지 않는 허니·내추럴로 치리포를 알린 가족 마이크로밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -6241,6 +6264,7 @@
 "프랑키 오요스"
 ],
 "terroir": "피탈리토 계곡 · 우일라 남부 화산성 토양 · 구름이 잦아 일조량이 적고 체리가 천천히 익는 환경",
+"tagline": "다단계 효모 발효로 달콤한 컵을 빚는 피탈리토 3대째 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -6327,6 +6351,7 @@
 "아모루소 가족"
 ],
 "terroir": "보케테 · 바루 화산 자락",
+"tagline": "1929년 첫 수출과 시폰 선별의 역사, 2026 BoP 1위 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_farm",
@@ -6434,6 +6459,7 @@
 "라마스투스 가족"
 ],
 "terroir": "보케테 알토 키엘 · 바루 화산 국립공원 인접",
+"tagline": "바루 화산 2,000m 고지, BoP 워시드·내추럴 동시 석권의 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -6505,6 +6531,7 @@
 "알레한드로 모랄레스",
 "프레디"
 ],
+"tagline": "1963년 산 페드로 넥타에서 이어온 모랄레스 가문의 자부심",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -6589,6 +6616,7 @@
 "아기에레 가족"
 ],
 "terroir": "우에우에테낭고 라 리베르타드 · 석회질 토양 · 그늘 재배",
+"tagline": "CoE 1위만 8회 이상, 석회질 고지가 빚은 과테말라의 기준",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -6749,6 +6777,7 @@
 "베켈레 카차라 가문"
 ],
 "terroir": "봄베 산맥 남쪽 고지 · 화산회 토양 · 반원생림",
+"tagline": "봄베 산맥 남쪽 고지에 스테이션이 모인 벤사의 신흥 강자",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-green-sorting.jpg",
@@ -6810,6 +6839,7 @@
 "네구세 데벨라"
 ],
 "terroir": "반(半)원생림의 엔세트·그늘나무 아래 · 게데오 문화경관",
+"tagline": "세라믹 발효조로 게뎁 마이크로 랏의 기준을 세운 SNAP 첫 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-depulper.jpg",
@@ -6912,6 +6942,7 @@
 "볼레두 커피"
 ],
 "terroir": "원생림 그늘(비르비라·아카시아) · 강가의 붉은 점토 · 큰 일교차",
+"tagline": "원생림 그늘 아래 가장 늦게 익는 게뎁 1,000여 소농의 커피",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -7406,6 +7437,7 @@
 "producerHighlight": [
 "카페 솔리스 앤 코르데로(Cafe Solis&Cordero S.A.)"
 ],
+"tagline": "CoE 실험 부문 2년 연속 1위, 캔디 내추럴 카투아이의 강자",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7554,6 +7586,7 @@
 "호세 우리베 라쏘"
 ],
 "terroir": "우일라 피탈리토 · 브루셀라스 계곡",
+"tagline": "아버지의 첫 농장 이름을 이어 모스토 발효를 펼치는 피탈리토 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7643,6 +7676,7 @@
 "아케 수완노"
 ],
 "terroir": "치앙마이 도이 사켓 텝사뎃 반 매 톤 루앙 · 계곡 숲에 둘러싸인 고지 · 연중 서늘한 기후",
+"tagline": "32도 저온 건조와 이중 무산소로 태국 스페셜티를 연 주얼 시리즈",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7736,6 +7770,7 @@
 "메네세스 남매"
 ],
 "terroir": "치말테낭고 아카테낭고 고지 · 화산성 토양",
+"tagline": "1904년부터 4대째, 30여 품종을 나노 랏으로 빚는 아카테낭고 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -7865,6 +7900,7 @@
 "후안 디에고"
 ],
 "terroir": "팔렌시아 산지 · 사유 산림 보호구역 · 화산성 토양",
+"tagline": "350헥타르 사유 보호림을 품은 CoE 4회 우승 팔렌시아 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8048,6 +8084,7 @@
 "producerHighlight": [
 "니구세 질로 디마"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.41점), 남부 에티오피아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8109,6 +8146,7 @@
 "SNAP"
 ],
 "terroir": "첼베사 안쪽 골짜기 · 반원생림 · 붉고 부식질 많은 토양",
+"tagline": "게뎁 고지 첼베사 안쪽, 세라믹 발효조로 빚는 맑은 마이크로 랏",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -8494,6 +8532,7 @@
 "바르가스 가문"
 ],
 "terroir": "알라후엘라 카리살 · 포아스·바르바 화산 기슭",
+"tagline": "1919년부터 6대째 이어온 포아스·바르바 화산 마이크로밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8570,6 +8609,7 @@
 "producerHighlight": [
 "에드문도 알베아르 토로"
 ],
+"tagline": "2022 CoE 11위에 오른 우일라 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8663,6 +8703,7 @@
 "호안 베르가라"
 ],
 "terroir": "아세베도 산 이시드로 · 우일라 남부 화산성 토양 · 구름 낀 계곡의 완만한 경사",
+"tagline": "2026 WBC 우승 원두를 배출한 아세베도 베르가라 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8721,6 +8762,7 @@
 "오스카"
 ],
 "terroir": "브루셀라스 엘 디아만테 · 우일라 남부 산지 · 자체 밀·포장 시설을 갖춘 농장",
+"tagline": "2005 CoE 1위 유산 위에 열충격·저카페인까지 여는 발효 연구소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -8815,6 +8857,7 @@
 "리카르도·빅토리아 코이네르 부녀"
 ],
 "terroir": "보케테 엘 살토 구름숲 · 코토와 농장 구획",
+"tagline": "1913년 코토와 농장 구름숲 속 게이샤 핵심 고지 구획",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -9141,6 +9184,7 @@
 "곤살로 후안 차베스 에스칼란테"
 ],
 "terroir": "우에우에테낭고 텍티탄 사쿰바 · 숲에 둘러싸인 고지 · 쿠추마타네스 산맥",
+"tagline": "해발 2,100m 텍티탄 0.44헥타르 숲 그늘에서 빚은 소농의 정성",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -9191,6 +9235,7 @@
 "trend": "안티구아 생산자협회(APCA) 회원으로 소농 체리를 모아 가공하는 커뮤니티 블렌드까지 만들며 물류·인증을 함께 챙깁니다.",
 "producerHighlight": [],
 "terroir": "안티구아 산 로렌조 엘 쿠보 · 아구아 화산 자락 · 화산성 양토 · 안티구아 원산지 명칭 지역",
+"tagline": "1842년부터 아구아 화산 자락을 지켜온 안티구아의 전통 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -10066,6 +10111,7 @@
 "사발라"
 ],
 "terroir": "누에바 세고비아 디필토 · 소농 밭",
+"tagline": "2026 CoE 워시드 1위, 3대째 농학자의 무산소·게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -10177,6 +10223,7 @@
 "루이스 알베르토 바야다레스 몬카다"
 ],
 "terroir": "디필토-할라파 산맥 · 모손테 키술리 아리바 · 구아바·소나무 그늘",
+"tagline": "구아바·소나무 그늘 아래 4대째 농학자가 빚는 모손테의 명품",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -10233,6 +10280,7 @@
 "서필훈"
 ],
 "terroir": "누에바 세고비아 모손테 엘 피나베테 · 로스 아라도스",
+"tagline": "한국 커피리브레가 모손테에서 직접 가꾸는 구획별 희귀 품종 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -10468,6 +10516,7 @@
 "갈로 모랄레스"
 ],
 "terroir": "피친차 산 호세 데 미나스 · 안데스 북부 협곡 · 구아나바나와 감귤이 함께 자라는 혼농지",
+"tagline": "피친차 80년 가족 농장에서 실험하는 시드라·티피카 메호라도",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -10527,6 +10576,7 @@
 "다예 벤사"
 ],
 "terroir": "아르베고나 고지 · '비옥한 땅, 뿌리 많은 땅'이라는 이름값의 숲",
+"tagline": "2020 CoE 2·3위를 배출한 아르베고나 2,400m 숲 고지 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-depulper.jpg",
@@ -10589,6 +10639,7 @@
 "다예 벤사"
 ],
 "terroir": "봄베 마을과 봄베 산 사이 · 원생림 그늘 · 엔세트",
+"tagline": "1,500여 농가의 체리를 모으는 다예 벤사의 상징적 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-depulper.jpg",
@@ -10648,6 +10699,7 @@
 "이스라엘 데그파"
 ],
 "terroir": "구지 고지 · 투로 강가 · 원생 그늘 · 반원생림",
+"tagline": "투로 강 원생림 2,350m 고지, 구지 내추럴 실험의 무대",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -10703,6 +10755,7 @@
 "trend": "구지 안에서도 우라가 특유의 부드러운 산미를 보여 주는 스테이션입니다.",
 "producerHighlight": [],
 "terroir": "우라가의 숲과 구릉 · 붉은 고지 토양",
+"tagline": "우라가 1,200 소농이 무농약으로 가꾸는 깨끗한 워시드 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-green-sorting.jpg",
@@ -11242,6 +11295,7 @@
 "A.S. 친나오아"
 ],
 "terroir": "카르나타카 쿠르그 남부 폴리베타 · 그늘 재배",
+"tagline": "1940년 독립운동가 가문이 이어온 쿠르그 폴리베타 로부스타 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11429,6 +11483,7 @@
 "producerHighlight": [
 "테레사 데 헤수스 오스피나 데 로드리게스"
 ],
+"tagline": "2021 CoE 14위에 오른 우일라 허니 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11505,6 +11560,7 @@
 "producerHighlight": [
 "이스라엘 에르난데스"
 ],
+"tagline": "2023 CoE 7위에 오른 톨리마 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11589,6 +11645,7 @@
 "빌톤 베니테스"
 ],
 "terroir": "카우카 피엔다모 · 로스 아라도스 마을",
+"tagline": "카우카 피엔다모 로스 아라도스의 또 다른 개척자, 빌톤 베니테스 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11642,6 +11699,7 @@
 "에스나이데르 오르테가 고메스"
 ],
 "terroir": "산 아구스틴 세비야 · 마시소 콜롬비아노 인근 산지 · 서늘한 기온과 완만한 경사",
+"tagline": "참나무 통과 옹기 발효를 되살린 산 아구스틴 60년 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11710,6 +11768,7 @@
 },
 "beanCount": 3,
 "producerHighlight": [],
+"tagline": "응고롱고로 분화구 곁 야생동물 보호구역을 품은 1920년대 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -11986,6 +12045,7 @@
 "trend": "호수를 지키는 유기농 재배를 조합의 목표로 내세웁니다.",
 "producerHighlight": [],
 "terroir": "솔롤라 아티틀란 호수 화산 자락 · 유기농",
+"tagline": "유기농 커피로 아티틀란 호수를 지키는 마야 키체 소농 협동조합",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -12023,6 +12083,7 @@
 "beanCount": 2,
 "story": "과테말라 프라이하네스 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "과테말라 프라이하네스의 깨끗한 워시드 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -12804,6 +12865,7 @@
 "마르셀루·플라비우·리비우 형제"
 ],
 "terroir": "돔 비소주 · 만티케이라 지맥 · 돌 많은 토양과 4개 미소 테루아 · 110헥타르",
+"tagline": "2025 CoE 2위, 만티케이라 지맥 1,300m 돌밭의 펄프드 내추럴",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -12857,6 +12919,7 @@
 "툴리오 준케이라"
 ],
 "terroir": "미나스 제라이스 남부 헬리오도라 · 만티케이라 지맥의 구릉",
+"tagline": "150년 준케이라 가문과 대학 연구진이 빚은 그늘 발효·저온 건조",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -12909,6 +12972,7 @@
 "마누엘 알베르토 로메로 산체스"
 ],
 "terroir": "차과르팜바(로하) · 오전 햇살과 오후 안개가 번갈아 드는 미기후 · 체리가 천천히 익는 환경",
+"tagline": "오후 짙은 안개가 키운 로하 차과르팜바의 게이샤 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -12968,6 +13032,7 @@
 "우비트 베켈레"
 ],
 "terroir": "엔세트 그늘 · 게뎁 최대 규모의 건조장(3.5헥타르)",
+"tagline": "건조대 400개를 갖춘 게뎁 최대 규모 여성·지역 친화 건조장",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -13027,6 +13092,7 @@
 "방코 고티티"
 ],
 "terroir": "게뎁 동쪽 능선 · 엔세트·원생 그늘 · 1~2헥타르 커피밭",
+"tagline": "엔세트 원생 그늘 아래 무농약으로 자라는 게뎁 능선 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -13161,6 +13227,7 @@
 "프림로즈 커피"
 ],
 "terroir": "토라초 강가 · 그늘 건조대 190개 · 실험 발효조 10기",
+"tagline": "'꽃이 피어나라', AFCA 수상 경력의 예가체프 토라초 강변 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-green-sorting.jpg",
@@ -13366,6 +13433,7 @@
 "레인저 인더스트리 앤 트레이딩"
 ],
 "terroir": "예가체프 마을 북쪽 고지 · 원생림 그늘 · 큰 일교차",
+"tagline": "2000년대 초 예가체프 과일향 내추럴의 물꼬를 튼 역사적 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-hand-sorting.jpg",
@@ -13497,6 +13565,7 @@
 "훈쿠테 협동조합"
 ],
 "terroir": "달레 고지 · 0.5~5헥타르 소농 · 헥타르당 1,500그루 안팎",
+"tagline": "2,100여 조합원이 시다마 달레 고지에서 빚는 깨끗한 더블 워시드",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-hand-sorting.jpg",
@@ -13568,6 +13637,7 @@
 "로베르토 피멘텔",
 "애니 루스"
 ],
+"tagline": "산살바도르 분화구 사면에서 절수 허니·내추럴을 빚는 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -13917,6 +13987,7 @@
 }
 ],
 "producerHighlight": [],
+"tagline": "키리냐가 기추구 소농들의 체리를 모으는 워시드 팩토리",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -13973,6 +14044,7 @@
 "오타야 파머스 협동조합"
 ],
 "terroir": "니에리 오타야 루키라 마을 · 무무에·투티 강 사이 · 붉은 화산성 토양",
+"tagline": "1979년부터 아베르다레 두 강 사이를 지켜온 니에리 오타야 웻밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14066,6 +14138,7 @@
 "로헤르 우레냐"
 ],
 "terroir": "타라수 로스 산토스 · 코스타리카에서 가장 높은 마이크로밀 · 밤이 차가워 발효가 천천히 진행",
+"tagline": "해발 2,100m 코스타리카 최고 고지, 보호림 속 허니 전문 마이크로밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14114,6 +14187,7 @@
 "알레한드라 에르난데스 솔라노"
 ],
 "terroir": "로스 산토스 산지 · 타라수 인근 고도 1,800m · 그늘 재배",
+"tagline": "당밀 같은 단맛과 캐모마일 향, 로스 산토스 여성 생산자의 블랙 허니",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14152,6 +14226,7 @@
 "trend": "카우카 남부 소농 농장으로, 요즘은 랏 단위로 팔립니다.",
 "producerHighlight": [],
 "terroir": "카우카 아르헬리아 산지",
+"tagline": "카우카 남부 아르헬리아 고지의 부드러운 카투라·카스티요 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14204,6 +14279,7 @@
 "리고베르토 에레라"
 ],
 "terroir": "카이세도니아 · 서부 산맥 계곡 · 농장을 가로지르는 개울과 대나무 숲 · 구름이 머무는 비탈",
+"tagline": "만델라·CGLE-17까지 시험하는 카페 그란하 라 에스페란사의 품종 실험장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14307,6 +14383,7 @@
 "producerHighlight": [
 "하롤 벨라스코"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 16위, 카우카 발보아 무산소 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14471,6 +14548,7 @@
 "네스토르 라소"
 ],
 "terroir": "아세베도(우일라) 산지 · 소농 밭의 체리를 모아 가공",
+"tagline": "소농 누구나 정밀 발효에 닿도록 연 아세베도 공동 가공 허브",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14523,6 +14601,7 @@
 "엔리케 바스케스"
 ],
 "terroir": "나리뇨 산지 · 그늘 재배 · 조류 친화·열대우림연맹 인증 · 181헥타르",
+"tagline": "1900년부터 5대째 이어온 나리뇨 1,900m 그늘 재배 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14575,6 +14654,7 @@
 "호세 델 마르 오르도녜스"
 ],
 "terroir": "산 아구스틴 라 에스페란사 · 2,000m에 닿는 고지대의 마지막 커피 밭 · 서늘한 산악 기후",
+"tagline": "해발 2,000m 문턱에서 허니 가공을 고집하는 산 아구스틴 소농",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14627,6 +14707,7 @@
 "하이로 아르실라"
 ],
 "terroir": "아르메니아(킨디오) · 커피 축 지대 · 그늘 나무와 화산성 토양",
+"tagline": "하이로 아르실라의 농장 중 치로소·게이샤 실험을 맡은 킨디오 밭",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14665,6 +14746,7 @@
 "trend": "북부 고지의 소농 랏이 스페셜티 시장에 들어갑니다.",
 "producerHighlight": [],
 "terroir": "치앙마이 도이 인타논 산자락 · 고지 · 서늘한 기후",
+"tagline": "치앙마이 최고봉 자락 서늘한 고지 마을들이 가꾸는 단정한 커피",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14772,6 +14854,7 @@
 }
 ],
 "producerHighlight": [],
+"tagline": "브릭스 측정부터 AI 광학 선별까지, 하라미요의 첨단 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14809,6 +14892,7 @@
 "beanCount": 2,
 "story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "치리키 보케테에서 내추럴 게이샤를 빚는 소규모 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -14907,6 +14991,7 @@
 "라티보르"
 ],
 "terroir": "산타 클라라 · 라 아미스타드 국제공원 인접 원시림 그늘",
+"tagline": "300여 종의 새가 깃든 원시림, 파나마 마라고지페 첫 재배 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15028,6 +15113,7 @@
 "이틀레르 탄탈리안 발키",
 "요니세르 메고 실바"
 ],
+"tagline": "2024·2026 페루 CoE에 나란히 이름을 올린 동명 두 농장의 기록",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15080,6 +15166,7 @@
 "에프라인 카르와요클료 살바도르"
 ],
 "terroir": "카하마르카 산이그나시오 · 안데스 동사면 고지 · 유기농 관행",
+"tagline": "2017 페루 CoE 2위, 치리노스 자연림 위 2헥타르 가족 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15184,6 +15271,7 @@
 "producerHighlight": [
 "프레디 모랄레스"
 ],
+"tagline": "'마법의 폭포', 쿠추마타네스 2,000m 사면의 3헥타르 게이샤 밭",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15236,6 +15324,7 @@
 "샤프스 형제"
 ],
 "terroir": "코반 산 페드로 카르차 포콜라 · 알타 베라파스의 서늘하고 습한 기후 · 점토질 양토",
+"tagline": "비 많은 코반 기후를 2단계 건조로 극복한 4대째 샤프스 형제 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -15915,6 +16004,7 @@
 "beanCount": 1,
 "story": "멕시코 남부 치아파스 지역에 자리한 커피 농장입니다. 카투라 품종을 재배하며, 내추럴 방식의 디카페인 커피를 생산합니다.",
 "producerHighlight": [],
+"tagline": "치아파스 남부에서 빚는 카투라 내추럴 디카페인 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16030,6 +16120,7 @@
 "페르난도 카예"
 ],
 "terroir": "카라나바이 로아이사 · 원시림과 뒤섞인 혼농림 · 코아티와 새가 체리를 옮기는 생태계",
+"tagline": "에스메랄다 출신이 원시림에 일군 볼리비아 대통령배 1위 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16137,6 +16228,7 @@
 "producerHighlight": [
 "오타비아누 리베이루"
 ],
+"tagline": "1937년부터 만티케이라 구릉에서 이어온 옐로 버번 가문 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16175,6 +16267,7 @@
 "trend": "바이아의 대농장으로, 랏 단위 선별 유통이 늘었습니다.",
 "producerHighlight": [],
 "terroir": "바이아 고원",
+"tagline": "바이아 고원에서 랏별로 선별하는 둥근 단맛의 카투아이·카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16227,6 +16320,7 @@
 "루시아 마리아 다 시우바 디아스"
 ],
 "terroir": "상 세바스티앙 다 그라마 · 미나스 남부와 닿은 구릉지 · 낮에 볕이 많고 밤은 서늘한 기후",
+"tagline": "950~1,450m 고저차가 빚은 드문 산미의 상파울루 마이크로 랏 대농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16327,6 +16421,7 @@
 "페레이라"
 ],
 "terroir": "카르무 지 미나스 · 만티케이라 지맥의 고도 높은 구릉 · 만티케이라 지 미나스 원산지 명칭(D.O.) 안",
+"tagline": "CoE 95.85점 신화의 페레이라 가문, 4대째 카르무 지 미나스 명가",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -16441,6 +16536,7 @@
 "세르비오 곤살레스"
 ],
 "terroir": "킬랑가 라스 아라다스 · 야쿠리 국립공원 인접 · 우안코코야 계곡의 고지",
+"tagline": "2022 타사 도라다 1위, 야쿠리 국립공원 곁 22브릭스 정밀 수확 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16642,6 +16738,7 @@
 "producerHighlight": [
 "아베고나 두완초"
 ],
+"tagline": "2026 베스트 오브 에티오피아 3·6위, 시다마 74158·74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16734,6 +16831,7 @@
 "trend": "우라가에서 600여 소농의 체리를 받는 큰 웻밀로, 선별 랏을 따로 내는 방식으로 알려졌습니다.",
 "producerHighlight": [],
 "terroir": "우라가 고지 · 계곡 숲 · 붉은 화산성 토양",
+"tagline": "해발 2,290m 우라가 600여 소농의 호기·혐기 복합 발효 웻밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16791,6 +16889,7 @@
 "투레 와지"
 ],
 "terroir": "우라가 고지 · 젊은 커피나무 · 화산성 토양",
+"tagline": "구지 우라가 2,400m 고지의 72시간 저온 무산소 발효 스테이션",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -16891,6 +16990,7 @@
 "trend": "대나무 건조대를 직접 쪼개 평평하게 만드는 등 관리로 구지 내추럴의 기준을 세웠습니다.",
 "producerHighlight": [],
 "terroir": "함벨라 와메나의 원생림 · 붉은 갈색 토양 · 구지에서 비교적 따뜻한 편",
+"tagline": "대나무 건조대 181개로 천천히 말리는 함벨라 와메나 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -16963,6 +17063,7 @@
 "producerHighlight": [
 "벨라이네 베리소 야바토"
 ],
+"tagline": "2024 CoE 15위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17025,6 +17126,7 @@
 "에사야스 베리소"
 ],
 "terroir": "구지 서쪽 고지 · 31헥타르 농장과 이웃 밭 · 낮 동안 강한 햇볕",
+"tagline": "한낮 그늘막 건조로 빚는 함벨라 부쿠 마을 농장·스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -17101,6 +17203,7 @@
 "producerHighlight": [
 "비르하누 디도 아와초"
 ],
+"tagline": "2021 CoE 19위에 오른 게뎁 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17242,6 +17345,7 @@
 "producerHighlight": [
 "사무엘 제리훈 벨라추"
 ],
+"tagline": "2022·2024 CoE 5·8위, 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17302,6 +17406,7 @@
 "테스파예 베켈레"
 ],
 "terroir": "오도 샤키소의 화산성 토양 · 원생림 그대로의 그늘 · 낙엽 퇴비",
+"tagline": "구지 대형 산불 뒤 재조림으로 태어난 테스파예 베켈레의 숲 농장",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-depulper.jpg",
@@ -17415,6 +17520,7 @@
 "producerHighlight": [
 "아베베 헤위소 위초"
 ],
+"tagline": "2022 CoE 9위에 오른 시다마 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17474,6 +17580,7 @@
 "trend": "물 사용을 줄이고 랏별 기록을 남기는 추적 관리로 새 스테이션 중 평가가 좋습니다.",
 "producerHighlight": [],
 "terroir": "게뎁 동쪽 능선 · 원생림 그늘 · 붉은 광물질 토양",
+"tagline": "물 절약과 폐수 분리로 868가구를 잇는 게뎁 동쪽 능선 웻밀",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-green-sorting.jpg",
@@ -17567,6 +17674,7 @@
 "트라콘 커피"
 ],
 "terroir": "예가체프 서쪽 낮은 고지 · 엔세트·그늘나무 · 베르티솔 토양",
+"tagline": "120시간 진공 내추럴까지 선보이는 예가체프 부드러운 산미 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-sorting.jpg",
@@ -17622,6 +17730,7 @@
 "SNAP"
 ],
 "terroir": "게뎁 동쪽 고지 · 마을 밭과 숲이 섞인 지형 · 붉은 토양",
+"tagline": "해발 2,410m 게뎁 14농가의 초고지 모디파이드 워시드",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17699,6 +17808,7 @@
 "producerHighlight": [
 "타데세 테코 테로"
 ],
+"tagline": "2022 CoE 25위에 오른 에티오피아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17759,6 +17869,7 @@
 "미자네 워레사"
 ],
 "terroir": "게뎁 북쪽 고지 · 원생림 그늘 · 붉은 화산성 토양",
+"tagline": "게뎁 마을별 분리 수출을 이끈 미자네 부자의 2,210m 스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -17842,6 +17953,7 @@
 "trend": "예멘 전통 품종 우다이니를 무산소로 가공한 랏이 동아시아 스페셜티 시장에서 꾸준히 나오고 있습니다.",
 "producerHighlight": [],
 "terroir": "하이마 다킬리야 · 사나 서쪽 험준한 산지 · 계단식 밭과 돌담 · 건조한 고지 기후",
+"tagline": "해발 2,300m 계단식 밭에서 무산소 내추럴로 빚은 전통 우다이니",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -17932,6 +18044,7 @@
 "데닐손 아도니스 마드리드 메히아"
 ],
 "terroir": "산타바르바라 주 산지 · 4대째 이어온 가족 농장 · 직접 가공",
+"tagline": "농업공학 전공 4대째 생산자의 CoE 2년 연속 상위권 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -18024,6 +18137,7 @@
 "에빈 호엘 모레노 레예스"
 ],
 "terroir": "라스 베가스 · 산타바르바라 산맥 · 파카스와 게이샤, SL28을 함께 기르는 여덟 만사나",
+"tagline": "부부의 땀으로 일군 2026 CoE 3위 산타바르바라 파카스 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -18113,6 +18227,7 @@
 "페르난도 콘트레라스"
 ],
 "terroir": "마르칼라 · 몬테시요스 산맥 · 마르칼라 시내에서 16km · 채소·허브·과수와 함께 짓는 혼농 체계",
+"tagline": "혼농림 생태계 속 물을 쓰지 않는 마르칼라 내추럴 전문 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18169,6 +18284,7 @@
 "오스카르 다니엘 라미레스"
 ],
 "terroir": "엘 파라이소 라스 델리시아스 · 계곡 숲 · 자두·아보카도·리퀴담바르와 섞어 심은 밭",
+"tagline": "2017 CoE 1위·파운드당 124.5달러 신화를 쓴 단리의 파라이네마",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18287,6 +18403,7 @@
 "에빈 호엘 모레노 레예스"
 ],
 "terroir": "라스 베가스 엘 세드랄 · 산타바르바라 산맥 · 라스 아카시아스와 밭을 나눠 쓰는 가족 농장",
+"tagline": "2024 CoE 2위 대통령상, 산타바르바라 1,650m 워시드 SL28",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -18333,6 +18450,7 @@
 "trend": "파카마라 워시드 랏으로 국내외 로스터리 라인업에 오르며 코마야과 산지의 이름을 알리고 있습니다.",
 "producerHighlight": [],
 "terroir": "코마야과 라스 보티하스 · 온두라스 중부 산지 · 그늘 재배",
+"tagline": "필터와 에스프레소를 모두 아우르는 코마야과 워시드 파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18591,6 +18709,7 @@
 "오네스무스 은자기"
 ],
 "terroir": "엠부 · 케냐산 기슭 · 화산성 토양",
+"tagline": "교사 부부의 이름으로 케냐 전통 SL28·SL34 이중 발효를 지키는 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18648,6 +18767,7 @@
 "에스더 카리우키"
 ],
 "terroir": "니에리 마티라 루타가티 · 케냐산과 아베르다레 사이 미기후 · 마카다미아와 섞어 심은 밭",
+"tagline": "딸의 자립을 위해 세워 여성·청년과 함께 가꾸는 니에리 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18709,6 +18829,7 @@
 "런게토 파머스 협동조합(Rungeto FCS)"
 ],
 "terroir": "키리냐가 이스트 응가리야마 · 케냐산 남쪽 사면 · 붉은 양토 · 키이 강에서 끌어온 물",
+"tagline": "케냐산 키이 강의 찬물로 씻어낸 런게토 조합의 진한 워시드",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18773,6 +18894,7 @@
 "소농 500여"
 ],
 "terroir": "니에리 카라티나에서 1km · 케냐산 남쪽 낮은 사면 · 붉은 화산성 토양",
+"tagline": "여성 생산자들의 꼼꼼한 선별이 돋보이는 니에리 바리추 조합 웻밀",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18826,6 +18948,7 @@
 "에프라인"
 ],
 "terroir": "타라수 산타 로사 데 레온 코르테스 · 고지",
+"tagline": "방치된 땅을 일궈 '산타 로사 1900' 마이크로밀로 거듭난 부자 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18874,6 +18997,7 @@
 "아길레라 형제"
 ],
 "terroir": "나란호 로스 로블레스 · 서부 계곡 · 차요테 보호림 인접 · 태평양 바람이 지나는 비탈",
+"tagline": "12형제가 60년째 품종 정원을 가꾸며 빚는 나란호 산 로케·시드라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -18946,6 +19070,7 @@
 "producerHighlight": [
 "마르셀 오르도녜스"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 14위, 나리뇨 콜론 무산소 워시드 시드라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19018,6 +19143,7 @@
 "producerHighlight": [
 "오스카르 안드레스 리아스코스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 카우카 피엔다모 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19094,6 +19220,7 @@
 "producerHighlight": [
 "힐다르도 아리아스 마미안"
 ],
+"tagline": "2021 CoE 23위에 오른 우일라 무산소 내추럴 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19196,6 +19323,7 @@
 "producerHighlight": [
 "가브리엘 바스케스"
 ],
+"tagline": "ACE 파머스 컬렉션 2위(90.13점), 안티오키아 무산소 허니 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19300,6 +19428,7 @@
 "힐베르토 갈린데스 갈린도",
 "에디에르 페르도모 클라로스"
 ],
+"tagline": "2021·2023 콜롬비아 CoE에 오른 우일라 동명 두 농장의 기록",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19403,6 +19532,7 @@
 "producerHighlight": [
 "밀톤 몬로이"
 ],
+"tagline": "CoE 17위·랜드 오브 다이버시티, 톨리마 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19544,6 +19674,7 @@
 "호세 두베르 부르바노 무뇨스",
 "노랄바 부르바노 무뇨스"
 ],
+"tagline": "2022·2023 CoE 연속 입상, 우일라 부르바노 무뇨스 가족의 워시드",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19600,6 +19731,7 @@
 "알베르트 욘시 칼돈 알비라"
 ],
 "terroir": "우일라 라 플라타 라스 메르세데스 · 중앙·동부 안데스가 만나는 산지 · 큰 일교차",
+"tagline": "22년 정성으로 2헥타르에 가꾼 라 플라타 1,800m 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19676,6 +19808,7 @@
 "producerHighlight": [
 "카르멘 알리시아 루이스"
 ],
+"tagline": "2023 CoE 26위에 오른 우일라 워시드 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19797,6 +19930,7 @@
 "producerHighlight": [
 "리나르코 로드리게스 오스피나"
 ],
+"tagline": "2021·2022 CoE 13·18위, 우일라 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19853,6 +19987,7 @@
 "리나르코 로드리게스"
 ],
 "terroir": "팔레스티나(우일라) · 안데스 중부 산맥 계곡 · 서늘한 밤과 완만한 경사",
+"tagline": "80년 팔레스티나 가족 농장이 열충격·효모 발효로 빚는 핑크 버번·게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19909,6 +20044,7 @@
 "오스카 다사"
 ],
 "terroir": "아라토카 · 시카모차 협곡 언덕 · 낮은 습도와 강한 일조, 밤의 찬 바람 · 유기농",
+"tagline": "15종 그늘나무 혼농림과 순환 농법으로 가꾸는 산탄데르 유기농 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -19961,6 +20097,7 @@
 "하이로 아르실라"
 ],
 "terroir": "아르메니아(킨디오) · 커피 축 지대 중심 · 낮은 고도와 그늘 나무 · 화산성 토양",
+"tagline": "아보카도 밭에서 다시 커피로 돌아와 빚는 하이로 아르실라의 효소 발효",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20017,6 +20154,7 @@
 "세르히오 다리오 아란다 고메스"
 ],
 "terroir": "아세베도 산 아돌포 · 두 산맥 사이 협곡 · 과수와 과달 대나무 그늘 · 화산성 토양",
+"tagline": "과달 대나무 그늘 아래 계피·사탕수수 공동발효 타비를 빚는 3대째 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20074,6 +20212,7 @@
 "루스 앙헬라 로하스"
 ],
 "terroir": "오포라파 · 콜롬비아 마시소 화산 지대 · 전략적 그늘 재배 · 토양 pH·칼슘 관리",
+"tagline": "에우헤니오이데스·부르봉 푸앵투 등 희귀 품종을 모은 우일라 신예 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20195,6 +20334,7 @@
 "producerHighlight": [
 "그라시아노 크루스"
 ],
+"tagline": "원시림 3분의 2를 품은 무수 친환경 허니·내추럴의 선구자",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20242,6 +20382,7 @@
 "producerHighlight": [
 "헌터 테드먼"
 ],
+"tagline": "BoP 버라이어티 1위 치로소, SCAP 회장의 알토 키엘 열대우림 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20332,6 +20473,7 @@
 "트론코기스"
 ],
 "terroir": "티에라스 알타스 볼칸 · 바루 화산 자락 · 서늘한 고지와 화산성 토양",
+"tagline": "인동꽃·블러드오렌지 향, 볼칸 바루 화산 자락 CCD 다이내믹 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20571,6 +20713,7 @@
 "trend": "페루 북부 소농 농장으로, 랏 단위로 팔립니다.",
 "producerHighlight": [],
 "terroir": "카하마르카 산이그나시오 · 안데스 고지",
+"tagline": "1970년대 농지개혁 소농들이 일군 카하마르카 공동 선별 산지",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20675,6 +20818,7 @@
 "producerHighlight": [
 "카이날리우 농장"
 ],
+"tagline": "전체 1% 미만 엑스트라 팬시 티피카·마라고지페를 가르는 코나 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20785,6 +20929,7 @@
 "producerHighlight": [
 "아르세니오 카스티요 비야토로"
 ],
+"tagline": "2025·2026 CoE 3·6위, 우에우에테낭고 쿠일코 워시드 옐로 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20831,6 +20976,7 @@
 "producerHighlight": [
 "앙헬 알레한드로 모랄레스 데 라 페냐"
 ],
+"tagline": "2025 CoE 1위 포함 3년 연속 입상, 우에우에테낭고 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -20888,6 +21034,7 @@
 "레오나르도 레네 페레스"
 ],
 "terroir": "우에우에테낭고 쿠일코 · 쿠추마탄 산맥 북쪽 · 석회질 토양 · 서늘한 고지",
+"tagline": "노새로 엿새를 걷던 1904년 가문, 드라이 펄핑으로 빚는 쿠일코 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21070,6 +21217,7 @@
 "producerHighlight": [
 "라스 마카다미아스(Las Macadamias S.A.)"
 ],
+"tagline": "2025·2026 CoE 2년 연속 1위, 우에우에테낭고 게이샤의 최강자",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21526,6 +21674,7 @@
 "producerHighlight": [
 "폴 스털리"
 ],
+"tagline": "아마티틀란 호수 위, 가나슈처럼 깊은 버번을 빚는 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -21976,6 +22125,7 @@
 "producerHighlight": [
 "에르윈 움베르토 아르구에타 에레라"
 ],
+"tagline": "2024·2026 CoE 2·7위, 우에우에테낭고 내추럴·워시드 버번·카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22208,6 +22358,7 @@
 "producerHighlight": [
 "인베르시오네스 바야다레스 아세베도(Inversiones Valladarez Acevedo S.A.)"
 ],
+"tagline": "2024·2026 CoE 1위 석권, 디필토 내추럴 게이샤의 정상",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22254,6 +22405,7 @@
 "producerHighlight": [
 "레이만 아론 블란디노 로메로"
 ],
+"tagline": "2025·2026 CoE 10·16위, 누에바 세고비아 내추럴 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22561,6 +22713,7 @@
 "producerHighlight": [
 "루이스 호아킨 로보 구티에레스"
 ],
+"tagline": "2024·2025 CoE 17·15위, 누에바 세고비아 워시드 마라카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22811,6 +22964,7 @@
 "마르타 마르가리타 마린 로드리게스",
 "세르히오 노에 오르테스 오르테스"
 ],
+"tagline": "2024~2026 니카라과 CoE 상위권을 지킨 누에바 세고비아 동명 두 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22867,6 +23021,7 @@
 "올만 우리엘 사우세다 차베스"
 ],
 "terroir": "누에바 세고비아 모손테 · 디필토–할라파 산맥 · 그늘 숲",
+"tagline": "2025 니카라과 CoE 1위, 커피 테이스터 가족의 모손테 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -22913,6 +23068,7 @@
 "producerHighlight": [
 "야디라 메디나 데 모르간"
 ],
+"tagline": "2024·2025 CoE 25·8위, 히노테가 워시드 파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23119,6 +23275,7 @@
 }
 ],
 "producerHighlight": [],
+"tagline": "해발 1,400m 아리산의 저온 콜드룸 내추럴·워시드 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23276,6 +23433,7 @@
 "producerHighlight": [
 "몽족 농가"
 ],
+"tagline": "루앙프라방 숲 그늘에서 70여 몽족 농가가 무농약으로 따는 마이크로 랏",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -23327,6 +23485,7 @@
 "producerHighlight": [
 "생산자 협동조합"
 ],
+"tagline": "손수 짠 건조대로 병해 약한 단일 티피카를 지키는 볼라벤 협동조합",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24112,6 +24271,7 @@
 "producerHighlight": [
 "마리아 델 로사리오 이라이스 발디비아 오르티스"
 ],
+"tagline": "2026 멕시코 CoE 워시드 1위·실험 2위 석권, 베라크루즈 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24296,6 +24456,7 @@
 "producerHighlight": [
 "크루스 호세 '페페' 아르게요"
 ],
+"tagline": "CoE 2년 연속 1위, 치아파스 생물권보전지역 3대째 게이샤 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24342,6 +24503,7 @@
 "producerHighlight": [
 "구스타보 아돌포 타피아 바스케스"
 ],
+"tagline": "2025·2026 CoE 4·8위, 베라크루즈 워시드 아나카페 14",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24382,6 +24544,7 @@
 "producerHighlight": [
 "헤수스 카를로스 카데나 발디비아"
 ],
+"tagline": "2024 CoE 1위·2026 2위, 베라크루즈 워시드·내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24433,6 +24596,7 @@
 "producerHighlight": [
 "지니어스 커피"
 ],
+"tagline": "유와간 소농들과 신뢰로 미얀마 스페셜티를 키워온 사회적 기업",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24488,6 +24652,7 @@
 "producerHighlight": [
 "마리아나 이투랄데"
 ],
+"tagline": "해발 3,100m 만년설 아래 11개월을 익히는 볼리비아 CoE 1위 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -24632,6 +24797,7 @@
 "마르셀루"
 ],
 "terroir": "세라두 미네이루 캄푸스 알투스 · 229헥타르 · 기계 수확과 선별",
+"tagline": "2024 CoE 93.14점 1A·1B 석권, 당도 측정 아라라 무산소",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -24856,6 +25022,7 @@
 "producerHighlight": [
 "엔히케 지아스 캄브라이라"
 ],
+"tagline": "100년 넘게 대를 이어온 미나스제라이스의 깨끗한 내추럴 명가",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25169,6 +25336,7 @@
 "올리베이라 컨설토리아·트레이나멘투",
 "파티마 실레네 올리베이라 라미"
 ],
+"tagline": "2025 브라질 CoE 6·7위에 나란히 오른 동명 두 아라라 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -25336,6 +25504,7 @@
 "치아구 코르시 다 시우바"
 ],
 "terroir": "히우 파라나이바 · 세하두 미네이루의 평평한 고지대 · 계곡의 샘과 강이 만드는 미기후 · 바람을 막아 주는 지형",
+"tagline": "350헥타르 보전림과 18도 이하 다크룸 발효의 세라두 재생농업 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25431,6 +25600,7 @@
 "다닐루 바르보자"
 ],
 "terroir": "세라두 미네이루 코로만데우 · 게이샤와 발효 가공을 맡는 구획",
+"tagline": "2021 CoE 우승·2025 2위, 세라두 코로만데우의 게이샤·발효 전문 밭",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25547,6 +25717,7 @@
 "마르셀루 아시스 노게이라"
 ],
 "terroir": "세라두 미네이루 캄푸스 알투스 · 1,200m의 완만한 구릉 · 건기가 수확기와 겹침",
+"tagline": "2025 CoE 가공 부문 91.37점 1위, 캄푸스 알투스 아라라 허니",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25646,6 +25817,7 @@
 "카르멘 루시아 샤베스 지 브리투"
 ],
 "terroir": "술 데 미나스 트레스 폰타스 · 카샴부와 함께 380헥타르 단지 · 930~1,150m 구릉",
+"tagline": "BSCA 회장이 3대째 이끄는 2025 CoE 건식 1위 백년 가문 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25741,6 +25913,7 @@
 "플라비우 마르시우 페레이라 다 시우바"
 ],
 "terroir": "세라두 미네이루 캄푸스 알투스 · 1,200m 고지",
+"tagline": "2025 CoE 건식·실험 두 부문 동시 4위, 캄푸스 알투스 아라라 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25835,6 +26008,7 @@
 "에드손 루이스"
 ],
 "terroir": "세라두 미네이루 타피라 · 세라 다 카나스트라 자락의 1,200m 고지 · 서늘한 바람",
+"tagline": "오렌지 농부들이 일궈 2025 CoE 5위에 오른 타피라 아라라 허니",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -25937,6 +26111,7 @@
 "가브리에우라 아우구스타"
 ],
 "terroir": "만티케이라 산맥 한복판 · 32개 미소 테루아 · 1,500헥타르 중 770헥타르 보전림 · 미네랄 많은 점토질 토양",
+"tagline": "32개 미소 테루아와 770ha 보전림, CoE 단골 우승 1887년 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -26073,6 +26248,7 @@
 "후안 페냐"
 ],
 "terroir": "사라고로 산 파블로 데 텐타 · 안데스 동쪽 사면의 건조한 고지 · 점토질 양토 · 태평양 쪽 물길 · 농장 위 카스카다 산 파블로 폭포에서 끌어온 물",
+"tagline": "장미 농부에서 정밀 농업 커피 거장으로, USBC 우승을 이끈 라 파파야",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26139,6 +26315,7 @@
 "producerHighlight": [
 "가노 아둘라 수티야"
 ],
+"tagline": "2021 CoE 내셔널 위너(87.32점), 서구지 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26216,6 +26393,7 @@
 "producerHighlight": [
 "가레 와레 질로"
 ],
+"tagline": "2020 CoE 5위에 오른 서구지 내추럴 쿠루메",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26293,6 +26471,7 @@
 "producerHighlight": [
 "게날레 가메다 무데"
 ],
+"tagline": "2022 CoE 19위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26370,6 +26549,7 @@
 "producerHighlight": [
 "게노 아둘라 수티야"
 ],
+"tagline": "2022 CoE 30위에 오른 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26447,6 +26627,7 @@
 "producerHighlight": [
 "게메다 쿠미 카노"
 ],
+"tagline": "2022 CoE 27위에 오른 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26547,6 +26728,7 @@
 "producerHighlight": [
 "게메다 엘리아스 두베"
 ],
+"tagline": "2020 CoE 19·24위 동시 입상, 서구지 샤키소 내추럴 쿠루메",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26614,6 +26796,7 @@
 "producerHighlight": [
 "구주 트레이딩 PLC"
 ],
+"tagline": "2021 CoE 내셔널 위너(87.06점), 서구지 내추럴 쿠루메 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26681,6 +26864,7 @@
 "producerHighlight": [
 "구지 하이랜드 커피 플랜테이션 PLC"
 ],
+"tagline": "2021 CoE 내셔널 위너(87.09점), 구지 샤키소 내추럴 티피카 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26748,6 +26932,7 @@
 "producerHighlight": [
 "기르마 베켈레 데고마"
 ],
+"tagline": "2022 CoE 내셔널 위너(85.75점), 에티오피아 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26804,6 +26989,7 @@
 "trend": "협동조합이 워싱스테이션을 늘리며 랏 단위 수출을 이어갑니다.",
 "producerHighlight": [],
 "terroir": "짐마 게라 원생림 · 화산성 토양",
+"tagline": "소농 25명에서 600명 조합으로 자란 게라 숲 원생종 워싱스테이션",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-depulper.jpg",
@@ -26880,6 +27066,7 @@
 "producerHighlight": [
 "나레와레 쳄바"
 ],
+"tagline": "2020 CoE 11위에 오른 시다마 보나 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -26957,6 +27144,7 @@
 "producerHighlight": [
 "나레 와레 침바"
 ],
+"tagline": "2021 CoE 4위(90.20점), 시다마 보나 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27068,6 +27256,7 @@
 "producerHighlight": [
 "네구수 카예모 워라소"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.91점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27171,6 +27360,7 @@
 "producerHighlight": [
 "니구세 게메다 무데"
 ],
+"tagline": "시다마 부라의 내추럴 74158 소농",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27248,6 +27438,7 @@
 "producerHighlight": [
 "니구세 게메다 무데"
 ],
+"tagline": "2020 CoE 25위에 오른 시다마 부라 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27315,6 +27506,7 @@
 "producerHighlight": [
 "니구시에 나레 아타로"
 ],
+"tagline": "2021 CoE 내셔널 위너(86.88점), 시다마 벤사 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27392,6 +27584,7 @@
 "producerHighlight": [
 "나레 와레 친바(Nare Ware Chinba)"
 ],
+"tagline": "2022 CoE 10위에 오른 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27532,6 +27725,7 @@
 "producerHighlight": [
 "다웬초 분나 암라크(Dawencho G/H/D Bunna Amrach)"
 ],
+"tagline": "2021 CoE 공동 2위(90.50점), 아르베고나 내추럴 74110 그룹",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27609,6 +27803,7 @@
 "producerHighlight": [
 "데살레그 아베베 아델라"
 ],
+"tagline": "2022 CoE 21위에 오른 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27686,6 +27881,7 @@
 "producerHighlight": [
 "두시 레미소 우케"
 ],
+"tagline": "2022 CoE 14위에 오른 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27753,6 +27949,7 @@
 "producerHighlight": [
 "라요 히브레트 세라 마흐베르"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27907,6 +28104,7 @@
 "레게세 보토사 디칼레",
 "레게세 로와 다쏘"
 ],
+"tagline": "2022 CoE 공동 1위 포함, 시다마 '레게세' 동명 소농 세 곳의 기록",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -27980,6 +28178,7 @@
 "producerHighlight": [
 "레이쿤 제게예 다그나추"
 ],
+"tagline": "2024 CoE 20위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28057,6 +28256,7 @@
 "producerHighlight": [
 "로베 이티차 구루무"
 ],
+"tagline": "2021 CoE 11위에 오른 동웰레가 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28134,6 +28334,7 @@
 "producerHighlight": [
 "로비 습식 커피 가공 PLC"
 ],
+"tagline": "2021 CoE 26위, 웨스트 아르시 내추럴 74110 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28313,6 +28514,7 @@
 "producerHighlight": [
 "Rumudamo Coffee Industry Trade PLC"
 ],
+"tagline": "2020 CoE 2·3·8위 동시 석권, 시다마 아르베고나 워시드 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28390,6 +28592,7 @@
 "producerHighlight": [
 "루무다모 예 에셰트 분나 메펠페야 PLC"
 ],
+"tagline": "2021 CoE 9위, 시다마 아르베고나 내추럴 74112 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28463,6 +28666,7 @@
 "producerHighlight": [
 "마이레그네시 케베데 카위세"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.26점), 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28540,6 +28744,7 @@
 "producerHighlight": [
 "마테 마테워스 레미소"
 ],
+"tagline": "2021 CoE 29위에 오른 시다마 부라 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28639,6 +28844,7 @@
 "producerHighlight": [
 "마테 마티워스 라미사"
 ],
+"tagline": "2024 CoE 공동 2위(90.13점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28711,6 +28917,7 @@
 "producerHighlight": [
 "메스와트 시멜레스 아베라"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.59점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28778,6 +28985,7 @@
 "producerHighlight": [
 "메쿠리아 와코 바레"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.75점), 에티오피아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28845,6 +29053,7 @@
 "producerHighlight": [
 "멩게스투 데메세 베라소"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28918,6 +29127,7 @@
 "producerHighlight": [
 "무스테파 케디로 가베추"
 ],
+"tagline": "2024 CoE 10위에 오른 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -28985,6 +29195,7 @@
 "producerHighlight": [
 "물루게타 체게 베라소"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29086,6 +29297,7 @@
 "producerHighlight": [
 "물루네 투테 갈초"
 ],
+"tagline": "2022 CoE 8위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29159,6 +29371,7 @@
 "producerHighlight": [
 "미티쿠 카위소 누나"
 ],
+"tagline": "2024 CoE 6위에 오른 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29232,6 +29445,7 @@
 "producerHighlight": [
 "바예네 타데세 윤카"
 ],
+"tagline": "2024 CoE 19위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29427,6 +29641,7 @@
 "베켈레 부투샤 우두무",
 "베켈레 벨레코 토데소"
 ],
+"tagline": "2024 CoE 4·5위·NW 동시 배출, 시다마 '베켈레' 동명 소농 세 곳",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29504,6 +29719,7 @@
 "producerHighlight": [
 "베켈레 아도 테로"
 ],
+"tagline": "2020 CoE 17위에 오른 게뎁 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29581,6 +29797,7 @@
 "producerHighlight": [
 "볼레두 인더스트리얼 PLC"
 ],
+"tagline": "2020 CoE 21위, 게뎁 무산소 내추럴 데가 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29658,6 +29875,7 @@
 "producerHighlight": [
 "볼레두 인더스트리얼 PLC"
 ],
+"tagline": "2021 CoE 13위, 구지 내추럴 쿠루메 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29731,6 +29949,7 @@
 "producerHighlight": [
 "부르테칸 제우데 체코"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.98점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29798,6 +30017,7 @@
 "producerHighlight": [
 "부르투칸 메르샤 렘마"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.69점), 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -29887,6 +30107,7 @@
 "부카토 두게 발레"
 ],
 "terroir": "시다마 아르베고나 부르사 마을 · 반원생림 · 큰 일교차",
+"tagline": "2022 CoE 4위(90.17점), 부르사 마을을 알린 1.64ha 소농",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30001,6 +30222,7 @@
 "producerHighlight": [
 "부쿠 사이사 커피 PLC"
 ],
+"tagline": "2020 CoE 14위, 구지 함벨라 내추럴 티피카 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30096,6 +30318,7 @@
 "케베데 게날레 아라레",
 "에사야스 바르소 아레르"
 ],
+"tagline": "2022 CoE 22위·NW를 배출한 부쿠 아벨레 두 소농의 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30173,6 +30396,7 @@
 "producerHighlight": [
 "부투 갈차 보라"
 ],
+"tagline": "2022 CoE 16위에 오른 에티오피아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30249,6 +30473,7 @@
 "producerHighlight": [
 "북토 두레 보레"
 ],
+"tagline": "2024 CoE 3위(89.70점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30322,6 +30547,7 @@
 "producerHighlight": [
 "비루크 기르마 원디무"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.33점), 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30426,6 +30652,7 @@
 "producerHighlight": [
 "비르하누 테클루 메리보"
 ],
+"tagline": "2020·2021 CoE 4·21위, 웨스트 아르시 내추럴 티피카·74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30540,6 +30767,7 @@
 "producerHighlight": [
 "세미라 네가시 케디르"
 ],
+"tagline": "2021 CoE 23위에 오른 예가체프 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30613,6 +30841,7 @@
 "producerHighlight": [
 "센베토 딩게토 위코"
 ],
+"tagline": "2024 CoE 11위에 오른 시다마 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30690,6 +30919,7 @@
 "producerHighlight": [
 "센타예후 메셀레 이르구"
 ],
+"tagline": "2022 CoE 20위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30767,6 +30997,7 @@
 "producerHighlight": [
 "셀리 겔겔루 바레"
 ],
+"tagline": "2020 CoE 27위에 오른 게뎁 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30834,6 +31065,7 @@
 "producerHighlight": [
 "스냅 트레이딩 앤 인더스트리 PLC"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30901,6 +31133,7 @@
 "producerHighlight": [
 "시멜리스 오비세 마모"
 ],
+"tagline": "2021 CoE 내셔널 위너(86.88점), 구지 켈차 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -30968,6 +31201,7 @@
 "producerHighlight": [
 "시부 커피 수출사"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31045,6 +31279,7 @@
 "producerHighlight": [
 "시페라우 쿠르세 로바"
 ],
+"tagline": "2020 CoE 13위에 오른 예가체프 내추럴 쿠루메",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31164,6 +31399,7 @@
 "producerHighlight": [
 "신타예후 메셀레 이르구"
 ],
+"tagline": "2021 CoE 7위에 오른 시다마 부라 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31237,6 +31473,7 @@
 "producerHighlight": [
 "신타예후 메셀레 이르구"
 ],
+"tagline": "2024 CoE 7위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31310,6 +31547,7 @@
 "producerHighlight": [
 "아가나 아도라 토나"
 ],
+"tagline": "2024 CoE 21위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31411,6 +31649,7 @@
 "producerHighlight": [
 "아뎀 반타 수테"
 ],
+"tagline": "2020 CoE 22위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31484,6 +31723,7 @@
 "producerHighlight": [
 "아디수 아라르소 키필레"
 ],
+"tagline": "2024 CoE 내셔널 위너(85.72점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31598,6 +31838,7 @@
 "producerHighlight": [
 "아만 게메다 갈초"
 ],
+"tagline": "2022 CoE 11위에 오른 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31675,6 +31916,7 @@
 "producerHighlight": [
 "아베라시 타바토 우탈라"
 ],
+"tagline": "2022 CoE 28위에 오른 에티오피아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31742,6 +31984,7 @@
 "producerHighlight": [
 "아베베 와레 우데사"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.89점), 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31815,6 +32058,7 @@
 "producerHighlight": [
 "아브리함 키플레 강게"
 ],
+"tagline": "2024 CoE 18위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31882,6 +32126,7 @@
 "producerHighlight": [
 "아비오트 보루 구바나"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -31980,6 +32225,7 @@
 "producerHighlight": [
 "아비요트 숀토 겔겔레"
 ],
+"tagline": "2022 CoE 13위에 오른 에티오피아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32047,6 +32293,7 @@
 "producerHighlight": [
 "아세파 아메누 가르마모"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.39점), 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32120,6 +32367,7 @@
 "producerHighlight": [
 "아세파 뎅기소 호리사"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.43점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32197,6 +32445,7 @@
 "producerHighlight": [
 "아세파 두카모 오르마"
 ],
+"tagline": "2020 CoE 7위에 오른 시다마 벤사 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32277,6 +32526,7 @@
 "producerHighlight": [
 "아세파 두카모 케르마"
 ],
+"tagline": "2021 CoE 8위에 오른 시다마 벤사 워시드 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32354,6 +32604,7 @@
 "producerHighlight": [
 "아세파 두칼레 와카요 커피 공급 농가"
 ],
+"tagline": "2021 CoE 30위, 시다마 벤사 무산소 내추럴 74158 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32421,6 +32672,7 @@
 "producerHighlight": [
 "아스나케치 테게그 레타"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.31점), 에티오피아 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32498,6 +32750,7 @@
 "producerHighlight": [
 "아스마마우 아베바예후"
 ],
+"tagline": "2021 CoE 27위에 오른 구지 우라가 허니 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32598,6 +32851,7 @@
 "producerHighlight": [
 "아아시 커피 가공장"
 ],
+"tagline": "2021 CoE 14·28위 동시 입상, 서아르시 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32675,6 +32929,7 @@
 "producerHighlight": [
 "아옐 나라모 샬라모"
 ],
+"tagline": "2022 CoE 26위에 오른 시다마 무산소 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32752,6 +33007,7 @@
 "producerHighlight": [
 "아월 시라즈 압델라"
 ],
+"tagline": "2022 CoE 23위에 오른 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32825,6 +33081,7 @@
 "producerHighlight": [
 "아잘레치 게타훈 멩기스투"
 ],
+"tagline": "2024 CoE 14위에 오른 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32902,6 +33159,7 @@
 "producerHighlight": [
 "알레마예후 고사예 고베나"
 ],
+"tagline": "2022 CoE 18위에 오른 에티오피아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -32969,6 +33227,7 @@
 "producerHighlight": [
 "알레마예후 틸라훈 부투초"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33046,6 +33305,7 @@
 "producerHighlight": [
 "알레마 샬로 고차"
 ],
+"tagline": "2022 CoE 29위에 오른 에티오피아 무산소 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33123,6 +33383,7 @@
 "producerHighlight": [
 "알리이 고베나 헤사"
 ],
+"tagline": "2021 CoE 12위에 오른 웨스트 아르시 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33196,6 +33457,7 @@
 "producerHighlight": [
 "알마즈 구조 에르기소"
 ],
+"tagline": "2024 CoE 26위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33263,6 +33525,7 @@
 "producerHighlight": [
 "압두라만 하지카바토 사딘"
 ],
+"tagline": "2021 CoE 내셔널 위너(87.21점), 웨스트 아르시 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33340,6 +33603,7 @@
 "producerHighlight": [
 "압둘카프 테이브 케디르"
 ],
+"tagline": "2020 CoE 16위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33413,6 +33677,7 @@
 "producerHighlight": [
 "에르미아스 가로 나레모"
 ],
+"tagline": "2024 CoE 13위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33490,6 +33755,7 @@
 "producerHighlight": [
 "에세투 메르기야 테켈레 고르기스"
 ],
+"tagline": "2020 CoE 6위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33563,6 +33829,7 @@
 "producerHighlight": [
 "에시아스 베르소 아레레"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.04점), 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33636,6 +33903,7 @@
 "producerHighlight": [
 "에지구 한카로 셰라"
 ],
+"tagline": "2024 CoE 25위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33709,6 +33977,7 @@
 "producerHighlight": [
 "에테네시 구두라 구예"
 ],
+"tagline": "2024 CoE 9위에 오른 시다마 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33819,6 +34088,7 @@
 "producerHighlight": [
 "예드네카추 케베데"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.43점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -33934,6 +34204,7 @@
 "producerHighlight": [
 "요세페 카사예 보라"
 ],
+"tagline": "2022 CoE 12위에 오른 에티오피아 내추럴 744",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34011,6 +34282,7 @@
 "producerHighlight": [
 "요하니스 타데세 타예"
 ],
+"tagline": "2022 CoE 17위에 오른 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34078,6 +34350,7 @@
 "producerHighlight": [
 "요하네스 데고마 구미"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34151,6 +34424,7 @@
 "producerHighlight": [
 "워이로 부자 게나모"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.74점), 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34228,6 +34502,7 @@
 "producerHighlight": [
 "월데 파예 코리차"
 ],
+"tagline": "2022 CoE 7위에 오른 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34295,6 +34570,7 @@
 "producerHighlight": [
 "이드네카추 셀시 알레무"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34368,6 +34644,7 @@
 "producerHighlight": [
 "이롬네시 로바 워티차"
 ],
+"tagline": "2024 CoE 내셔널 위너(86.89점), 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34435,6 +34712,7 @@
 "producerHighlight": [
 "제말 알리 모하메드"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.14점), 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34508,6 +34786,7 @@
 "producerHighlight": [
 "제우디투 지나베 게날레"
 ],
+"tagline": "2024 CoE 22위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34575,6 +34854,7 @@
 "producerHighlight": [
 "후세인 암보 두비에"
 ],
+"tagline": "2022 CoE 내셔널 위너(86.94점), 오로미아 워시드 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34652,6 +34932,7 @@
 "producerHighlight": [
 "찰 협동조합 나안노(Chal COOP Naannoo)"
 ],
+"tagline": "2020 CoE 20위, 짐마 게라 내추럴 74110 협동조합",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34729,6 +35010,7 @@
 "producerHighlight": [
 "카사훈 제보 쿠르소"
 ],
+"tagline": "2020 CoE 25위에 오른 예가체프 내추럴 쿠루메",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34806,6 +35088,7 @@
 "producerHighlight": [
 "카심 케로 바티"
 ],
+"tagline": "2020 CoE 28위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34886,6 +35169,7 @@
 "producerHighlight": [
 "케네안 아세파 두켐"
 ],
+"tagline": "2022 CoE 2위(90.25점), 시다마 무산소 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -34944,6 +35228,7 @@
 "SNAP"
 ],
 "terroir": "게뎁 북쪽 극고지 · 옛 코체레 경계 · 반원생림 그늘 · 큰 일교차",
+"tagline": "해발 2,400m 이상 게뎁 최북단 고지의 모디파이드 허니 분리 랏",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35021,6 +35306,7 @@
 "producerHighlight": [
 "케메르 이브라힘 우스만"
 ],
+"tagline": "2020 CoE 9위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35088,6 +35374,7 @@
 "producerHighlight": [
 "케베데 고도 로니"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35148,6 +35435,7 @@
 "워테 암벨라"
 ],
 "terroir": "예가체프 마을 인근 · 철분 많은 적갈색 토양 · 정원 커피",
+"tagline": "예가체프 뒤뜰 소농들의 체리가 모이는 밝은 산미·둥근 단맛의 마을",
 "profileLevel": "place",
 "photo": {
 "f": "photos/et-cherry-drying.jpg",
@@ -35261,6 +35549,7 @@
 "producerHighlight": [
 "타겔 알레마예후 아페루"
 ],
+"tagline": "2020 CoE 18위에 오른 서구지 켈차 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35364,6 +35653,7 @@
 "producerHighlight": [
 "타데 하이랜드 포레스트 커피(Tade GG)"
 ],
+"tagline": "2021 CoE 공동 3위(90.37점), 동구지 샤키소 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35437,6 +35727,7 @@
 "producerHighlight": [
 "타데세 테코 테로"
 ],
+"tagline": "2024 CoE 27위에 오른 남부 에티오피아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35514,6 +35805,7 @@
 "producerHighlight": [
 "타델레 데미세 톨라"
 ],
+"tagline": "2020 CoE 10위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35581,6 +35873,7 @@
 "producerHighlight": [
 "타메라트 에데마 바사예"
 ],
+"tagline": "2020 CoE 내셔널 위너(85.39점), 함벨라 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35678,6 +35971,7 @@
 "탐루 고다나 도바",
 "타미루 치파 툴라"
 ],
+"tagline": "2024 CoE 16·24위에 오른 시다마 동명 두 소농의 74158 내추럴",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35813,6 +36107,7 @@
 "producerHighlight": [
 "타미루 타데세 테세마"
 ],
+"tagline": "2021 에티오피아 CoE 1위(90.60점) 석권, 벤사 무산소 74165",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35880,6 +36175,7 @@
 "producerHighlight": [
 "타미라트 에도마 바사예"
 ],
+"tagline": "2022 CoE 내셔널 위너(87.08점), 오로미아 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -35957,6 +36253,7 @@
 "producerHighlight": [
 "타테크 알레마예후"
 ],
+"tagline": "2021 CoE 10위에 오른 구지 우라가 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36030,6 +36327,7 @@
 "producerHighlight": [
 "타포 헤로 구라체"
 ],
+"tagline": "2024 CoE 17위에 오른 시다마 내추럴 74158",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36133,6 +36431,7 @@
 "producerHighlight": [
 "아바 테맘 아바 올리 아바 고잠(A/Tamam)"
 ],
+"tagline": "2022 CoE 공동 3위(90.19점), 오로미아 소농의 워시드 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36216,6 +36515,7 @@
 "producerHighlight": [
 "테스티 트레이딩(Testi Trading PLC)"
 ],
+"tagline": "2020 CoE 12위, 시다마 벤사 무산소 내추럴 74118 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36293,6 +36593,7 @@
 "producerHighlight": [
 "테스티 트레이딩(Testi Trading PLC)"
 ],
+"tagline": "2021 CoE 22위, 시다마 벤사 무산소 재래종 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36379,6 +36680,7 @@
 "producerHighlight": [
 "테스티 트레이딩(Testi Trading PLC)"
 ],
+"tagline": "2021 CoE 20위, 벤치마지 구라 페르다의 무산소 발효 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36452,6 +36754,7 @@
 "producerHighlight": [
 "테스파예 테세마 알레무"
 ],
+"tagline": "2024 CoE 12위에 오른 시다마 내추럴 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36529,6 +36832,7 @@
 "producerHighlight": [
 "테워드로스 니구세 게메다"
 ],
+"tagline": "2021 CoE 16위에 오른 시다마 부라 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36606,6 +36910,7 @@
 "producerHighlight": [
 "테클리에 보갈레 웰데마리암"
 ],
+"tagline": "2020 CoE 15위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36683,6 +36988,7 @@
 "producerHighlight": [
 "트라콘 트레이딩(Tracon Trading PLC, 대표 오마르 알리 시파우)"
 ],
+"tagline": "2020 CoE 26위, 예가체프·짐마 산지를 아우르는 워시드 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36760,6 +37066,7 @@
 "producerHighlight": [
 "트라콘 트레이딩 PLC"
 ],
+"tagline": "2021 CoE 17위, 겔라나 무산소 74112 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36837,6 +37144,7 @@
 "producerHighlight": [
 "트라콘 트레이딩 PLC"
 ],
+"tagline": "2021 CoE 18위, 짐마 게라 내추럴 74110 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36914,6 +37222,7 @@
 "producerHighlight": [
 "틸라훈 호르사 파타"
 ],
+"tagline": "2022 CoE 6위에 오른 시다마 내추럴 74165",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -36991,6 +37300,7 @@
 "producerHighlight": [
 "파이셀 압도시(Feysel Abdosh)"
 ],
+"tagline": "2021 CoE 24위, 구지 샤키소 무산소 쿠르메 수출사",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37058,6 +37368,7 @@
 "producerHighlight": [
 "파이셀 압도시(Feysel Abdosh)"
 ],
+"tagline": "2021 CoE 내셔널 위너(86.41점), 웨스트 아르시 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37125,6 +37436,7 @@
 "producerHighlight": [
 "파이셀 압도시 요니스"
 ],
+"tagline": "2021 CoE 내셔널 위너(87.26점), 시다마 벤사 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37202,6 +37514,7 @@
 "producerHighlight": [
 "푸아드 페쿠 지브릴"
 ],
+"tagline": "2022 CoE 24위에 오른 오로미아 내추럴 74112",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37279,6 +37592,7 @@
 "producerHighlight": [
 "피사 디케 바레"
 ],
+"tagline": "2020 CoE 23위에 오른 웨스트 아르시 내추럴 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37337,6 +37651,7 @@
 "SNAP"
 ],
 "terroir": "게뎁 동쪽 계곡 · 반원생림 · 붉은 화산성 토양",
+"tagline": "해발 2,300m 게뎁 세 마을 21가구가 모으는 모디파이드 워시드",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37404,6 +37719,7 @@
 "producerHighlight": [
 "한나 아스라트 틸라훈"
 ],
+"tagline": "2021 CoE 내셔널 위너(86.79점), 구지 우라가 허니 74110",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37488,6 +37804,7 @@
 "producerHighlight": [
 "엔리케 메나 구티에레스"
 ],
+"tagline": "2024~2026 CoE 3년 연속 입상(1위), 알로테펙 파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37534,6 +37851,7 @@
 "producerHighlight": [
 "엔리 밀톤 모랄레스 우마냐"
 ],
+"tagline": "2025 2위·2026 CoE 1위(91.70점), 알로테펙 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -37584,6 +37902,7 @@
 "producerHighlight": [
 "페르난도 리마"
 ],
+"tagline": "2005년 화산 분화를 딛고 비옥한 화산재 위에서 빚은 산타아나 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38163,6 +38482,7 @@
 "producerHighlight": [
 "노에 아킬레스 차콘 무르시아"
 ],
+"tagline": "2024·2026 CoE 9·11위, 알로테펙 내추럴·워시드 파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38209,6 +38529,7 @@
 "producerHighlight": [
 "카를로스 알프레도 멘데스 플로레스 카베사스"
 ],
+"tagline": "2024·2025 CoE 10·4위, 아파네카-이라마테펙 내추럴 파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38246,6 +38567,7 @@
 "beanCount": 0,
 "story": "엘살바도르 산타 아나 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "엘살바도르 산타 아나의 깨끗한 워시드 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38356,6 +38678,7 @@
 "producerHighlight": [
 "산드라 시오마라 벨라스케스 모레노"
 ],
+"tagline": "2024~2026 CoE 3년 연속 입상, 아파네카 허니·내추럴 버번·게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38446,6 +38769,7 @@
 "오토니엘 사가스투메 피네다"
 ],
 "terroir": "산타바르바라 시 산지 · 그늘 재배 · 비가 많고 길이 험한 조건",
+"tagline": "2026 CoE 파라이네마 부문 1위, 토종 내병성 품종의 저력을 증명한 농장",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -38540,6 +38864,7 @@
 "네리 로날도 마르티네스 알바라도"
 ],
 "terroir": "라스 베가스 · 산타바르바라 산맥 · 대회 수상 농가가 모인 마을의 중간 고도 밭",
+"tagline": "0.85에이커 작은 밭에서 9년 만에 CoE 9위에 오른 산타바르바라 파카스",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -38644,6 +38969,7 @@
 "베냐민 파스"
 ],
 "terroir": "라스 베가스 엘 세드랄 · 산타바르바라 산맥의 가파른 경사 · 소규모 밭을 촘촘히 관리",
+"tagline": "CoE 1위 2회·대통령상, 산타바르바라의 기준을 세운 베냐민 파스",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -38738,6 +39064,7 @@
 "에드라스 네에미아스 게바라 무뇨스"
 ],
 "terroir": "산 안드레스 · 렘피라 산지 · 길이 끊긴 마을에서 가족이 함께 일구는 밭",
+"tagline": "2026 CoE 전통 부문 1위, 렘피라 1,700m 고지의 워시드 티피카",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -38790,6 +39117,7 @@
 "라파엘 세구라 폰세"
 ],
 "terroir": "칸타라나스 수르술라르 · 테구시갈파에서 가까운 산지 · 게이샤가 자라는 서늘한 고도",
+"tagline": "파나마 보케테 종자를 건네받아 일군 프란시스코 모라산의 게이샤 밭",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -38881,6 +39209,7 @@
 "안토니오 도밍게스 곤살레스"
 ],
 "terroir": "인티부카 주 산지 · 미국에서 일해 모은 돈으로 산 밭 · 게이샤가 잘 맞는 고도",
+"tagline": "타향살이로 일군 땅, 2014 4위·2024 8위 인티부카 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -38970,6 +39299,7 @@
 "돌민 호수에 모레노 알바라도"
 ],
 "terroir": "라스 베가스 · 산타바르바라 산맥의 비옥한 토양과 서늘한 밤",
+"tagline": "2024 CoE 5위 대통령상, 3대째 커피 집안의 산타바르바라 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39086,6 +39416,7 @@
 "하이메 무뇨스"
 ],
 "terroir": "산타바르바라 주 외곽 산지 · 길이 험해 체리를 노새로 옮기던 오지 · 친환경 인증 재배",
+"tagline": "노새로 체리를 나르던 험지에서 CoE 6·7위에 오른 산타바르바라 파카스",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39178,6 +39509,7 @@
 "호아키나 몬토야 알바라도"
 ],
 "terroir": "마사과라 · 인티부카 고지 · 부부가 직접 사들인 밭",
+"tagline": "35년 농부의 첫 출전에 CoE 3위 대통령상, 인티부카 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39401,6 +39733,7 @@
 "핀카스 미에리시"
 ],
 "terroir": "시과테페케 리오 보니토 · 코마야과 산맥 · 모래 섞인 점토질 토양 · 서늘한 기후",
+"tagline": "버려진 땅을 25만 그루 거점으로 되살린 핀카스 미에리시 온두라스 본부",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39491,6 +39824,7 @@
 "엘더 이그나시오 차베스 마르티네스"
 ],
 "terroir": "산타바르바라 주 고지 · 재식재 뒤 게이샤로 다시 세운 밭",
+"tagline": "투병의 시련을 딛고 게이샤 첫 수확으로 CoE 11위에 오른 인간 승리",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39581,6 +39915,7 @@
 "윌메르 알렉시 그라우 몬토야"
 ],
 "terroir": "마사과라 · 인티부카 고지 · 닭 분뇨와 석회로 토양을 관리하는 밭",
+"tagline": "30년 농부의 유기 비료·22일 건조, CoE 연속 입상 인티부카 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39637,6 +39972,7 @@
 "모이세스 에레라 부부"
 ],
 "terroir": "라파스 친아클라 · 마르칼라 외곽 산지 · 숲 사이 구획 · 큰 일교차",
+"tagline": "중미 스페셜티 1세대 가문, 구획별 에티오피아 20여 품종을 품은 대농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39730,6 +40066,7 @@
 "프란시스코 알바라도 고메스"
 ],
 "terroir": "마사과라 · 인티부카 고지 · 4년 전부터 기른 게이샤 밭",
+"tagline": "2026 CoE 엑조틱 부문 1위 대통령상, 인티부카 1,750m 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39846,6 +40183,7 @@
 "핀카스 미에리시"
 ],
 "terroir": "시과테페케 리오 보니토 · 22헥타르 소규모 · 서늘하고 습한 저녁 · 그늘나무와 방풍림",
+"tagline": "2019·2021 CoE 1위, 50% 차광 건조로 빚는 리오 보니토 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -39907,6 +40245,7 @@
 "핀카스 미에리시"
 ],
 "terroir": "시과테페케 리오 보니토 · 15헥타르 가운데 7헥타르가 원래 숲 · 아보카도와 바나나 그늘",
+"tagline": "짐 헨드릭스 노래에서 이름 딴 숲속 15헥타르, 희귀 품종 내추럴 밭",
 "profileLevel": "place",
 "photo": {
 "m": "exact_origin",
@@ -39965,6 +40304,7 @@
 "피터 음바투레"
 ],
 "terroir": "엠부 · 케냐산 바람받는 사면 · 붉은 화산성 토양",
+"tagline": "1958년 식민지 100그루로 시작해 3대째 소농 교육까지 잇는 엠부 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40013,6 +40353,7 @@
 "producerHighlight": [
 "루무키아 농부 협동조합(Rumukia FCS)"
 ],
+"tagline": "1967년부터 니에리 700여 소농의 체리를 모아온 루무키아 조합 가공소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40064,6 +40405,7 @@
 "producerHighlight": [
 "티카기키 농부 협동조합(Thikagiki FCS)"
 ],
+"tagline": "발렌시아 오렌지·캐러멜 향이 돋보이는 무랑가 티카기키 조합 가공소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40110,6 +40452,7 @@
 "producerHighlight": [
 "리스베트 베네가스 감보아"
 ],
+"tagline": "2024 CoE 8위에 오른 타라수 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40156,6 +40499,7 @@
 "producerHighlight": [
 "로헤르 우레냐 이달고"
 ],
+"tagline": "2024 CoE 1위(92.04점)·2026 6위, 타라수 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40364,6 +40708,7 @@
 "producerHighlight": [
 "다이토 기켄 코스타리카(Daito Giken Costa Rica)"
 ],
+"tagline": "해발 2,195m 타라수 고지, CoE 두 차례 우승·이타다키 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40527,6 +40872,7 @@
 "producerHighlight": [
 "베아트리스 엘레나 벨레스 레스트레포"
 ],
+"tagline": "2021 CoE 4위에 오른 안티오키아 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40599,6 +40945,7 @@
 "producerHighlight": [
 "네이데르 삼보니"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 19위, 우일라 피탈리토 내추럴 시드라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40680,6 +41027,7 @@
 "producerHighlight": [
 "다르멘시 아루블라 게"
 ],
+"tagline": "2026 랜드 오브 다이버시티(87.05점), 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40761,6 +41109,7 @@
 "producerHighlight": [
 "다비드 아마도 로드리게스 구티에레스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 쿤디나마르카 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40833,6 +41182,7 @@
 "producerHighlight": [
 "도밍고 토레스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 북산탄데르 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40909,6 +41259,7 @@
 "producerHighlight": [
 "디에고 캄포스"
 ],
+"tagline": "2023 CoE 23위에 오른 우일라 무산소 내추럴 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -40985,6 +41336,7 @@
 "producerHighlight": [
 "호세 에르만 살라사르"
 ],
+"tagline": "2021 CoE 6위(89.32점), 우일라 워시드 아지(Ají) 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41060,6 +41412,7 @@
 "producerHighlight": [
 "후안 오캄포"
 ],
+"tagline": "ACE 파머스 컬렉션 1위(91.01점), 안티오키아 무산소 허니 시드라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41166,6 +41519,7 @@
 "producerHighlight": [
 "호르헤 엘리아스 로하스 바스케스"
 ],
+"tagline": "CoE 24위·랜드 오브 다이버시티, 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41242,6 +41596,7 @@
 "producerHighlight": [
 "마리아 에밀센 산체스 우리베"
 ],
+"tagline": "2021 CoE 12위에 오른 쿤디나마르카 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41318,6 +41673,7 @@
 "producerHighlight": [
 "헤이손 리바노 로페스"
 ],
+"tagline": "2023 CoE 19위에 오른 나리뇨 워시드 카투라·카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41394,6 +41750,7 @@
 "producerHighlight": [
 "미겔 앙헬 보티나 세론"
 ],
+"tagline": "2021 CoE 8위에 오른 우일라 무산소 허니 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41466,6 +41823,7 @@
 "producerHighlight": [
 "호르헤 몬토야 피에드라히타"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 안티오키아 우라오 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41542,6 +41900,7 @@
 "producerHighlight": [
 "테레사 데 헤수스 오스피나 데 로드리게스"
 ],
+"tagline": "2023 CoE 14위에 오른 우일라 무산소 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41672,6 +42031,7 @@
 "카를로스 알베르토 벨랄카사르",
 "라켈 라쏘 무뇨스"
 ],
+"tagline": "2022 CoE 공동 1위(90.65점)·2023 5위, 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41774,6 +42134,7 @@
 "producerHighlight": [
 "아니발 셀레스티노 산체스 부르바노"
 ],
+"tagline": "2021 CoE 공동 2위(90.07점), 우일라 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41846,6 +42207,7 @@
 "producerHighlight": [
 "아니발 산체스"
 ],
+"tagline": "ACE 파머스 컬렉션 5위(88.77점), 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -41996,6 +42358,7 @@
 "producerHighlight": [
 "에이나르 오르티스 파야"
 ],
+"tagline": "2021~2023 CoE 3년 연속 입상, 톨리마 무산소 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42068,6 +42431,7 @@
 "producerHighlight": [
 "메르세데스 노라 델 소코로 고메스 데 고메스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 안티오키아 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42144,6 +42508,7 @@
 "producerHighlight": [
 "티토 아우구스토 부르바노 무뇨스"
 ],
+"tagline": "2022 CoE 13위에 오른 우일라 워시드 콜롬비아",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42214,6 +42579,7 @@
 ],
 "auctionCount": 1,
 "producerHighlight": [],
+"tagline": "2026 ACE 파머스 컬렉션 11위, 나리뇨 워시드 그린 팁 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42286,6 +42652,7 @@
 "producerHighlight": [
 "카를로스 벨랄카사르"
 ],
+"tagline": "ACE 파머스 컬렉션 4위(89.21점), 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42362,6 +42729,7 @@
 "producerHighlight": [
 "세사르 아우구스토 오스피나"
 ],
+"tagline": "2021 CoE 21위에 오른 우일라 무산소 내추럴 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42438,6 +42806,7 @@
 "producerHighlight": [
 "리바르도 마르티네스 고메스"
 ],
+"tagline": "2022 CoE 21위에 오른 나리뇨 허니 카투라·카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42541,6 +42910,7 @@
 "producerHighlight": [
 "아르테미오 리바르도 로페스 로아이사"
 ],
+"tagline": "2022·2023 CoE 4·12위, 나리뇨 무산소 워시드 카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42617,6 +42987,7 @@
 "producerHighlight": [
 "호세 아르카디오 카소"
 ],
+"tagline": "2021 CoE 15위에 오른 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42720,6 +43091,7 @@
 "producerHighlight": [
 "두베르네이 시푸엔테스 파하르도"
 ],
+"tagline": "CoE 9위·랜드 오브 다이버시티, 톨리마 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42796,6 +43168,7 @@
 "producerHighlight": [
 "페드로 미겔 에차바리아"
 ],
+"tagline": "2023 CoE 8위에 오른 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42872,6 +43245,7 @@
 "producerHighlight": [
 "마리아 로비라 무뇨스 데 부르바노"
 ],
+"tagline": "2022 CoE 6위에 오른 우일라 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -42998,6 +43372,7 @@
 "producerHighlight": [
 "빅토르 펠리스 라미레스 크루스"
 ],
+"tagline": "2021~2023 CoE 3년 연속 입상, 우일라 워시드·허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43064,6 +43439,7 @@
 "producerHighlight": [
 "마를론 오르테가"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 13위, 우일라 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43190,6 +43566,7 @@
 "producerHighlight": [
 "알렉산데르 바르가스 오소리오"
 ],
+"tagline": "2021~2023 CoE 3년 연속 입상, 우일라 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43262,6 +43639,7 @@
 "producerHighlight": [
 "빅토르 플로레스"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 15위, 안티오키아 우라오 무산소 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43334,6 +43712,7 @@
 "producerHighlight": [
 "빌톤 베니테스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 빌톤 베니테스의 피엔다모 워시드",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43410,6 +43789,7 @@
 "producerHighlight": [
 "아드리아나 파트리시아 모라 아나코나"
 ],
+"tagline": "2021 CoE 17위에 오른 우일라 내추럴 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43486,6 +43866,7 @@
 "producerHighlight": [
 "에벨리오 아우디아스 라쏘"
 ],
+"tagline": "2023 CoE 15위에 오른 나리뇨 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43594,6 +43975,7 @@
 "producerHighlight": [
 "디오판 무뇨스 코르도바"
 ],
+"tagline": "2025·2026 랜드 오브 다이버시티 출품, 우일라 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43693,6 +44075,7 @@
 "producerHighlight": [
 "루이스 카를로스 산체스 모야노"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 우일라 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43796,6 +44179,7 @@
 "producerHighlight": [
 "도리스 마리아 카카이스"
 ],
+"tagline": "CoE 4위·랜드 오브 다이버시티, 톨리마 허니·내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43872,6 +44256,7 @@
 "producerHighlight": [
 "호세 이그나시오 고메스 로페스"
 ],
+"tagline": "2022 CoE 20위에 오른 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -43948,6 +44333,7 @@
 "producerHighlight": [
 "에딘손 라미레스 로페스"
 ],
+"tagline": "2021 CoE 20위에 오른 우일라 워시드 카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44024,6 +44410,7 @@
 "producerHighlight": [
 "블랑카 루비스 로페스 이바타"
 ],
+"tagline": "2023 CoE 20위, 우일라의 워시드 아지(Ají) 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44100,6 +44487,7 @@
 "producerHighlight": [
 "레오나르도 에나오 트리아나"
 ],
+"tagline": "2021 CoE 16위에 오른 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44172,6 +44560,7 @@
 "producerHighlight": [
 "세르히오 알베르토 카로 고메스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44244,6 +44633,7 @@
 "producerHighlight": [
 "루이스 에르네스토 니에토 카카이스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.67점), 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44316,6 +44706,7 @@
 "producerHighlight": [
 "호세 히랄도"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 17위, 퀸디오 피하오 더블 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44392,6 +44783,7 @@
 "producerHighlight": [
 "안드레스 펠리페 론도뇨 몬토야"
 ],
+"tagline": "2022 CoE 12위에 오른 바예 델 카우카 내추럴 카투라·버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44505,6 +44897,7 @@
 "producerHighlight": [
 "요한 구티에레스 파야"
 ],
+"tagline": "2023 CoE 21위에 오른 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44657,6 +45050,7 @@
 "producerHighlight": [
 "두베르네이 시푸엔테스 파하르도"
 ],
+"tagline": "CoE 공동 1위·랜드 오브 다이버시티, 톨리마 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44729,6 +45123,7 @@
 "producerHighlight": [
 "타티아나 페테"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 18위, 우일라 무산소 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44801,6 +45196,7 @@
 "producerHighlight": [
 "미겔 알베이로 세풀베다 아리아스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 북산탄데르 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44873,6 +45269,7 @@
 "producerHighlight": [
 "밀톤 레오나르도 몬로이 로페스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(87.86점), 톨리마 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -44957,6 +45354,7 @@
 "producerHighlight": [
 "레이디 요하나 베르가라 오르티스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 우일라 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45012,6 +45410,7 @@
 "와일더 라쏘"
 ],
 "terroir": "우일라 산 아돌포(아세베도) 고지 · 마그달레나 상류 협곡 · 해발 1,900~2,100m",
+"tagline": "나무마다 컵핑해 선발한 우일라 2,100m '퓨어 제네틱스' 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45084,6 +45483,7 @@
 "producerHighlight": [
 "에디에르 페르도모"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 6위, 우일라 피탈리토 더블 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45156,6 +45556,7 @@
 "producerHighlight": [
 "빅토르 안드레스 라미레스 로페스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 우일라 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45232,6 +45633,7 @@
 "producerHighlight": [
 "하비에르 무뇨스"
 ],
+"tagline": "2021 CoE 19위에 오른 우일라 내추럴 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45308,6 +45710,7 @@
 "producerHighlight": [
 "헤르만 산체스 페뉴엘라"
 ],
+"tagline": "2023 CoE 13위에 오른 톨리마 워시드 카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45384,6 +45787,7 @@
 "producerHighlight": [
 "콘수엘로 마리아 가르시아 마린"
 ],
+"tagline": "2021 CoE 11위에 오른 퀸디오 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45510,6 +45914,7 @@
 "producerHighlight": [
 "카를로스 알베르토 벨랄카사르"
 ],
+"tagline": "2023 CoE 공동 2위(90.39점), 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45586,6 +45991,7 @@
 "producerHighlight": [
 "아리 호세 솔리스"
 ],
+"tagline": "2022 CoE 17위에 오른 우일라 내추럴 콜롬비아",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45658,6 +46064,7 @@
 "producerHighlight": [
 "세르히오 알베르토 카로 고메스"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 안티오키아 허니 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45730,6 +46137,7 @@
 "producerHighlight": [
 "카를로스 키뇨네스"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 8위, 카우카 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45802,6 +46210,7 @@
 "producerHighlight": [
 "알레한드로 알바레스 베리오"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.21점), 칼다스 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45880,6 +46289,7 @@
 "producerHighlight": [
 "알바로 카밀로 토레스 로드리게스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(87.19점), 산탄데르 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -45964,6 +46374,7 @@
 "producerHighlight": [
 "앙헬 마리아 로하스 바스케스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.18점), 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46039,6 +46450,7 @@
 "producerHighlight": [
 "호세 포사다"
 ],
+"tagline": "ACE 파머스 컬렉션 3위(90.12점), 안티오키아 워시드 재래종",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46111,6 +46523,7 @@
 "producerHighlight": [
 "호세 히랄도"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 10위, 퀸디오 피하오 옥시 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46183,6 +46596,7 @@
 "producerHighlight": [
 "마리아 에르네스티나 곤살레스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 북산탄데르 워시드 게이샤·카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46255,6 +46669,7 @@
 "producerHighlight": [
 "마리아 닐사 가르손 디아스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.37점), 카우카 워시드 카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46312,6 +46727,7 @@
 "다비드 루벤 고메스"
 ],
 "terroir": "우일라 라 플라타 라 플로리다 · 가파른 안데스 경사 · 서늘한 미기후",
+"tagline": "22일 천천히 말리는 라 플라타 20년 경력 농부의 4헥타르 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46384,6 +46800,7 @@
 "producerHighlight": [
 "도밍고 토레스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 북산탄데르 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46483,6 +46900,7 @@
 "producerHighlight": [
 "헤이네르 안드레이 라쏘 오헤다"
 ],
+"tagline": "2025·2026 랜드 오브 다이버시티 출품, 우일라 허니 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46586,6 +47004,7 @@
 "producerHighlight": [
 "알바 디엘라 로페스 리아스코스"
 ],
+"tagline": "CoE 15위·랜드 오브 다이버시티, 나리뇨 무산소 워시드 카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46662,6 +47081,7 @@
 "producerHighlight": [
 "루이스 구티에레스 로드리게스"
 ],
+"tagline": "2022 CoE 19위에 오른 우일라 내추럴 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46734,6 +47154,7 @@
 "producerHighlight": [
 "이스라엘 에르난데스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 톨리마 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46813,6 +47234,7 @@
 "producerHighlight": [
 "낸시 릴리아나 마카 피니야"
 ],
+"tagline": "2021 CoE 3위(89.46점), 카우카 내추럴 카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -46915,6 +47337,7 @@
 "producerHighlight": [
 "앙헬 마리아 로하스 바스케스"
 ],
+"tagline": "2023 CoE 공동 3위(90.33점), 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47018,6 +47441,7 @@
 "producerHighlight": [
 "세르비오 툴리오 보티나 키나요스"
 ],
+"tagline": "2021·2022 CoE 9·16위, 우일라 워시드 버번·핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47074,6 +47498,7 @@
 "호세 히랄도"
 ],
 "terroir": "우일라 팔레스티나 일대 산지 · 해발 1,700~2,200m · 소농 체리를 모아 가공",
+"tagline": "개방·밀폐 2단계 효모 워시드로 옴블리곤을 빚는 팔레스티나 공동 가공장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47146,6 +47571,7 @@
 "producerHighlight": [
 "파블로 디아스"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 12위, 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47222,6 +47648,7 @@
 "producerHighlight": [
 "호세 엘시아스 마르티네스 구스만"
 ],
+"tagline": "2021 CoE 5위에 오른 우일라 워시드 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47294,6 +47721,7 @@
 "producerHighlight": [
 "메리 에레라 카스트로"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 쿤디나마르카 워시드 카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47370,6 +47798,7 @@
 "producerHighlight": [
 "루카스 헤르만 멜로 핀차오"
 ],
+"tagline": "2023 CoE 27위에 오른 나리뇨 워시드 콜롬비아·티피카",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47446,6 +47875,7 @@
 "producerHighlight": [
 "에딘손 리카르도 브라보 우르바노"
 ],
+"tagline": "2023 CoE 18위에 오른 우일라 워시드 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47518,6 +47948,7 @@
 "producerHighlight": [
 "호세 마우리시오 몬토야 피에드라히타"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 안티오키아 우라오 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47590,6 +48021,7 @@
 "producerHighlight": [
 "세실리아 베아트리스 알모나시드 로하스"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 우일라 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47666,6 +48098,7 @@
 "producerHighlight": [
 "오스카르 에두아르도 레알페"
 ],
+"tagline": "2022 CoE 14위에 오른 카우카 내추럴 카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47738,6 +48171,7 @@
 "producerHighlight": [
 "에딜베르토 우레고 피네다"
 ],
+"tagline": "2025 랜드 오브 다이버시티 출품, 쿤디나마르카 워시드 카스티요",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47817,6 +48251,7 @@
 "producerHighlight": [
 "호르헤 엘리아스 로하스 바스케스"
 ],
+"tagline": "2022 CoE 3위(89.43점), 톨리마 허니 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47889,6 +48324,7 @@
 "producerHighlight": [
 "엘킨 마우리시오 우레고 몬토야"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.55점), 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -47961,6 +48397,7 @@
 "producerHighlight": [
 "엘피디오 아르볼레다 타바레스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.16점), 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48063,6 +48500,7 @@
 "producerHighlight": [
 "파블로 안드레스 게레로 페레스"
 ],
+"tagline": "2021 CoE 공동 1위(90.61점), 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48135,6 +48573,7 @@
 "producerHighlight": [
 "윌손 오를란도 하나메호이 카를로사마"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48207,6 +48646,7 @@
 "producerHighlight": [
 "이시드로 카스티요"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 나리뇨 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48277,6 +48717,7 @@
 ],
 "auctionCount": 1,
 "producerHighlight": [],
+"tagline": "2026 ACE 파머스 컬렉션 9위, 톨리마 플라나다스 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48349,6 +48790,7 @@
 "producerHighlight": [
 "이사벨 오르도녜스"
 ],
+"tagline": "2026 ACE 파머스 컬렉션 7위, 나리뇨 콜론 워시드 오렌지 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48421,6 +48863,7 @@
 "producerHighlight": [
 "크리스 마델레니 살세도 리오스"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.33점), 톨리마 내추럴 핑크 버번",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48493,6 +48936,7 @@
 "producerHighlight": [
 "클라우디아 P 콜메나레스 페냘로사"
 ],
+"tagline": "2026 랜드 오브 다이버시티 출품, 쿤디나마르카 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48565,6 +49009,7 @@
 "producerHighlight": [
 "파비오 넬손 우레고 볼리바르"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.49점), 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48614,6 +49059,7 @@
 ],
 "beanCount": 0,
 "producerHighlight": [],
+"tagline": "발효 과일 스타터 '컬처링'으로 향미를 설계하는 리사랄다 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48686,6 +49132,7 @@
 "producerHighlight": [
 "헤르만 아우구스토 트루히요 아랑고"
 ],
+"tagline": "2026 랜드 오브 다이버시티(87.59점), 안티오키아 내추럴 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48758,6 +49205,7 @@
 "producerHighlight": [
 "호세 마우리시오 몬토야 피에드라히타"
 ],
+"tagline": "2026 랜드 오브 다이버시티(86.88점), 안티오키아 워시드 치로소",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48834,6 +49282,7 @@
 "producerHighlight": [
 "반엑스포트(Banexport)"
 ],
+"tagline": "2023 CoE 10위에 오른 카우카 무산소 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -48910,6 +49359,7 @@
 "producerHighlight": [
 "아나이다 히메나 마르티네스 엔리케스"
 ],
+"tagline": "2023 CoE 9위에 오른 나리뇨 무산소 허니 카투라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49501,6 +49951,7 @@
 "beanCount": 0,
 "story": "파나마 치리키 주 코르디예라 지역 해발 1,400m 지대에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "치리키 코르디예라 1,400m 고지의 내추럴 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49551,6 +50002,7 @@
 "producerHighlight": [
 "호세"
 ],
+"tagline": "고도별 구획 관리로 2018년부터 국내에 소개돼 온 보케테 워시드 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49652,6 +50104,7 @@
 "beanCount": 0,
 "story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 내추럴 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "파나마 보케테 고지의 달콤한 내추럴 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49848,6 +50301,7 @@
 "producerHighlight": [
 "라마스투스 가문"
 ],
+"tagline": "라 아미스타드 공원 속 건기에도 비 내리는 라마스투스 가문의 북단 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -49923,6 +50377,7 @@
 "beanCount": 0,
 "story": "파나마 티에라스 알타스 밤비토 지역에 자리한 커피 농장입니다. 게이샤 품종을 워시드 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "티에라스 알타스 밤비토의 맑은 워시드 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50089,6 +50544,7 @@
 "producerHighlight": [
 "마누엘 부락"
 ],
+"tagline": "티에라스 알타스 볼칸 1,600m 고지의 내추럴 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50358,6 +50814,7 @@
 "beanCount": 0,
 "story": "파나마 치리키 주 보케테 지역에 자리한 커피 농장입니다. 게이샤 품종을 재배하며 워시드, 허니, 내추럴 방식으로 커피를 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "워시드·허니·내추럴을 두루 선보이는 보케테 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50396,6 +50853,7 @@
 "beanCount": 0,
 "story": "파나마 티에라스 알타스 볼칸 지역 해발 1,650m 지대에 자리한 커피 농장입니다. 카투라 품종을 내추럴 방식으로 가공해 생산합니다.",
 "producerHighlight": [],
+"tagline": "티에라스 알타스 볼칸 1,650m 고지의 내추럴 카투라 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50746,6 +51204,7 @@
 "producerHighlight": [
 "루시치 게라 가족"
 ],
+"tagline": "숲을 복원하며 밀폐 발효·저온실 건조로 빚는 밤비토 1,800m 마이크로 랏",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -50860,6 +51319,7 @@
 "producerHighlight": [
 "에스텔라 피티 가족"
 ],
+"tagline": "2026 BoP 5위(94.88점), 세로 푼타 화산 협곡의 게이샤 가족 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -51104,6 +51564,7 @@
 "구티에레스 가문",
 "에드가르 구티에레스"
 ],
+"tagline": "3대째 낙농 목장을 재생농업 커피밭으로 바꾼 보케테 ET-47·파카마라",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -51343,6 +51804,7 @@
 }
 ],
 "producerHighlight": [],
+"tagline": "140ha 운무림 보호구역, 2023 BoP 1위·2026 7위 친환경 게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -51388,6 +51850,7 @@
 }
 ],
 "producerHighlight": [],
+"tagline": "바루 화산에서 6개 농장으로 넓힌 해발 1,900m 저탄소 게이샤 전문 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -51568,6 +52031,7 @@
 "마르고트 푸엔테스",
 "마리오 기옌"
 ],
+"tagline": "2025 BoP 5위 카이로스(94.75점), 알토 하라미요 게이샤 농장",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -51788,6 +52252,7 @@
 "producerHighlight": [
 "윌프레도 아리아스 칸디아"
 ],
+"tagline": "2024 페루 CoE 공동 2위(90.21점), 쿠스코 워시드 버번·게이샤",
 "profileLevel": "place",
 "photo": {
 "m": "country_fallback",
@@ -52649,6 +53114,7 @@
 "앤드루 포드",
 "휘트니 가문"
 ],
+"tagline": "2004 팀 웬델보 WBC 우승 원두, 님빈 고위도 화산토의 단일 K7",
 "profileLevel": "place"
 },
 {
@@ -52722,6 +53188,7 @@
 "producerHighlight": [
 "크레이그와 타마라 헤이워드 부부"
 ],
+"tagline": "바이런 베이 내륙 현무암 능선, 골든빈 금메달 무농약 가족 농장",
 "profileLevel": "place"
 },
 {
@@ -52811,6 +53278,7 @@
 "producerHighlight": [
 "매클라플린 가족"
 ],
+"tagline": "1987년부터 3대째 이어온 호주 최고(最古) 상업 커피 농장",
 "profileLevel": "place"
 },
 {
@@ -52963,6 +53431,7 @@
 "producerHighlight": [
 "무랫 가문"
 ],
+"tagline": "옛 담배밭 95헥타르에 일군 호주 최대급 스페셜티·락틱 발효 농장",
 "profileLevel": "place"
 },
 {
@@ -53057,6 +53526,7 @@
 "준 젠트벨트 시니어 부부",
 "리베카 젠트벨트"
 ],
+"tagline": "1987년 NSW 첫 상업 재배, 태양광 로스터리를 품은 바이런 베이 K7",
 "profileLevel": "place"
 },
 {
@@ -53146,6 +53616,7 @@
 "producerHighlight": [
 "세스·미셸 레이퍼드 부부"
 ],
+"tagline": "아보카도 밭에서 열대우림 속 무농약 K7 단일 농장으로 거듭난 테번 밭",
 "profileLevel": "place"
 },
 {
@@ -53236,6 +53707,7 @@
 "루시 스토커",
 "제임스 매스터먼"
 ],
+"tagline": "해발 1,030m 호주 최고 고지, 사화산 안개 속 11개월을 익히는 카투아이",
 "profileLevel": "place"
 },
 {

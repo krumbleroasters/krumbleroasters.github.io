@@ -1376,6 +1376,51 @@ window.CI_I18N = (function () {
     }
   });
 
+  /* ═════════ 2026-12-08 커피 패스포트 (KО·EN·JA) ═════════ */
+  addPage({
+    text: {
+      "커피 패스포트": "Coffee Passport||コーヒーパスポート",
+      "기록 리스트": "My records||記録リスト",
+      "마신 커피가 산지별 도장으로 찍힙니다. 지도와 도장을 눌러 보세요. 카드는 9:16 이미지로 저장됩니다.":
+        "Every coffee you drink becomes a stamp from its origin. Tap the map or a stamp to look closer, and save the card as a 9:16 image.||飲んだコーヒーが産地ごとのスタンプになります。地図やスタンプを押して見てください。カードは9:16画像で保存できます。",
+      "아직 찍힌 도장이 없어요. 사진 한 장이면 첫 도장이 찍힙니다.":
+        "No stamps yet. One photo is all it takes for the first stamp.||まだスタンプがありません。写真1枚で最初のスタンプが押されます。",
+      "스토리 카드로 저장": "Save as story card||ストーリーカードで保存",
+      "1080×1920 PNG로 저장됩니다 · 지도·도장을 눌러 보세요":
+        "Saves as a 1080×1920 PNG · tap the map or a stamp||1080×1920のPNGで保存されます · 地図・スタンプを押してみてください",
+      "카드 안 ‹ › 로 페이지를 넘깁니다 · 1080×1920 PNG 저장":
+        "Turn the page with ‹ › on the card · saves as a 1080×1920 PNG||カード内の ‹ › でページをめくります · 1080×1920のPNGで保存",
+      "농장·산지": "Farm · origin||農園・産地",
+      "고도": "Altitude||標高",
+      "도장": "Stamp||スタンプ",
+      "산지 미지정": "Origin not set||産地未設定",
+      "사진 불러오는 중…": "Loading photo…||写真を読み込み中…",
+      "기록 수정": "Edit entry||記録を修正",
+      "저장했어요": "Saved||保存しました",
+      "카드를 저장하지 못했어요": "Couldn't save the card||カードを保存できませんでした",
+      "먼저 커피를 기록해 주세요": "Log a coffee first||先にコーヒーを記録してください",
+      "도장을 찍었어요": "Stamp added||スタンプを押しました",
+      "패스포트에 도장 찍기": "Stamp my passport||パスポートにスタンプを押す",
+      "커피 패스포트에 이 농장 도장 찍기": "Stamp this farm in my coffee passport||この農園のスタンプをコーヒーパスポートに押す",
+      "이 커피를 기록하면 패스포트에 도장이 찍힙니다":
+        "Log this coffee and it becomes a stamp in your passport||このコーヒーを記録するとパスポートにスタンプが押されます",
+      "패스포트 카드를 저장했어요 · 1080×1920 PNG":
+        "Passport card saved · 1080×1920 PNG||パスポートカードを保存しました · 1080×1920 PNG"
+    },
+    html: {
+      "내 커피 패스포트": "My coffee <em>passport</em>||私のコーヒー<em>パスポート</em>"
+    },
+    attr: {
+      "커피 패스포트": "Coffee Passport||コーヒーパスポート",
+      "내 커피 패스포트 카드": "My coffee passport card||私のコーヒーパスポートカード",
+      "국가 빠른 필터": "Filter by country||国でしぼり込む",
+      "내 커피 기록 화면": "My coffee log views||コーヒー記録の画面"
+    },
+    templ: [
+      "이미 찍힌 도장이에요 · {}||Already stamped · {}||もう押してあるスタンプです · {}"
+    ]
+  });
+
   merge(A, A0);
   var out = { text: T, html: H, templ: M, gloss: G, attr: A };
   return out;

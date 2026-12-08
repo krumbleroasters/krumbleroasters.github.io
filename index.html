@@ -516,6 +516,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
   .c-name{margin:9px 0 0;font-size:20px;font-weight:800;letter-spacing:-.025em;line-height:1.28;word-break:keep-all;overflow-wrap:break-word}
   .c-en{margin:4px 0 0;font-size:11.5px;color:var(--ink-soft);letter-spacing:.02em}
+  /* 농장 한 줄 소개(tagline) — 농장명·영문명 아래 서브타이틀 (v2 JSON) */
+  .c-tagline{margin:6px 0 0;font-size:12.5px;font-weight:600;color:var(--primary,#14452b);letter-spacing:-.01em;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
   .c-region{margin:10px 0 0;font-size:13px;font-weight:600;color:var(--green);display:flex;align-items:center;gap:5px}
   .c-region svg{flex:none}
 
@@ -2269,12 +2271,15 @@ function photoBlock(p, cls) {
 const DV2 = {
   ko: { log: "내 커피 로그에 기록하기", logTitle: "이 산지·농장의 커피를 내 로그에 기록하기",
         elev: "고도", variety: "품종", process: "가공", kws: "읽은 낱말", kwTitle: "이 낱말을 빼고 다시 찾기",
+        passport: "패스포트에 도장 찍기", passportPlaceTitle: "커피 패스포트에 이 산지 도장 찍기", passportBeanTitle: "커피 패스포트에 이 원두 도장 찍기",
         excluded: "제외 → 후보", noCand: "후보를 찾지 못했어요", notFound: "이 낱말을 빼니 맞는 후보가 없어요. 읽은 글자에서 다른 낱말을 지워 보세요." },
   en: { log: "Log this coffee", logTitle: "Add this origin's coffees to my coffee log",
         elev: "Altitude", variety: "Variety", process: "Process", kws: "Read words", kwTitle: "Search again without this word",
+        passport: "Stamp my passport", passportPlaceTitle: "Stamp this origin in my coffee passport", passportBeanTitle: "Stamp this coffee in my coffee passport",
         excluded: "removed → candidates", noCand: "No match found", notFound: "No match after removing that word. Try removing another word from the text." },
   ja: { log: "コーヒー記録に追加", logTitle: "この産地・農園のコーヒーを記録に追加",
         elev: "標高", variety: "品種", process: "精製", kws: "読み取った語", kwTitle: "この語を外して再検索",
+        passport: "パスポートにスタンプを押す", passportPlaceTitle: "この産地のスタンプをコーヒーパスポートに押す", passportBeanTitle: "この豆のスタンプをコーヒーパスポートに押す",
         excluded: "を除外 → 候補", noCand: "候補が見つかりません", notFound: "この語を外すと候補がありません。読み取った文字から別の語を消してみてください。" }
 };
 function dv(k) { const l = uiLang(); return (DV2[l] || DV2.ko)[k] || DV2.ko[k]; }
@@ -2315,6 +2320,7 @@ function cardForPlace(p0) {
     <div class="eyebrow">${p.kind === "farm" ? "FARM" : p.kind === "country" ? "COUNTRY" : "ORIGIN"} ${precisionBadge(p)} ${auctionBadge(p)}</div>
     <h2 class="c-name">${esc(p.country)} · ${esc(p.name)}</h2>
     <p class="c-en">${esc(p.nameEn || "")}</p>
+    ${p.tagline ? `<p class="c-tagline">${esc(p.tagline)}</p>` : ""}
     <div class="c-region"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
       ${p.lat.toFixed(2)}°, ${p.lon.toFixed(2)}° · 이곳에서 온 생두 <b>${beans.length.toLocaleString()}</b>종</div>
     ${specs.length ? `<div class="kspec">${specs.map(([k, v]) => `<span class="kb"><span class="k">${esc(k)}</span><b>${esc(v)}</b></span>`).join("")}</div>` : ""}
@@ -2323,9 +2329,9 @@ function cardForPlace(p0) {
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h11v6.5A4.5 4.5 0 0 1 11.5 19h-2A4.5 4.5 0 0 1 5 14.5V8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M16 9.5h1.6a2.4 2.4 0 0 1 0 4.8H16" stroke="currentColor" stroke-width="1.9"/><path d="M9 4.5v1.8M12 4.5v1.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
         ${esc(dv("log"))}
       </a>
-      <a class="kpass" href="log.html?stamp=${encodeURIComponent(p.id)}&amp;pp=1" title="커피 패스포트에 이 산지 도장 찍기">
+      <a class="kpass" href="log.html?stamp=${encodeURIComponent(p.id)}&amp;pp=1" title="${esc(dv("passportPlaceTitle"))}">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="5.2" stroke="currentColor" stroke-width="1.3"/><path d="M12 8.4v7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        패스포트에 도장 찍기
+        ${esc(dv("passport"))}
       </a>
     </div>
     <dl class="stats">
@@ -2404,9 +2410,9 @@ function cardForBean(b) {
     <div class="c-region"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2"/></svg>
       ${esc(b.country)}${b.region ? " · " + esc(b.region) : ""}${b.farm ? " · " + esc(b.farm) : ""}</div>
     <div class="klogrow">
-      <a class="kpass" href="log.html?stamp=${encodeURIComponent(b.id)}&amp;pp=1" title="커피 패스포트에 이 원두 도장 찍기">
+      <a class="kpass" href="log.html?stamp=${encodeURIComponent(b.id)}&amp;pp=1" title="${esc(dv("passportBeanTitle"))}">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.4" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="5.2" stroke="currentColor" stroke-width="1.3"/><path d="M12 8.4v7.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-        패스포트에 도장 찍기
+        ${esc(dv("passport"))}
       </a>
     </div>
     <dl class="stats">
@@ -4181,7 +4187,7 @@ boot();
 <script src="qr-tools.js?v=20261205a"></script>
 <script src="site-tools.js?v=20261208b"></script>
 <script src="site-notice.js?v=20261130a"></script>
-<script src="i18n-data.js?v=20261205d"></script>
+<script src="i18n-data.js?v=20261208a"></script>
 <script src="i18n-pages.js?v=20261205c"></script>
 <script src="i18n-places.js?v=20261201b"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>

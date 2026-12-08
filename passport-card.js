@@ -40,6 +40,30 @@
   };
   var SHAPE_KO = { ring: "원형", oval: "타원", rect: "사각", hex: "육각", doubleRing: "이중 테두리" };
 
+  /* ---------- 화면 언어 (KO · EN · JA) ----------
+     카드의 여권 표기(ONCOFFEELOG · COFFEE PASSPORT · MRZ)는 그대로 두고,
+     화면에 뜨는 도움말·토스트·빈 카드 안내만 고른 언어로 씁니다. */
+  function uiLang() {
+    return (window.CI && window.CI.i18n && window.CI.i18n.lang)
+      || (document.documentElement && document.documentElement.getAttribute
+        && document.documentElement.getAttribute("data-lang")) || "ko";
+  }
+  var SAY = {
+    emptyLine1: { ko: "마신 커피를 기록하면", en: "Log the coffee you drink", ja: "飲んだコーヒーを記録すると" },
+    emptyLine2: { ko: "이 자리에 도장이 찍힙니다", en: "and a stamp lands here", ja: "ここにスタンプが押されます" },
+    saved: { ko: "저장했어요", en: "Saved", ja: "保存しました" },
+    saveToast: { ko: "패스포트 카드를 저장했어요 · 1080×1920 PNG", en: "Passport card saved · 1080×1920 PNG", ja: "パスポートカードを保存しました · 1080×1920 PNG" },
+    saveFail: { ko: "카드를 저장하지 못했어요", en: "Couldn't save the card", ja: "カードを保存できませんでした" },
+    needRecord: { ko: "먼저 커피를 기록해 주세요", en: "Log a coffee first", ja: "先にコーヒーを記録してください" },
+    stamped: { ko: "도장을 찍었어요", en: "Stamp added", ja: "スタンプを押しました" },
+    all: { ko: "전체", en: "All", ja: "すべて" }
+  };
+  function say(key) {
+    var row = SAY[key];
+    if (!row) return "";
+    return row[uiLang()] || row.ko;
+  }
+
   /* ---------- 작은 도구들 ---------- */
   function hash32(s) {
     var h = 2166136261, i;
@@ -563,7 +587,7 @@
     var pad = Math.round(Math.max(w, h) * 0.1);
     var vb = [-w / 2 - pad, -h / 2 - pad, w + pad * 2, h + pad * 2];
     var out = [];
-    out.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + vb.join(" ") + '" width="' + Math.round(w + pad * 2) + '" height="' + Math.round(h + pad * 2) + '" role="img" aria-label="' + esc(spec.topText + " " + spec.midText + " 도장") + '">');
+    out.push('<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + vb.join(" ") + '" width="' + Math.round(w + pad * 2) + '" height="' + Math.round(h + pad * 2) + '" role="img" aria-label="' + esc(spec.topText + " " + spec.midText + " " + (uiLang() === "ja" ? "スタンプ" : uiLang() === "en" ? "stamp" : "도장")) + '">');
     if (opts.rough) {
       out.push('<defs><filter id="ppr" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="3" seed="' + (spec.h % 97) + '" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter></defs>');
     }
@@ -911,8 +935,8 @@
     drawTracked(ctx, "NO STAMP YET", cx, cy - 6, 34, 5, "center");
     ctx.fillStyle = C.inkSoft;
     ctx.font = "600 30px " + SANS;
-    drawTracked(ctx, "마신 커피를 기록하면", cx, cy + 62, 30, 0, "center");
-    drawTracked(ctx, "이 자리에 도장이 찍힙니다", cx, cy + 104, 30, 0, "center");
+    drawTracked(ctx, say("emptyLine1"), cx, cy + 62, 30, 0, "center");
+    drawTracked(ctx, say("emptyLine2"), cx, cy + 104, 30, 0, "center");
     ctx.restore();
   }
 
@@ -998,7 +1022,7 @@
 
   function save() {
     if (!model || !model.recs.length) {
-      if (bridge && bridge.toast) bridge.toast("먼저 커피를 기록해 주세요");
+      if (bridge && bridge.toast) bridge.toast(say("needRecord"));
       return Promise.resolve(false);
     }
     return new Promise(function (resolve) {
@@ -1036,7 +1060,7 @@
     wrap.innerHTML =
       '<div class="ppFxInk">' + svg + "</div>" +
       '<div class="ppFxRing"></div>' +
-      '<div class="ppFxTxt"><b>' + esc(spec.topText) + "</b><span>도장을 찍었어요</span></div>";
+      '<div class="ppFxTxt"><b>' + esc(spec.topText) + "</b><span>" + esc(say("stamped")) + "</span></div>";
     document.body.appendChild(wrap);
     if (navigator.vibrate) { try { navigator.vibrate([12, 40, 22]); } catch (e) {} }
     setTimeout(function () { wrap.classList.add("out"); }, 1500);
@@ -1065,10 +1089,10 @@
         save().then(function (ok) {
           saveBtn.disabled = false;
           if (ok) {
-            saveBtn.textContent = "저장했어요";
-            if (bridge.toast) bridge.toast("패스포트 카드를 저장했어요 · 1080×1920 PNG");
+            saveBtn.textContent = say("saved");
+            if (bridge.toast) bridge.toast(say("saveToast"));
             setTimeout(function () { saveBtn.textContent = label; }, 2000);
-          } else if (bridge.toast) bridge.toast("카드를 저장하지 못했어요");
+          } else if (bridge.toast) bridge.toast(say("saveFail"));
         });
       });
     }
@@ -1104,6 +1128,9 @@
       else if (e.key === "ArrowRight") pageMove(1);
     });
 
+    /* 언어를 바꾸면 카드 안 안내문·국가 칩도 그 언어로 다시 그립니다 (i18n.js의 ci:lang) */
+    document.addEventListener("ci:lang", function () { render(); renderChips(); });
+
     render();
     renderChips();
   }
@@ -1112,10 +1139,12 @@
     var box = document.getElementById("ppChips");
     if (!box || !model) return;
     var all = model.recs.length;
-    var html = ['<button type="button" class="ppchip' + (filterKo ? "" : " on") + '" data-pp-country="">전체 <b>' + all + "</b></button>"];
+    var html = ['<button type="button" class="ppchip' + (filterKo ? "" : " on") + '" data-pp-country="">' + esc(say("all")) + " <b>" + all + "</b></button>"];
     model.countries.forEach(function (c) {
+      var label = uiLang() === "ko" ? c.ko
+        : ((bridge && bridge.countryLabel ? bridge.countryLabel(c.ko) : "") || c.en || c.ko);
       html.push('<button type="button" class="ppchip' + (filterKo === c.ko ? " on" : "") + '" data-pp-country="' + esc(c.ko) + '">' +
-        esc(c.ko) + " <b>" + c.n + "</b></button>");
+        esc(label) + " <b>" + c.n + "</b></button>");
     });
     box.innerHTML = html.join("");
   }
