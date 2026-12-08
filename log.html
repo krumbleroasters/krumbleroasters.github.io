@@ -3015,7 +3015,18 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     var link = r.beanId ? "./?bean=" + encodeURIComponent(r.beanId)
       : r.placeId ? "./?place=" + encodeURIComponent(r.placeId) : "";
 
-    $("#sheetTitle").textContent = r.name || spec.midText || "도장";
+    /* 제목 — 기록에 남긴 이름을 먼저 쓰고, 영·일 화면에서는 카탈로그의 그 언어 이름이 있으면 그걸 씁니다 */
+    var langNow = document.documentElement.getAttribute("data-lang") || "ko";
+    var title = r.name || spec.midText || (langNow !== "ko" && window.CI && window.CI.t ? window.CI.t("도장") : "도장");
+    if (langNow !== "ko") {
+      var alt = (langNow === "ja" ? (bean && bean.nameJa) : (bean && bean.nameEn)) || (plc && plc.nameEn) || "";
+      if (langNow === "ja" && (!alt || !/[\u3040-\u30ff\u4e00-\u9fff]/.test(alt)) && window.CI && window.CI.t) {
+        var jaAlt = window.CI.t(r.farm || (plc && plc.name) || r.name || "");
+        if (jaAlt && !/[\uac00-\ud7a3]/.test(jaAlt)) alt = jaAlt;
+      }
+      if (alt) title = alt;
+    }
+    $("#sheetTitle").textContent = title;
     $("#sheetKicker").textContent = "Passport stamp · " + (spec.topText || "");
     $("#sheetBody").innerHTML =
       '<div class="ppdetail">' +
