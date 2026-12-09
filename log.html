@@ -3111,11 +3111,14 @@ window.CI_I18N.text = window.CI_I18N.text || {};
     var elev = (plc && plc.elevation) || "";
     var proc = (bean && bean.process) || "";
     var procEn = spec.procEn || "";
+    var langNow = document.documentElement.getAttribute("data-lang") || "ko";
+    /* 가공 이름은 한 번만 — '블랙 허니 · HONEY' 처럼 같은 말을 두 번 쓰지 않습니다 */
+    var procText = langNow === "ko" ? (proc || procEn || "—") : (procEn || proc || "—");
     var rows = [];
     rows.push(["국가", r.country || "—"]);
     rows.push(["농장·산지", r.farm || (plc && plc.kind === "farm" ? plc.name : r.region) || "—"]);
     rows.push(["고도", elev || (spec.elevMax ? (spec.elevMax.toLocaleString("ko-KR") + "m") : "—")]);
-    rows.push(["가공", proc ? proc + (procEn ? " · " + procEn : "") : (procEn || "—")]);
+    rows.push(["가공", procText]);
     rows.push(["마신 날", fmtDate(r.date) || "—"]);
     rows.push(["별점", r.rating ? starsPlain(r.rating) : "—"]);
     if (r.cafe) rows.push(["마신 곳", r.cafe]);
@@ -3124,7 +3127,6 @@ window.CI_I18N.text = window.CI_I18N.text || {};
       : r.placeId ? "./?place=" + encodeURIComponent(r.placeId) : "";
 
     /* 제목 — 기록에 남긴 이름을 먼저 쓰고, 영·일 화면에서는 카탈로그의 그 언어 이름이 있으면 그걸 씁니다 */
-    var langNow = document.documentElement.getAttribute("data-lang") || "ko";
     var title = r.name || spec.midText || (langNow !== "ko" && window.CI && window.CI.t ? window.CI.t("도장") : "도장");
     if (langNow !== "ko") {
       var alt = (langNow === "ja" ? (bean && bean.nameJa) : (bean && bean.nameEn)) || (plc && plc.nameEn) || "";
