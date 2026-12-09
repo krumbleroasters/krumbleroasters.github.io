@@ -201,9 +201,9 @@
 
   /* 브랜드 워드마크 · 하단 탭바 이름 — 언어에 맞춰 (프로토타입은 라틴 소문자 워드마크) */
   var TAB = {
-    ko: { map: "커피 지도", log: "내 커피 기록", qr: "카페 QR", farms: "농장 아카이브" },
-    en: { map: "Coffee map", log: "My coffee log", qr: "Cafe QR", farms: "Farm archive" },
-    ja: { map: "コーヒーマップ", log: "コーヒー記録", qr: "カフェQR", farms: "農園アーカイブ" }
+    ko: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "대회 일정", biz: "카페·로스터" },
+    en: { explore: "Explore", log: "My Log", magazine: "Magazine", events: "Events", biz: "Cafe·Roast" },
+    ja: { explore: "探す", log: "マイログ", magazine: "記事", events: "大会", biz: "店舗·焙煎" }
   };
   function setBrandAndTabs() {
     var l = lang();
@@ -411,32 +411,7 @@
     else paintFarmProcess();
   }
 
-  /* 농장 아카이브·다른 페이지도 같은 하단 탭바를 씁니다 (지도 페이지에는 이미 마크업이 있음) */
-  function mountTabbar() {
-    if (D.querySelector(".v2tabbar")) return;
-    if (!D.querySelector(".topbar")) return;
-    var here = (location.pathname.split("/").pop() || "index.html");
-    var items = [
-      { href: "./", label: "커피 지도", icon: '<polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/>', key: "index" },
-      { href: "log.html", label: "내 커피 기록", icon: '<rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M8.5 17h7"/>', key: "log" },
-      { href: "qr.html", label: "카페 QR", icon: '<rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><path d="M14 14h3.2v3.2H14zM18.2 18.2H21M14 20.2h2"/>', key: "qr" },
-      { href: "farms.html", label: "농장 아카이브", icon: '<path d="M3 20V9l9-5 9 5v11"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/>', key: "farms" }
-    ];
-    var nav = D.createElement("nav");
-    nav.className = "v2tabbar";
-    nav.setAttribute("aria-label", "주요 메뉴");
-    nav.innerHTML = items.map(function (it) {
-      var on = here.indexOf(it.key) === 0 && it.key !== "index";
-      return '<a href="' + it.href + '" data-v2tab="' + it.key + '"' + (on ? ' class="on" aria-current="page"' : "") + ">" +
-        '<svg viewBox="0 0 24 24" aria-hidden="true">' + it.icon + "</svg><span>" + it.label + "</span></a>";
-    }).join("");
-    D.body.appendChild(nav);
-    try { setBrandAndTabs(); } catch (e) {}
-  }
-  if (D.querySelector(".topbar")) {
-    if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", mountTabbar);
-    else mountTabbar();
-  }
+  /* 하단 5탭은 app-shell.js가 그립니다 (2026-12-09). 여기서는 만들지 않습니다. */
 
   /* 부팅이 끝난 뒤 한 번 더 맞춰 둡니다 (카탈로그 로드가 늦는 경우) */
   var n = 0;
@@ -460,7 +435,7 @@
      — harvestRadarConfig 의 핀 컬러 5종 · 배치 규칙 · KO/EN/JA 문구를 그대로 씁니다.
      — 지도 아래 일반 플렉스 흐름의 접이식 독 + 지도 핀 상태색 + 상세 12개월 바.
      ====================================================================== */
-  var HRC = {"colors":{"mainHarvest":{"dot":"#D64045","bg":"#FDECEC","text":"#A61E22"},"secondaryHarvest":{"dot":"#2E8B57","bg":"#E9F6EF","text":"#1E663E"},"koreaNewCrop":{"dot":"#E08E26","bg":"#FEF4E4","text":"#9C5B0A"},"upcoming":{"dot":"#1D7A85","bg":"#E7F5F7","text":"#125860"},"offSeason":{"dot":"#C7CCC8","bg":"#F2F4F2","text":"#6B726D"}},"layout":{"shell":"100dvh flex-column (지도 겹침·하단 빈 여백 방지)","radarDockPlacement":"지도 하단 일반 플렉스 흐름 + 접기/펼치기 지원","touchPinHitRadiusPx":20,"dragVsTapThresholdPx":10,"foldAndMobileSafeArea":"env(safe-area-inset-bottom) 적용"},"i18n":{"ko":{"toggleOn":"수확 레이더 ON","toggleOff":"수확 레이더 OFF","modeHarvest":"체리 수확","modeNewCrop":"한국 제철","modeUpcoming":"뉴크롭 예고","timelapsePlay":"1년 타임랩스","timelapseStop":"정지","collapse":"접기","expand":"펼치기","zoomAll":"전체","zoomLatam":"중남미","zoomAfrica":"아프리카","zoomAsiaOceania":"아시아·호주","legendMain":"주 수확기","legendSecondary":"미타카(2차)","legendNewCrop":"한국 제철 입고","legendUpcoming":"입고 예고","legendOffSeason":"비수기","timelineTitle":"12개월 수확 · 한국 뉴크롭 캘린더","upcomingNotice":"{month}월 수확 체리는 건조·선적을 거쳐 {arrivalMonths} 한국 카페에 뉴크롭으로 입고됩니다."},"en":{"toggleOn":"Harvest Radar ON","toggleOff":"Harvest Radar OFF","modeHarvest":"Harvesting","modeNewCrop":"Fresh Arrivals","modeUpcoming":"Upcoming","timelapsePlay":"1-Yr Timelapse","timelapseStop":"Stop","collapse":"Hide","expand":"Expand","zoomAll":"World","zoomLatam":"LatAm","zoomAfrica":"Africa","zoomAsiaOceania":"Asia·AU","legendMain":"Main Harvest","legendSecondary":"Mitaca (2nd)","legendNewCrop":"Fresh Arrival","legendUpcoming":"Upcoming","legendOffSeason":"Off-season","timelineTitle":"12-Month Harvest & New Crop Calendar","upcomingNotice":"Cherries harvested in {month} typically arrive in Korea as new crop around {arrivalMonths}."},"ja":{"toggleOn":"収穫レーダー ON","toggleOff":"収穫レーダー OFF","modeHarvest":"チェリー収穫","modeNewCrop":"旬のニュークロップ","modeUpcoming":"入荷予告","timelapsePlay":"1年タイムラプス","timelapseStop":"停止","collapse":"閉じる","expand":"開く","zoomAll":"全体","zoomLatam":"中南米","zoomAfrica":"アフリカ","zoomAsiaOceania":"アジア・豪","legendMain":"メイン収穫","legendSecondary":"ミタカ(2次)","legendNewCrop":"旬の入荷期","legendUpcoming":"入荷予告","legendOffSeason":"オフシーズン","timelineTitle":"12か月 収穫・ニュークロップカレンダー","upcomingNotice":"{month}月収穫のチェリーは乾燥・船積みを経て{arrivalMonths}頃にニュークロップとして入荷します。"}}};
+  var HRC = {"colors":{"mainHarvest":{"dot":"#D64045","bg":"#FDECEC","text":"#A61E22"},"secondaryHarvest":{"dot":"#2E8B57","bg":"#E9F6EF","text":"#1E663E"},"koreaNewCrop":{"dot":"#E08E26","bg":"#FEF4E4","text":"#9C5B0A"},"upcoming":{"dot":"#1D7A85","bg":"#E7F5F7","text":"#125860"},"offSeason":{"dot":"#C7CCC8","bg":"#F2F4F2","text":"#6B726D"}},"layout":{"shell":"100dvh flex-column (지도 겹침·하단 빈 여백 방지)","radarDockPlacement":"지도 하단 일반 플렉스 흐름 + 접기/펼치기 지원","touchPinHitRadiusPx":20,"dragVsTapThresholdPx":10,"foldAndMobileSafeArea":"env(safe-area-inset-bottom) 적용"},"i18n":{"ko":{"toggleOn":"수확 레이더 ON","toggleOff":"수확 레이더 OFF","modeHarvest":"지금 수확 중","modeNewCrop":"신선한 햇원두","modeUpcoming":"곧 들어올 원두","timelapsePlay":"1년 타임랩스","timelapseStop":"정지","collapse":"접기","expand":"펼치기","zoomAll":"전체","zoomLatam":"중남미","zoomAfrica":"아프리카","zoomAsiaOceania":"아시아·호주","legendMain":"주 수확기","legendSecondary":"2차 수확","legendNewCrop":"신선한 햇원두","legendUpcoming":"곧 들어올 원두","legendOffSeason":"비수기","timelineTitle":"12개월 수확 · 한국 뉴크롭 캘린더","upcomingNotice":"{month}월 수확 체리는 건조·선적을 거쳐 {arrivalMonths} 한국 카페에 뉴크롭으로 입고됩니다."},"en":{"toggleOn":"Harvest Radar ON","toggleOff":"Harvest Radar OFF","modeHarvest":"Harvesting now","modeNewCrop":"Fresh crop","modeUpcoming":"Arriving soon","timelapsePlay":"1-Yr Timelapse","timelapseStop":"Stop","collapse":"Hide","expand":"Expand","zoomAll":"World","zoomLatam":"LatAm","zoomAfrica":"Africa","zoomAsiaOceania":"Asia·AU","legendMain":"Main Harvest","legendSecondary":"2nd harvest","legendNewCrop":"Fresh crop","legendUpcoming":"Arriving soon","legendOffSeason":"Off-season","timelineTitle":"12-Month Harvest & New Crop Calendar","upcomingNotice":"Cherries harvested in {month} typically arrive in Korea as new crop around {arrivalMonths}."},"ja":{"toggleOn":"収穫レーダー ON","toggleOff":"収穫レーダー OFF","modeHarvest":"いま収穫中","modeNewCrop":"新鮮な新豆","modeUpcoming":"まもなく入荷","timelapsePlay":"1年タイムラプス","timelapseStop":"停止","collapse":"閉じる","expand":"開く","zoomAll":"全体","zoomLatam":"中南米","zoomAfrica":"アフリカ","zoomAsiaOceania":"アジア・豪","legendMain":"メイン収穫","legendSecondary":"2次収穫","legendNewCrop":"新鮮な新豆","legendUpcoming":"まもなく入荷","legendOffSeason":"オフシーズン","timelineTitle":"12か月 収穫・ニュークロップカレンダー","upcomingNotice":"{month}月収穫のチェリーは乾燥・船積みを経て{arrivalMonths}頃にニュークロップとして入荷します。"}}};
 
   /* harvestRadarConfig 에 없는 라벨(월 이름·개수 문구·배지·행 이름)은
      사용자가 보낸 「커피벨트 지도 & 수확 레이더」 시안의 문구를 그대로 옮겼습니다. */
@@ -469,13 +444,13 @@
       months: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
       hemi: { n: "북반구 수확 피크", s: "남반구 수확 피크", m: "교차 수확 시즌" },
       cnt: {
-        harvest: "수확 중 {t}곳 · 주 수확 {m} / 미타카 {s}", short: "수확 중 {t}곳",
-        kr: "한국 제철 뉴크롭 {t}곳", krShort: "한국 제철 {t}곳",
-        up: "입고 예고 {t}곳 ({mo} 수확)", upShort: "입고 예고 {t}곳"
+        harvest: "지금 수확 중 {t}곳 · 주 수확 {m} / 2차 {s}", short: "수확 중 {t}곳",
+        kr: "신선한 햇원두 {t}곳", krShort: "햇원두 {t}곳",
+        up: "곧 들어올 원두 {t}곳 ({mo} 수확)", upShort: "곧 들어올 원두 {t}곳"
       },
-      badge: { main: "주 수확기", sec: "미타카(2차)", kr: "한국 제철 입고", up: "{mn}월 수확 예고", off: "비수기" },
-      rowMain: "주 수확기", rowSec: "미타카(2차)", rowKr: "한국 뉴크롭",
-      noneSec: "미타카 수확기 없음",
+      badge: { main: "주 수확기", sec: "2차 수확", kr: "신선한 햇원두", up: "{mn}월 수확 예고", off: "비수기" },
+      rowMain: "주 수확기", rowSec: "2차 수확", rowKr: "신선한 햇원두",
+      noneSec: "2차 수확기 없음",
       upPrefix: "{mo} 수확 → {a1}~{a2} 한국 입고 예정",
       upNone: "이번 달 수확 중인 곳이 없습니다",
       tapped: "칸을 눌러 그 달 기준으로 지도를 바꿀 수 있어요",

@@ -335,6 +335,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 </style>
 <!-- Apple DESIGN.md 비교 시안 — feat/apple-design-preview 전용, 라이브에는 올리지 않음 -->
 <link rel="stylesheet" href="apple-preview.css?v=20261206a" />
+<link rel="stylesheet" href="app-shell.css?v=20261209b" />
 </head>
 <body>
 
@@ -343,28 +344,37 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     <img class="oclmark" src="assets/ocl-mark-64.png" width="26" height="26" alt="" />
     <b>ONCOFFEELOG <i>·</i> 온커피로그</b>
   </a>
-  <nav class="nav" aria-label="주요 메뉴">
-      <a href="qr.html" class="nav-qr">QR 만들기</a>
-      <a href="log.html">내 커피 기록</a>
-      <a href="farms.html">농장 아카이브</a>
-      <div class="navdrop on" data-navdrop>
-        <button type="button" class="navdrop-btn" aria-expanded="false" aria-haspopup="true">아카이브 <span class="car" aria-hidden="true">▾</span></button>
-        <div class="navdrop-menu" role="menu" hidden>
-          <a role="menuitem" href="guide.html">가이드</a>
-          <a role="menuitem" href="columns/">칼럼</a>
-          <a role="menuitem" href="competitions.html">커피대회</a>
-          <a role="menuitem" href="research.html">학술자료</a>
-          <a role="menuitem" href="hotissues.html" aria-current="page">핫이슈</a>
-          <a role="menuitem" href="importers.html">수입사 안내</a>
-        </div>
-      </div>
-    </nav>
+  <nav class="ocl-topnav" aria-label="주요 메뉴">
+  <a href="./" data-v2tab="explore" data-ci-skip>커피 찾기</a>
+  <a href="log.html" data-v2tab="log" data-ci-skip>내 커피로그</a>
+  <a href="hotissues.html" data-v2tab="magazine" class="on" aria-current="page" data-ci-skip>매거진</a>
+  <a href="competitions.html" data-v2tab="events" data-ci-skip>주요대회일정</a>
+  <a href="qr.html" data-v2tab="biz" data-ci-skip>카페·로스터</a>
+</nav>
   <div class="topright">
+    <span class="ci-langslot" data-cilang></span>
     <button type="button" class="tbtn" data-farmreq title="농장 추가 요청" aria-label="농장 추가 요청">＋<span class="tbtn-t"> 농장 추가 요청</span></button>
   </div>
 </header>
 
 <main class="wrap wide">
+
+<nav class="ocl-subtabs" aria-label="하위 메뉴">
+  <span class="ocl-seg">
+    <a href="hotissues.html" data-ocl-sub="hot" class="on" aria-current="page" data-ci-skip>핫이슈</a>
+    <a href="guide.html" data-ocl-sub="guide" data-ci-skip>입문 가이드</a>
+    <a href="columns/" data-ocl-sub="column" data-ci-skip>칼럼</a>
+    <a href="research.html" data-ocl-sub="research" data-ci-skip>연구·논문</a>
+  </span>
+</nav>
+<div class="ocl-magbar">
+  <div class="ocl-search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+    <input type="search" data-ocl-mag-search data-ocl-items="#issues article.issue, #archive details.arc" placeholder="제목·내용에서 검색" aria-label="매거진 검색" enterkeyhint="search" autocomplete="off" />
+    <button type="button" class="x" aria-label="검색어 지우기">✕</button>
+  </div>
+</div>
+<div class="ocl-empty ocl-hide" data-ocl-mag-empty><b>검색 결과가 없습니다</b><span>다른 낱말로 찾아보세요. 예: 워시드, 게이샤, 로스팅</span></div>
 
   <div class="hero">
     <p class="kicker">Hot Issues · Physics &amp; Cold Brew · 2026.12.08</p>
@@ -1553,5 +1563,13 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   sync(0);
 })();
 </script>
+<nav class="v2tabbar" aria-label="주요 메뉴">
+  <a href="./" data-v2tab="explore" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg><span data-ci-skip>커피 찾기</span></a>
+  <a href="log.html" data-v2tab="log" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span data-ci-skip>내 커피로그</span></a>
+  <a href="hotissues.html" data-v2tab="magazine" class="on" aria-current="page" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M10 6h8"/><path d="M10 10h8"/><path d="M10 14h4"/></svg><span data-ci-skip>매거진</span></a>
+  <a href="competitions.html" data-v2tab="events" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg><span data-ci-skip>대회 일정</span></a>
+  <a href="qr.html" data-v2tab="biz" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M18 18h3v3h-3z"/></svg><span data-ci-skip>카페·로스터</span></a>
+</nav>
+<script src="app-shell.js?v=20261209b"></script>
 </body>
 </html>
