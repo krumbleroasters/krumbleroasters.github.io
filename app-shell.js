@@ -418,11 +418,35 @@
     paintTabs: paintNav
   };
 
+  /* ?place= 같은 주소로 들어와 카드가 이미 열려 있으면 — 뒤로가기 한 번으로 카드만 닫히게 */
+  function adoptDeepLinkCard() {
+    if (!document.getElementById("app")) return;
+    var tries = 0;
+    var t = setInterval(function () {
+      tries++;
+      var app = document.getElementById("app");
+      var open = app && app.classList.contains("has-sel");
+      if (open) {
+        clearInterval(t);
+        var st = history.state;
+        if (st && st.oclModal) return;
+        openModal("detail", function () {
+          var b = document.querySelector("#sheet [data-back], #sheet .close, .sheetwrap [data-back]");
+          if (b) { try { b.click(); return; } catch (e) {} }
+          app.classList.remove("has-sel");
+        });
+        return;
+      }
+      if (tries > 24) clearInterval(t);
+    }, 150);
+  }
+
   function boot() {
     try { paintNav(); } catch (e) {}
     try { bindNav(); } catch (e) {}
     try { initMagSearch(); } catch (e) {}
     try { ensureLangPill(); } catch (e) {}
+    try { adoptDeepLinkCard(); } catch (e) {}
     scheduleFit();
   }
 
