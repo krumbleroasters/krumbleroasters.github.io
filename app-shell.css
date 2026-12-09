@@ -1,4 +1,4 @@
-/* app-shell.css — 온커피로그 5탭 공통 App Shell (2026-12-09 v149)
+/* app-shell.css — 온커피로그 5탭 공통 App Shell (2026-12-09 v150)
  *
  * ① 상단 1줄 헤더: 왼쪽 OCL · 온커피로그 / 오른쪽 끝 KO·EN·JA + ＋
  * ② 모바일 하단 5탭: 커피 찾기 · 내 커피로그 · 매거진 · 대회 일정 · 카페·로스터
@@ -13,10 +13,17 @@
  */
 
 :root{
-  --ocl-tab-h: calc(58px + env(safe-area-inset-bottom));
+  /* 하단 탭 높이 — 아이콘+글자 아래로 여유를 두어 기기 제스처 바·둥근 모서리에
+     글자 아랫부분이 가리지 않게 합니다 (v150: 58px → 64px) */
+  --ocl-tab-h: calc(64px + env(safe-area-inset-bottom));
+  --v2-tab-h: var(--ocl-tab-h);   /* v2-preview.css의 지도 높이 계산과 같은 값을 씁니다 */
   --ocl-forest: #195436;
   --ocl-forest-deep: #143D28;
   --ocl-forest-soft: #2F7A50;
+  /* 활성 탭 — 밝은 크림 바탕에서도 비활성 회색보다 또렷하게 도드라지는 짙고 선명한 초록 */
+  --ocl-active: #1B5E3A;
+  --ocl-active-tint: rgba(27, 94, 58, .13);
+  --ocl-inactive: #8C948E;
   --ocl-line: #E6E1D8;
   --ocl-hair: #EFEAE1;
   --ocl-ink: #1E2421;
@@ -24,7 +31,14 @@
   --ocl-paper: #FFFDF8;
   --ocl-surface: #FFFFFF;
   --ocl-tint: #F3F7F4;
+  /* 기기 다크 모드에서 브라우저가 화면을 강제로 어둡게 바꾸면
+     크림 바탕 위 짙은 초록 활성 탭이 묻히므로, 이 사이트는 라이트 화면만 씁니다 */
+  color-scheme: only light;
 }
+
+/* 가로로 넘치는 내용이 페이지를 옆으로 밀지 않게 (hidden과 달리 스크롤 컨테이너를 만들지 않음) */
+html{ overflow-x: clip; }
+@supports not (overflow: clip){ html{ overflow-x: hidden; } }
 
 /* ==========================================================================
    ② 모바일 하단 5탭
@@ -32,10 +46,11 @@
 .v2tabbar{
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
   height: var(--ocl-tab-h);
-  padding: 0 0 env(safe-area-inset-bottom);
+  padding: 0 0 calc(6px + env(safe-area-inset-bottom));
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: stretch;
+  overflow: visible;
   background: rgba(255, 253, 248, .97);
   -webkit-backdrop-filter: saturate(140%) blur(12px);
   backdrop-filter: saturate(140%) blur(12px);
@@ -46,13 +61,13 @@
   position: relative;
   flex: 1 1 0; min-width: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  text-decoration: none; color: #8A938D;
-  font-size: 10.5px; font-weight: 700; letter-spacing: -.02em;
-  padding: 6px 2px 0;
+  text-decoration: none; color: var(--ocl-inactive);
+  font-size: 10.5px; font-weight: 600; letter-spacing: -.02em;
+  padding: 4px 2px 0;
   white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
 }
-.v2tabbar a svg{ width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; flex: none; }
+.v2tabbar a svg{ width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.7; flex: none; position: relative; z-index: 1; }
 /* 두 줄로 접히지 않게 — 말줄임 없이 한 줄 */
 .v2tabbar a span{
   display: block;
@@ -60,16 +75,29 @@
   white-space: nowrap;
   overflow: visible;
   text-overflow: clip;
-  line-height: 1.15;
+  line-height: 1.3;
+  position: relative; z-index: 1;
 }
-.v2tabbar a.on{ color: var(--ocl-forest); }
-.v2tabbar a.on svg{ stroke: var(--ocl-forest); }
+/* 활성 탭 — 짙은 초록 + 굵은 글씨 + 연한 초록 알약 + 위쪽 표시선 (네 가지를 함께 써서
+   비활성 회색과 확실히 갈라지게 합니다) */
+.v2tabbar a.on{ color: var(--ocl-active); font-weight: 800; }
+.v2tabbar a.on svg{ stroke: var(--ocl-active); stroke-width: 2.3; }
 .v2tabbar a.on::before{
-  content: ""; position: absolute; top: 0; left: 22%; right: 22%; height: 2px;
-  background: var(--ocl-forest); border-radius: 0 0 4px 4px;
+  content: ""; position: absolute; z-index: 0;
+  /* 넓은 화면에서 알약이 칸 너비만큼 늘어나지 않게 가운데 84px까지만 */
+  top: 5px; bottom: 1px; left: max(4px, calc(50% - 42px)); right: max(4px, calc(50% - 42px));
+  background: var(--ocl-active-tint);
+  border: 1px solid rgba(27, 94, 58, .16);
+  border-radius: 13px;
 }
-.v2tabbar a:active{ background: #F2F4F2; }
-.v2tabbar a:focus-visible{ outline: 2px solid var(--ocl-forest); outline-offset: -3px; }
+.v2tabbar a.on::after{
+  content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: 26px; height: 3px;
+  background: var(--ocl-active); border-radius: 0 0 3px 3px;
+}
+.v2tabbar a:active{ background: rgba(27, 94, 58, .06); }
+.v2tabbar a.on:active{ background: none; }
+.v2tabbar a:focus-visible{ outline: 2px solid var(--ocl-active); outline-offset: -3px; }
 /* 알림 점(매거진 새 글)·개수 배지(내 커피로그) */
 .v2tabbar .ocl-dot{
   position: absolute; top: 4px; right: calc(50% - 15px);
@@ -104,7 +132,7 @@
     transition: background .16s ease, color .16s ease;
   }
   .ocl-topnav a:hover{ background: rgba(25, 84, 54, .08); color: var(--ocl-forest); }
-  .ocl-topnav a.on{ background: var(--ocl-forest); color: #fff; }
+  .ocl-topnav a.on{ background: var(--ocl-forest); color: #fff; font-weight: 700; }
   .ocl-topnav a:focus-visible{ outline: 2px solid var(--ocl-forest); outline-offset: 2px; }
   .v2tabbar{ display: none; }
 }
@@ -157,7 +185,7 @@ body:not(.v2map) header.topbar .topright .tbtn-t{ display: none; }
   body:not(.v2map) header.topbar .topright [data-install]{ display: none; }
   body header.hdr .hdrrow .topright{ margin-left: auto; }
 
-  /* 하단 5탭에 내용이 가리지 않도록 */
+  /* 하단 5탭에 내용이 가리지 않도록 (탭 높이를 그대로 비워 둡니다) */
   html body{ padding-bottom: var(--ocl-tab-h); }
 }
 @media (min-width: 1024px){
