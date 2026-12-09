@@ -2109,19 +2109,20 @@
 "inherited": false
 },
 "photo": {
-"m": "country_fallback",
-"f": "photos/1-panama-coffee-drying-panama.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coffee_drying_panama.jpg/960px-Coffee_drying_panama.jpg",
+"m": "exact_farm",
+"f": "photos/farm-esmeralda-official.jpg",
+"g": "",
 "c": {
-"ko": "파나마 커피 건조 (국가 대표 사진)",
-"en": "Panama coffee drying (country representative photo)",
-"ja": "パナマのコーヒー乾燥（代表写真）"
+"ko": "아시엔다 라 에스메랄다 농장 — 온실과 작업장, 뒤로 보이는 산줄기",
+"en": "Hacienda La Esmeralda — greenhouses and farm buildings below the mountain ridge",
+"ja": "アシエンダ・ラ・エスメラルダ農園 — 温室と作業場、背後に連なる山並み"
 },
-"a": "Wikimedia Commons contributor",
-"l": "CC BY 1.0",
-"lu": "https://creativecommons.org/licenses/by/1.0/",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Coffee_drying_panama.jpg"
+"a": "Hacienda La Esmeralda",
+"l": "Permission granted",
+"lu": "",
+"s": "farm_official",
+"p": "https://www.haciendaesmeralda.com/",
+"o": "center 60%"
 }
 },
 {
@@ -8091,19 +8092,20 @@
 "inherited": false
 },
 "photo": {
-"m": "country_fallback",
-"f": "photos/1-panama-coffee-drying-panama.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coffee_drying_panama.jpg/960px-Coffee_drying_panama.jpg",
+"m": "exact_farm",
+"f": "photos/farm-elida-official.jpg",
+"g": "",
 "c": {
-"ko": "파나마 커피 건조 (국가 대표 사진)",
-"en": "Panama coffee drying (country representative photo)",
-"ja": "パナマのコーヒー乾燥（代表写真）"
+"ko": "엘리다 에스테이트 커피밭 — 일몰 무렵, 열매 맺은 커피나무와 계곡",
+"en": "Elida Estate — coffee trees in fruit above the valley at sunset",
+"ja": "エリダ・エステートのコーヒー畑 — 夕暮れ、実をつけたコーヒーノキと渓谷"
 },
-"a": "Wikimedia Commons contributor",
-"l": "CC BY 1.0",
-"lu": "https://creativecommons.org/licenses/by/1.0/",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Coffee_drying_panama.jpg"
+"a": "Lamastus Family Estates (Elida & Luito)",
+"l": "Permission granted",
+"lu": "",
+"s": "farm_official",
+"p": "https://lamastusfamilyestates.com/",
+"o": "center 55%"
 }
 },
 {
@@ -62619,19 +62621,20 @@
 "inherited": true
 },
 "photo": {
-"m": "country_fallback",
-"f": "photos/1-panama-coffee-drying-panama.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Coffee_drying_panama.jpg/960px-Coffee_drying_panama.jpg",
+"m": "exact_farm",
+"f": "photos/farm-luito-official.jpg",
+"g": "",
 "c": {
-"ko": "파나마 커피 건조 (국가 대표 사진)",
-"en": "Panama coffee drying (country representative photo)",
-"ja": "パナマのコーヒー乾燥（代表写真）"
+"ko": "루이토 게이샤 에스테이트의 가공 구역 — 산비탈을 따라 조성된 물길과 작업장",
+"en": "Luito Geisha Estates — water channels and the work shed cut into the hillside",
+"ja": "ルイト・ゲイシャ・エステートの精製エリア — 山肌に造られた水路と作業小屋"
 },
-"a": "Wikimedia Commons contributor",
-"l": "CC BY 1.0",
-"lu": "https://creativecommons.org/licenses/by/1.0/",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Coffee_drying_panama.jpg"
+"a": "Lamastus Family Estates (Elida & Luito)",
+"l": "Permission granted",
+"lu": "",
+"s": "farm_official",
+"p": "https://lamastusfamilyestates.com/",
+"o": "center 50%"
 }
 },
 {
