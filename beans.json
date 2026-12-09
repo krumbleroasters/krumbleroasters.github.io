@@ -2,7 +2,7 @@
 "meta": {
 "title": "국내·일본 유통 생두 산지 카탈로그",
 "note": "국내와 일본에 유통되는 생두의 산지·농장 정보를 정리했습니다. 일본 유통분은 '일본 내 유통'으로 표시합니다. 가격·매입·유통사 정보는 담지 않습니다.",
-"generatedAt": "2026-12-08",
+"generatedAt": "2026-12-09",
 "counts": {
 "beans": 3005,
 "listings": 3987,
@@ -5784,19 +5784,20 @@
 "inherited": false
 },
 "photo": {
-"f": "photos/et-hand-sorting.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Girls_cleaning_coffee.JPG/960px-Girls_cleaning_coffee.JPG",
-"a": "Natnael Tadele",
-"p": "https://commons.wikimedia.org/wiki/File:Girls_cleaning_coffee.JPG",
+"m": "exact_farm",
+"f": "photos/farm-gesha-village-official.jpg",
+"g": "https://www.geshavillage.com/wp-content/uploads/2022/11/the-village.jpg",
 "c": {
-"ko": "손으로 생두를 고르는 모습",
-"en": "Hand sorting green coffee",
-"ja": "手作業で生豆を選別する様子"
+"ko": "게샤 빌리지 커피 에스테이트 전경 — 테라스 커피밭과 건조대, 가공장",
+"en": "Gesha Village Coffee Estate — terraced coffee, drying beds and the processing station",
+"ja": "ゲシャ・ビレッジ・コーヒー・エステート全景（段々のコーヒー畑・乾燥棚・精製所）"
 },
-"m": "exact_origin",
-"s": "commons",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+"a": "Gesha Village Coffee Estate",
+"l": "Permission granted",
+"lu": "",
+"s": "farm_official",
+"p": "https://www.geshavillage.com/",
+"o": "center 55%"
 }
 },
 {

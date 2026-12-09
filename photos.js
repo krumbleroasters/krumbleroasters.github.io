@@ -12,6 +12,7 @@
     save: { ko: "사진 저장", en: "Save photo", ja: "写真保存" },
     saved: { ko: "저장됨", en: "Saved", ja: "保存済み" },
     photo: { ko: "사진", en: "Photo", ja: "写真" },
+    courtesy: { ko: "Photo courtesy of", en: "Photo courtesy of", ja: "Photo courtesy of" },
     unknown: { ko: "촬영자 미상", en: "Unknown photographer", ja: "撮影者不明" },
     commons: { ko: "위키미디어 공용", en: "Wikimedia Commons", ja: "ウィキメディア・コモンズ" },
     openverse: { ko: "오픈버스", en: "Openverse", ja: "オープンバース" },
@@ -38,13 +39,21 @@
     if (!src) return "";
     opts = opts || {};
     var cap = tr(ph.c) || "";
-    var who = ph.a ? esc(ph.a) : tr(STR.unknown);
-    var lic = ph.l
-      ? (ph.lu ? '<a href="' + esc(ph.lu) + '" target="_blank" rel="noopener">' + esc(ph.l) + "</a>" : esc(ph.l))
-      : "";
-    var srcName = tr(ph.s === "commons" ? STR.commons : STR.openverse);
-    var srcLink = ph.p ? '<a href="' + esc(ph.p) + '" target="_blank" rel="noopener">' + esc(srcName) + "</a>" : srcName;
-    var attr = esc(tr(STR.photo)) + ": " + who + (lic ? " / " + lic : "") + " / " + srcLink;
+    var attr;
+    if (ph.s === "farm_official") {
+      /* 농장이 직접 허락한 공식 사진: 약속한 문구("Photo courtesy of …")와 농장 홈페이지 직링크만 표시합니다. */
+      var owner = ph.a ? esc(ph.a) : esc(tr(STR.unknown));
+      var ownerLink = ph.p ? '<a href="' + esc(ph.p) + '" target="_blank" rel="noopener">' + owner + "</a>" : owner;
+      attr = tr(STR.courtesy) + " " + ownerLink;
+    } else {
+      var who = ph.a ? esc(ph.a) : tr(STR.unknown);
+      var lic = ph.l
+        ? (ph.lu ? '<a href="' + esc(ph.lu) + '" target="_blank" rel="noopener">' + esc(ph.l) + "</a>" : esc(ph.l))
+        : "";
+      var srcName = tr(ph.s === "commons" ? STR.commons : STR.openverse);
+      var srcLink = ph.p ? '<a href="' + esc(ph.p) + '" target="_blank" rel="noopener">' + esc(srcName) + "</a>" : srcName;
+      attr = esc(tr(STR.photo)) + ": " + who + (lic ? " / " + lic : "") + " / " + srcLink;
+    }
     var fileBase = String(name || "oncoffeelog").replace(/[\\/:*?"<>|\r\n\t]+/g, " ").replace(/\s+/g, " ").trim() || "oncoffeelog";
     var cls = "cardph" + (opts.cls ? " " + opts.cls : "");
     var pos = ph.o ? ' style="object-position:' + esc(ph.o) + '"' : "";
