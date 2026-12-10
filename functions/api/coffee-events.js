@@ -8,6 +8,8 @@
  *   { ok:true, source:"fallback", dbBound:false, events:[] } 를 돌려줍니다.
  *   프론트엔드는 이때 coffee-schedule-seed.json 으로 화면을 채웁니다.
  * · 제보는 IP 해시 기준 10분에 5회로 제한합니다(D1 + 인메모리 폴백).
+ * · oncoffeelog.com(GitHub Pages)에서 부를 수 있도록 허용 출처
+ *   (oncoffeelog.com · www.oncoffeelog.com · oncoffeelog.pages.dev)에만 CORS 헤더를 붙입니다.
  * · 이 파일에는 비밀값이 없습니다. 저장소에 커밋해도 안전합니다.
  */
 
@@ -25,6 +27,13 @@ const MAX_STORE_BYTES = 800 * 1024;         // D1 row 보호를 위한 저장 �
 export const CATEGORIES = ["cupping", "competition"];
 export const STATUSES = ["pending", "approved", "rejected"];
 const POSTER_MIMES = ["image/jpeg", "image/png", "image/webp"];
+
+/* GitHub Pages(oncoffeelog.com)에서 이 API(pages.dev)를 부를 때 허용하는 출처 */
+const ALLOWED_ORIGINS = [
+  "https://oncoffeelog.com",
+  "https://www.oncoffeelog.com",
+  "https://oncoffeelog.pages.dev"
+];
 
 /* ────────────────────────── 응답 도우미 ────────────────────────── */
 
@@ -47,6 +56,44 @@ function fail(code, message, status = 400, extra = {}) {
     status,
     { "cache-control": "no-store" }
   );
+}
+
+/* ────────────────────────── CORS (oncoffeelog.com ↔ pages.dev) ────────────────────────── */
+
+function allowedOrigin(request) {
+  const origin = request && request.headers
+    ? String(request.headers.get("origin") || "")
+    : "";
+  return ALLOWED_ORIGINS.indexOf(origin) >= 0 ? origin : "";
+}
+
+/** 모든 응답(GET·POST·400·405·413·429·500·503)에 CORS 헤더를 붙입니다. */
+function withCors(request, response) {
+  const headers = new Headers(response.headers);
+  const vary = headers.get("vary");
+  if (!vary) headers.set("vary", "Origin");
+  else if (!/(^|,)\s*origin\s*(,|$)/i.test(vary)) headers.set("vary", vary + ", Origin");
+  const origin = allowedOrigin(request);
+  if (origin) headers.set("access-control-allow-origin", origin);
+  return new Response(response.body, {
+    status: response.status,
+    statusText: response.statusText,
+    headers
+  });
+}
+
+/** OPTIONS preflight — 허용 출처에만 204 + CORS 헤더. */
+function preflight(request) {
+  const headers = new Headers({
+    "access-control-allow-methods": "GET, POST, OPTIONS",
+    "access-control-allow-headers": "Content-Type",
+    "access-control-max-age": "86400",
+    "vary": "Origin",
+    "cache-control": "no-store"
+  });
+  const origin = allowedOrigin(request);
+  if (origin) headers.set("access-control-allow-origin", origin);
+  return new Response(null, { status: 204, headers });
 }
 
 /* ────────────────────────── 공용 도우미 ────────────────────────── */
@@ -471,8 +518,14 @@ async function handlePost(context) {
 }
 
 export async function onRequest(context) {
-  const method = String(context.request.method || "GET").toUpperCase();
-  if (method === "GET" || method === "HEAD") return handleGet(context);
-  if (method === "POST") return handlePost(context);
-  return fail("method_not_allowed", "GET 또는 POST만 사용할 수 있습니다.", 405, { allow: "GET, HEAD, POST" });
+  const request = context.request;
+  const method = String(request.method || "GET").toUpperCase();
+  if (method === "OPTIONS") return preflight(request);
+
+  let response;
+  if (method === "GET" || method === "HEAD") response = await handleGet(context);
+  else if (method === "POST") response = await handlePost(context);
+  else response = fail("method_not_allowed", "GET 또는 POST만 사용할 수 있습니다.", 405, { allow: "GET, HEAD, POST, OPTIONS" });
+
+  return withCors(request, response);
 }

@@ -308,7 +308,16 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 (function () {
   "use strict";
 
-  var API = "/api/coffee-events";
+  /* API 는 D1이 붙은 Cloudflare Pages(oncoffeelog.pages.dev)에만 있습니다.
+     oncoffeelog.com(GitHub Pages)에서도 실시간 일정을 쓰도록 교차 호출합니다. */
+  var API = (function () {
+    var host = "";
+    try { host = String(location.hostname || "").toLowerCase(); } catch (e) { host = ""; }
+    if (host === "oncoffeelog.com" || host === "www.oncoffeelog.com") {
+      return "https://oncoffeelog.pages.dev/api/coffee-events";
+    }
+    return "/api/coffee-events";
+  })();
   var SEED = "coffee-schedule-seed.json";
 
   var DISTRICTS = [
