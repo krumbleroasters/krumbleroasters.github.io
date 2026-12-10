@@ -403,8 +403,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       var cats = {}, n = 0, past = ds < TODAY;
       vis.forEach(function (ev) {
         if (!onDate(ev, ds)) return;
-        var k = ev.category;
-        if (!cats[k]) { cats[k] = true; n++; }
+        n++;
+        cats[ev.category] = true;
       });
       var cls = "cal-day" + (w === 0 ? " sun" : w === 6 ? " sat" : "") +
         (ds === TODAY ? " today" : "") + (state.date === ds ? " sel" : "");
