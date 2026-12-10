@@ -1,0 +1,1129 @@
+{
+  "version": "2.0",
+  "generatedAt": "2026-12-10T09:00:00+09:00",
+  "count": 55,
+  "events": [
+    {
+      "id": "EVT-2026-0225-klac",
+      "category": "competition",
+      "status": "approved",
+      "title": "KLAC 코리아 라떼아트 챔피언십",
+      "hostName": "SCA 한국챕터 · 미래전람",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "양재 SETEC",
+      "startDate": "2026-02-25",
+      "endDate": "2026-02-28",
+      "time": "워크숍 2.23–24 · 예선 2.25–26 · 결선 2.27–28 · 접수 2026.01–02",
+      "fee": "",
+      "tags": [
+        "라떼아트",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/klac",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0323-gcs",
+      "category": "competition",
+      "status": "approved",
+      "title": "GCS 로스팅 챌린지컵 (상반기)",
+      "hostName": "글로벌커피스쿨(GCS) 한국챕터",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사 서울",
+      "startDate": "2026-03-23",
+      "endDate": "2026-03-23",
+      "time": "상반기 심사 · 3.23 발표 · 하반기는 따로 운영 · 접수 2026.02–03",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0324-kctc26",
+      "category": "competition",
+      "status": "approved",
+      "title": "KCTC 코리아 컵 테이스터스 챔피언십",
+      "hostName": "SCA 한국챕터 · 부산광역시 · 부산일보 · 비플",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 영도 블루포트2021",
+      "startDate": "2026-03-24",
+      "endDate": "2026-03-27",
+      "time": "삼각 테이스팅 8세트 · 영도 · 접수 2026.02–03",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/kctc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0327-kcigs",
+      "category": "competition",
+      "status": "approved",
+      "title": "KCIGS 코리아 커피 인 굿 스피릿",
+      "hostName": "SCA 한국챕터 · 부산광역시 · 부산일보 · 비플",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 영도 블루포트2021",
+      "startDate": "2026-03-27",
+      "endDate": "2026-03-29",
+      "time": "스피릿바 3.27 · 스테이지 3.28 · 결선·시상 3.29 · 접수 2026.02–03",
+      "fee": "",
+      "tags": [
+        "바리스타",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/kcigs",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0424-gca_ana",
+      "category": "competition",
+      "status": "approved",
+      "title": "GCA 애너로빅 출품대회",
+      "hostName": "(사)한국커피로스터연합 · 월간커피앤티",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "코어드빈커피바리스타학원",
+      "startDate": "2026-04-24",
+      "endDate": "2026-04-26",
+      "time": "애너로빅 가공 생두만 · Brew·Coldbrew·Dripbag + 매장부문 · 접수 2026.03.05–04.05",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://crak.or.kr/award",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0515-gcbc",
+      "category": "competition",
+      "status": "approved",
+      "title": "GCBC 글로벌 커피 브루잉 챔피언십",
+      "hostName": "영도구 · (사)한국커피협회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 영도 블루포트2021",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "time": "예선 5.15–16 · 결선·시상 5.17 · 50명 선착순 · 대상 500만 원 · 접수 2026.04–05",
+      "fee": "",
+      "tags": [
+        "브루잉"
+      ],
+      "applyUrl": "https://www.yeongdo.go.kr/yd_coffee_festival/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0515-gpcc",
+      "category": "competition",
+      "status": "approved",
+      "title": "GPCC 글로벌 펜타곤 커피 컵테이스터스 챔피언십",
+      "hostName": "영도구 · (사)한국커피협회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 영도 블루포트2021",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "time": "예선 5.15–16 · 결선·시상 5.17 · 54명 선착순 · 대상 100만 원 · 접수 2026.04–05",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://www.yeongdo.go.kr/yd_coffee_festival/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0601-krca_6",
+      "category": "competition",
+      "status": "approved",
+      "title": "KRCA 코리아 로스팅 커피 어워즈 6월 출품전",
+      "hostName": "한국로스팅커피협회 · KCII",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2026-06-01",
+      "endDate": "2026-06-30",
+      "time": "6월 출품전 · 분기 상위자는 연말 왕중왕전으로 · 접수 2026.05경 · 2026.06 · 정확한 날짜는 주최 공지 확인",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://roastingawards.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0604-kcrc27",
+      "category": "competition",
+      "status": "approved",
+      "title": "2027 KCRC 코리아 커피 로스팅 챔피언십",
+      "hostName": "SCA 한국챕터 · 미래전람",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "킨텍스",
+      "startDate": "2026-06-04",
+      "endDate": "2026-06-07",
+      "time": "예선 88명 → 결선 12명 · 킨텍스 · 접수 2026.04–05",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/kcrc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0606-allopen",
+      "category": "competition",
+      "status": "approved",
+      "title": "올오픈 로스팅 콘테스트 시즌3",
+      "hostName": "올오픈커피랩",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사 성남",
+      "startDate": "2026-06-06",
+      "endDate": "2026-06-08",
+      "time": "접수 5.11–6.4 · 심사 6.6 · 발표 6.8 · 자율 블렌딩 · 접수 2026.05.11–06.04",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0801-wcc_award",
+      "category": "competition",
+      "status": "approved",
+      "title": "WCC K-Coffee Award (국제 생두 품평)",
+      "hostName": "커피비평가협회(CCA) · 해로토로국제환경문화사업단",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "시흥 은계호수공원",
+      "startDate": "2026-08-01",
+      "endDate": "2026-10-31",
+      "time": "전통 워시드·내추럴·허니·기타 4부문 → 소비자 평가로 BEST OF THE BEST · 접수 2026.08–10",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.ccacoffee.co.kr/wcc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0820-wbca_wbr",
+      "category": "competition",
+      "status": "approved",
+      "title": "WBCA WBR 월드베스트로스팅챔피언십",
+      "hostName": "월드베스트커피협회",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 · 결선 서울",
+      "startDate": "2026-08-20",
+      "endDate": "2026-08-22",
+      "time": "모집 6.11–7.2 · 원두 7.15 · 본선 8.20–21 · 결선 8.22 · 접수 2026.06.11–07.02",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0910-dcc",
+      "category": "competition",
+      "status": "approved",
+      "title": "대구커피챔피언십 (DCC)",
+      "hostName": "대구커피챔피언십운영위원회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "대구 굿테이스트커피 팔공산점",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-12",
+      "time": "로스팅(워시드·허니) + 핸드드립 · 예선 9.10 → 결선·시상 9.12 · 접수 8월경",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "브루잉"
+      ],
+      "applyUrl": "https://www.instagram.com/daegu_coffee_championship/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0910-gca_classic",
+      "category": "competition",
+      "status": "approved",
+      "title": "GCA 클래식 출품대회",
+      "hostName": "(사)한국커피로스터연합 · 월간커피앤티",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "커피과학 교육장",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-13",
+      "time": "매장 7 · 개인 4 · 제조사 2부문, 총 13부문 · 결과 발표 9.17 · 접수 2026.07.15–08.31",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://crak.or.kr/award",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0911-krca_9",
+      "category": "competition",
+      "status": "approved",
+      "title": "KRCA 코리아 로스팅 커피 어워즈 9월 출품전",
+      "hostName": "한국로스팅커피협회 · KCII",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2026-09-11",
+      "endDate": "2026-09-13",
+      "time": "접수 7.7–8.17 · 원두 제출 9.4 · 심사 9.11–13 · 접수 2026.07.07–08.17",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://roastingawards.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0918-oneccc",
+      "category": "competition",
+      "status": "approved",
+      "title": "1CCC KOREA (1st Crack Coffee Challenge)",
+      "hostName": "에그스톤",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "판교테크원",
+      "startDate": "2026-09-18",
+      "endDate": "2026-09-18",
+      "time": "결선 9.18 판교 · 만 20~35세 신인 로스터 · 모델빈 재현 · 접수 2026.06.27–07.06",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0919-kanu26",
+      "category": "competition",
+      "status": "approved",
+      "title": "카누 바리스타 챔피언십",
+      "hostName": "동서식품",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "서울 신세계백화점 강남점 센트럴시티",
+      "startDate": "2026-09-19",
+      "endDate": "2026-09-20",
+      "time": "예선 7.13–16 맥심플랜트 → 결선 8명 · 브루잉·창작 메뉴 · 접수 2026.05.08–06.07",
+      "fee": "",
+      "tags": [
+        "바리스타",
+        "브루잉"
+      ],
+      "applyUrl": "https://www.dongsuh.co.kr/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0919-wrl_l1",
+      "category": "competition",
+      "status": "approved",
+      "title": "WRL KOREA 리그 1",
+      "hostName": "CBSC · WRL 글로벌 본부",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2026-09-19",
+      "endDate": "2026-09-21",
+      "time": "접수 8.10– · 원두 제출 9.18 · 심사 9.19–21 · 상위 4명 · 접수 2026.08.10–",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://wrlkorea.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-0929-src_kr",
+      "category": "competition",
+      "status": "approved",
+      "title": "SRC Korea 스트롱홀드 로스팅 챔피언십",
+      "hostName": "스트롱홀드",
+      "roasterId": null,
+      "district": "서울 서남·금천",
+      "venue": "서울 금천 스트롱홀드 본사",
+      "startDate": "2026-09-29",
+      "endDate": "2026-10-01",
+      "time": "예선 9.29 · 본선·결선 10.1 · 공식 로스터 S2 · 접수 2026.08–09",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1001-kctc27",
+      "category": "competition",
+      "status": "approved",
+      "title": "2027 KCTC 코리아 컵 테이스터스 챔피언십",
+      "hostName": "SCA 한국챕터 · 부산광역시 · 부산일보 · 비플",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 해운대 더베이101",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-04",
+      "time": "예선 246명 → 본선 120 → 준결선 32 → 결선 4 · 부산커피웨이브와 동시 개최 · 접수 2026.08–09",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/kctc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1010-wcc_wcl",
+      "category": "competition",
+      "status": "approved",
+      "title": "WCC 라테 아트 챔피언십 (WCL)",
+      "hostName": "커피비평가협회(CCA) · 해로토로국제환경문화사업단",
+      "roasterId": null,
+      "district": "서울 서남·금천",
+      "venue": "서울 금천 커피비평가협회",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-10",
+      "time": "접수 9.1–30 · 경연 10.10 · 시상 10.31 · 예선 없이 1회 · 접수 2026.09.01–09.30",
+      "fee": "",
+      "tags": [
+        "라떼아트"
+      ],
+      "applyUrl": "https://www.ccacoffee.co.kr/wcl",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1011-wcc_wcr",
+      "category": "competition",
+      "status": "approved",
+      "title": "WCC 로스팅 챔피언십 (WCR)",
+      "hostName": "커피비평가협회(CCA) · 해로토로국제환경문화사업단",
+      "roasterId": null,
+      "district": "서울 서남·금천",
+      "venue": "서울 금천 커피비평가협회",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-11",
+      "time": "접수 8.3–31 · 출품 9.11 · 예선 심사 9.12 · 결선 10.11 · 시상 10.31 · 접수 2026.08.03–08.31",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.ccacoffee.co.kr/wcc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1015-gca_onsite",
+      "category": "competition",
+      "status": "approved",
+      "title": "GCA 현장대회 (로스팅 · 핸드드립 · 바리스타)",
+      "hostName": "(사)한국커피로스터연합 · 월간커피앤티",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "양재 aT센터",
+      "startDate": "2026-10-15",
+      "endDate": "2026-10-18",
+      "time": "로스팅 · 핸드드립 · 콜드에스프레소 바리스타 3종목 · 서울커피앤티페어(CoFa) 기간 · 접수 2026.07.15–08.31",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "브루잉",
+        "바리스타"
+      ],
+      "applyUrl": "https://www.cofa.kr",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1019-kcr",
+      "category": "competition",
+      "status": "approved",
+      "title": "KCR 코리아 커피 로스팅 (KCL 로스팅)",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-10-19",
+      "endDate": "2026-10-21",
+      "time": "원두 출품 · 예선 커핑 → 결선 40명 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1024-heyblue",
+      "category": "competition",
+      "status": "approved",
+      "title": "헤이블루 HBCPC 커피 페어링 챔피언십",
+      "hostName": "헤이블루",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "파주 펠리시타",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-24",
+      "time": "결선 10.24 파주 펠리시타 · 빵 4종 페어링 · 총상금 550만 원 · 접수 2026.08.20–09.21",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1025-wcc_wct",
+      "category": "competition",
+      "status": "approved",
+      "title": "WCC 테이스팅 챔피언십 (WCT)",
+      "hostName": "커피비평가협회(CCA) · 해로토로국제환경문화사업단",
+      "roasterId": null,
+      "district": "서울 서남·금천",
+      "venue": "서울 금천 커피비평가협회",
+      "startDate": "2026-10-25",
+      "endDate": "2026-10-25",
+      "time": "접수 9.1–10.15 · 선착순 30명 · 시상 10.31 · 접수 2026.09.01–10.15",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://www.ccacoffee.co.kr/wct",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1029-asca_mor",
+      "category": "competition",
+      "status": "approved",
+      "title": "ASCA 마스터오브로스터(MOR) 시즌8",
+      "hostName": "아시아스페셜티커피협회 · (사)액츠29",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "킨텍스",
+      "startDate": "2026-10-29",
+      "endDate": "2026-11-01",
+      "time": "원두 출품 예선 → 본선 10.29–30 · 결선 11.1 킨텍스 · 챔피언 상금 500만 원 · 접수 2026.07–09.02",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.masterofroaster.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1029-dctc",
+      "category": "competition",
+      "status": "approved",
+      "title": "DCTC 대구 컵 테이스터스 챔피언십",
+      "hostName": "(사)대구커피협회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "대구 엑스코 서관",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-31",
+      "time": "예선·본선 10.29–30 · 준결선 10.31 10:30 · 결선 11:30 · 시상 14:30 · 접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://daegucoffee.kr/coffeefesta",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1029-dhc",
+      "category": "competition",
+      "status": "approved",
+      "title": "DHC K-커피 학생 챌린지",
+      "hostName": "(사)대구커피협회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "대구 엑스코 서관",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-31",
+      "time": "본선 10.29–30 · 결선 10.31 · 접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "바리스타"
+      ],
+      "applyUrl": "https://daegucoffee.kr/challenge",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1030-gca_ctc",
+      "category": "competition",
+      "status": "approved",
+      "title": "CTC 컵테이스트 챔피언십 (GCA)",
+      "hostName": "(사)한국커피로스터연합 · 월간커피앤티",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산여자대학교",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "time": "접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://crak.or.kr/award",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1031-kac",
+      "category": "competition",
+      "status": "approved",
+      "title": "KAC 코리아 에어로프레스 챔피언십",
+      "hostName": "180 커피 로스터스",
+      "roasterId": null,
+      "district": "서울 마포·서대문",
+      "venue": "서울 상암 CJ ENM 센터",
+      "startDate": "2026-10-31",
+      "endDate": "2026-10-31",
+      "time": "10:00–18:00 상암 · 세계대회는 2026.12.6 멕시코시티 · 접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "브루잉"
+      ],
+      "applyUrl": "https://worldaeropresschampionship.com/pages/korea-south-2026",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1031-ubtd",
+      "category": "competition",
+      "status": "approved",
+      "title": "UBTD 울산 브루잉 스트로우다운",
+      "hostName": "성남동 커피사업추진협의체",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "울산 중구 문화의거리",
+      "startDate": "2026-10-31",
+      "endDate": "2026-10-31",
+      "time": "32강 1:1 토너먼트 · 심사 3명 + 관객 2명 · 접수 10월",
+      "fee": "",
+      "tags": [
+        "브루잉"
+      ],
+      "applyUrl": "http://www.uscoffeefest.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1031-wcc_etc",
+      "category": "competition",
+      "status": "approved",
+      "title": "WCC 장애인·청소년 바리스타 · 카페 그랑프리 · 커피 퀴즈",
+      "hostName": "커피비평가협회(CCA) · 해로토로국제환경문화사업단",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "시흥 은계호수공원",
+      "startDate": "2026-10-31",
+      "endDate": "2026-10-31",
+      "time": "장애인 바리스타(참가비 없음) · 청소년 커피짓기(만 19세 이하) · 카페 그랑프리 · 커피 퀴즈 · 접수 10월",
+      "fee": "",
+      "tags": [
+        "바리스타"
+      ],
+      "applyUrl": "https://www.ccacoffee.co.kr/wcc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1101-ultd",
+      "category": "competition",
+      "status": "approved",
+      "title": "ULTD 울산 라떼아트 스트로우다운",
+      "hostName": "성남동 커피사업추진협의체",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "울산 중구 문화의거리",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "time": "32강 1:1 · 결선은 자유 패턴 + 유니콘 지정 패턴 · 접수 10월",
+      "fee": "",
+      "tags": [
+        "라떼아트"
+      ],
+      "applyUrl": "http://www.uscoffeefest.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1111-kbrc27",
+      "category": "competition",
+      "status": "approved",
+      "title": "2027 KBrC 코리아 브루어스 컵",
+      "hostName": "SCA 한국챕터 · 엑스포럼",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스 3층 D홀",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-14",
+      "time": "본선 11.11–12 · 준결선 11.13 · 결선 11.14 · 우승자는 2027 WBrC(보고타) 출전 · 접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "브루잉",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/kbrc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1111-kcac",
+      "category": "competition",
+      "status": "approved",
+      "title": "KCAC 코리아 커피 아트 챔피언십",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-11",
+      "time": "온라인 예선 9.2–4 · 결선 11.11 · 우유와 식물성 음료 모두 사용 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "라떼아트"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1111-knbc27",
+      "category": "competition",
+      "status": "approved",
+      "title": "2027 KNBC 코리아 내셔널 바리스타 챔피언십",
+      "hostName": "SCA 한국챕터 · 엑스포럼",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스 3층 D홀",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-14",
+      "time": "예선 11.11–12 · 결선 11.13 · 발표 11.14 · 우승자는 2027 WBC(도쿄) 출전 · 접수 2026.09–10",
+      "fee": "",
+      "tags": [
+        "바리스타",
+        "국가대표"
+      ],
+      "applyUrl": "https://korea.sca.coffee/knbc",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1111-mob",
+      "category": "competition",
+      "status": "approved",
+      "title": "MOB 마스터 오브 브루잉",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-11",
+      "time": "예선 8.5–7 · 결선 11.11 · 예선 10분·결선 15분+창작 음료 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "브루잉"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1111-src_global",
+      "category": "competition",
+      "status": "approved",
+      "title": "SRC Global 2026",
+      "hostName": "스트롱홀드",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스 3층 D홀",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-14",
+      "time": "각국 대표가 코엑스 D홀에서 겨루는 결선 · 접수 각국 대표 선발",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1112-ikrc",
+      "category": "competition",
+      "status": "approved",
+      "title": "IKRC 이카와 코리아 로스팅 챔피언십",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-12",
+      "time": "예선 8.12–13 · 결선 11.12 · 샘플 로스터 현장 로스팅 + 브루잉 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1112-kbc",
+      "category": "competition",
+      "status": "approved",
+      "title": "KBC 한국바리스타챔피언십",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-14",
+      "time": "예선 8.19–21 · 본·결선 11.12–14 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "바리스타"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1113-moc",
+      "category": "competition",
+      "status": "approved",
+      "title": "MOC 마스터 오브 커핑",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-13",
+      "time": "예선 9.9–11 · 결선 11.13 · 같은 향미 찾기 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1114-ktcc",
+      "category": "competition",
+      "status": "approved",
+      "title": "KTCC 한국팀커핑챔피언십",
+      "hostName": "(주)아이비라인 · 월간커피",
+      "roasterId": null,
+      "district": "서울 강남·서초",
+      "venue": "코엑스",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-14",
+      "time": "예선 8.26–28 · 결선 11.14 · 2인 1팀 · 접수 2026.06.01–06.30",
+      "fee": "",
+      "tags": [
+        "커핑·테이스팅"
+      ],
+      "applyUrl": "https://www.koreacoffeeleague.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1118-para92",
+      "category": "competition",
+      "status": "approved",
+      "title": "커피앳웍스 파라이소92 로스팅 챔피언십",
+      "hostName": "커피앳웍스",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "강릉 강원도립대",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-18",
+      "time": "강릉 강원도립대 · 같은 생두로 12명 현장 로스팅 · 접수 2026.10–11",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1126-wbca_wbb",
+      "category": "competition",
+      "status": "approved",
+      "title": "WBCA WBB 월드베스트빈 (에스프레소)",
+      "hostName": "월드베스트커피협회",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사 서울",
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-18",
+      "time": "원두 제출 11.24 · 심사 11.26–28 · 시상 12.18 · 접수 2026.10.06–11.13",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1126-wrl_l2",
+      "category": "competition",
+      "status": "approved",
+      "title": "WRL KOREA 리그 2",
+      "hostName": "CBSC · WRL 글로벌 본부",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2026-11-26",
+      "endDate": "2026-11-28",
+      "time": "원두 제출 11.25 · 심사 11.26–28 · 상위 4명 · 접수 2026.10.12–",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://wrlkorea.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1127-kbta_rwc",
+      "category": "competition",
+      "status": "approved",
+      "title": "KBTA RWC 한·일 국제 로스팅 대회",
+      "hostName": "한국바리스타기술협회",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "제주 블랙원커피바리스타학원",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-03",
+      "time": "한국 예선 11.27 · 한·일 결선 12.03 제주 · 4부문 · 접수 2026.10.11–11.18",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1208-wwoc",
+      "category": "competition",
+      "status": "approved",
+      "title": "WWOC 로스팅 챔피언십",
+      "hostName": "월드위너스오브커피 · 오층커피랩",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 · 월드 파이널",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-11",
+      "time": "원두 제출 12.08 · 예선 결과 12.11 · 한국·일본·중국 → 월드 파이널 · 접수 2026.11.04–11.27",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1215-asca_moc",
+      "category": "competition",
+      "status": "approved",
+      "title": "ASCA 마스터오브카페(MOC) 시즌21",
+      "hostName": "아시아스페셜티커피협회 · (사)액츠29",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-21",
+      "time": "원두 제출 12.15 · 결과 12.21 · 업체전·개인전 · 접수 –2026.11.30",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://www.masterofcafe.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1218-krca_final",
+      "category": "competition",
+      "status": "approved",
+      "title": "KRCA 왕중왕전",
+      "hostName": "한국로스팅커피협회 · KCII",
+      "roasterId": null,
+      "district": "경기·지방",
+      "venue": "부산 룩앳더바리스타",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "time": "분기 출품전 상위자가 부산에서 현장 로스팅으로 겨룸",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://roastingawards.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1219-cup1",
+      "category": "cupping",
+      "status": "approved",
+      "title": "2026 하반기 콜롬비아 · 에티오피아 뉴크롭 퍼블릭 커핑",
+      "hostName": "크럼블로스터스",
+      "roasterId": "KR-SEOUL-011",
+      "district": "서울 성수·동북",
+      "venue": "서울특별시 성북구 화랑로32길 108",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "time": "14:00 - 15:30",
+      "fee": "무료 (선착순 12명)",
+      "tags": [
+        "콜롬비아",
+        "에티오피아",
+        "워시드·내추럴",
+        "뉴크롭"
+      ],
+      "applyUrl": "https://www.instagram.com/oncoffeelog/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2026-1226-cup1",
+      "category": "cupping",
+      "status": "pending",
+      "title": "연말 게이샤 블라인드 테이스팅 (검수 대기 예시)",
+      "hostName": "미등록 매장",
+      "roasterId": null,
+      "district": "서울 마포·서대문",
+      "venue": "서울특별시 마포구",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "time": "19:00 - 21:00",
+      "fee": "무료 (선착순 16명)",
+      "tags": [
+        "게이샤",
+        "블라인드",
+        "연말"
+      ],
+      "applyUrl": "https://www.instagram.com/",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2027-0101-krca_1",
+      "category": "competition",
+      "status": "approved",
+      "title": "KRCA 2027 시즌 1월 출품전",
+      "hostName": "한국로스팅커피협회 · KCII",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "time": "접수 미발표 · 2027.01 중순 예정 · 정확한 날짜는 주최 공지 확인",
+      "fee": "",
+      "tags": [
+        "로스팅"
+      ],
+      "applyUrl": "https://roastingawards.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2027-0114-wrl_l3",
+      "category": "competition",
+      "status": "approved",
+      "title": "WRL KOREA 리그 3",
+      "hostName": "CBSC · WRL 글로벌 본부",
+      "roasterId": null,
+      "district": "온라인",
+      "venue": "온라인 접수 · 심사는 서울",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-16",
+      "time": "접수 12.14– · 원두 제출 2027.1.13 · 심사 1.14–16 · 상위 4명 · 접수 2026.12.14–",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://wrlkorea.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    },
+    {
+      "id": "EVT-2027-0217-wrl_final",
+      "category": "competition",
+      "status": "approved",
+      "title": "WRL KOREA 2027 결선",
+      "hostName": "CBSC · WRL 글로벌 본부",
+      "roasterId": null,
+      "district": "서울 성수·동북",
+      "venue": "서울 성수 이지스터",
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-20",
+      "time": "리그 1~3 통과 12명 → 한국 대표 3명 선발 · 성수 이지스터",
+      "fee": "",
+      "tags": [
+        "로스팅",
+        "국가대표"
+      ],
+      "applyUrl": "https://wrlkorea.com",
+      "posterImageUrl": "",
+      "createdAt": "2026-12-10T09:00:00+09:00"
+    }
+  ]
+}

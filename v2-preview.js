@@ -201,7 +201,7 @@
 
   /* 브랜드 워드마크 · 하단 탭바 이름 — 언어에 맞춰 (프로토타입은 라틴 소문자 워드마크) */
   var TAB = {
-    ko: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "대회 일정", biz: "카페·로스터" },
+    ko: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "커피행사달력", biz: "카페·로스터" },
     en: { explore: "Explore", log: "My Log", magazine: "Magazine", events: "Events", biz: "Cafe·Roast" },
     ja: { explore: "探す", log: "マイログ", magazine: "記事", events: "大会", biz: "店舗·焙煎" }
   };

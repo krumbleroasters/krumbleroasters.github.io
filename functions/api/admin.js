@@ -6,12 +6,22 @@
  *   GET  /api/admin?action=competitions  → competitions.html 목록 + competitions-extra.json
  *   GET  /api/admin?action=places&q=...  → beans.json 산지·농장 검색
  *   GET  /api/admin?action=place&id=...  → 산지·농장 하나 + 적용 중인 수정
- *   POST /api/admin  {action:"login"|"logout"|"config"|"competitions"|"place"|"place-clear"}
+ *   GET  /api/admin?action=coffee_events → 커피행사달력(D1 coffee_events) 전체 목록
+ *   POST /api/admin  {action:"login"|"logout"|"config"|"competitions"|"place"|"place-clear"
+ *                     |"coffee_event_status"|"coffee_event_create"}
  *
  * 비밀값은 모두 Cloudflare Pages 환경변수(context.env)에서만 읽습니다.
  * ADMIN_PASSWORD 또는 ADMIN_PASSWORD_HASH, GITHUB_TOKEN, (선택) SESSION_SECRET
  * 이 파일에는 어떤 비밀값도 들어 있지 않습니다. 저장소에 커밋해도 안전합니다.
  */
+
+import {
+  dbReady,
+  rowToEvent,
+  validateEventInput,
+  insertEvent,
+  STATUSES as EVENT_STATUSES
+} from "./coffee-events.js";
 
 const COOKIE_NAME = "ci_admin";
 const HOURS_SESSION = 12;
@@ -683,6 +693,37 @@ function placeDetail(data, id) {
   };
 }
 
+/* ────────────────────────── 커피행사달력(D1) 도우미 ────────────────────────── */
+
+/** 검수 대기 → 승인 → 반려 순으로, 같은 상태에서는 최신 시작일이 위로 옵니다. */
+async function listAllEvents(env) {
+  const res = await env.DB.prepare(
+    `SELECT * FROM coffee_events
+      ORDER BY CASE status WHEN 'pending' THEN 0 WHEN 'approved' THEN 1 ELSE 2 END,
+               start_date DESC, created_at DESC`
+  ).all();
+  const rows = (res && res.results) || [];
+  return rows.map(rowToEvent);
+}
+
+async function eventCounts(env) {
+  const out = { pending: 0, approved: 0, rejected: 0, total: 0 };
+  try {
+    const res = await env.DB.prepare(
+      `SELECT status, COUNT(*) AS n FROM coffee_events GROUP BY status`
+    ).all();
+    for (const row of (res && res.results) || []) {
+      const key = String(row.status || "");
+      const n = Number(row.n || 0);
+      if (key in out) out[key] = n;
+      out.total += n;
+    }
+  } catch (e) {
+    /* 집계 실패는 화면을 막지 않습니다 */
+  }
+  return out;
+}
+
 /* ────────────────────────── 본체 ────────────────────────── */
 
 async function bodyJson(request) {
@@ -839,6 +880,58 @@ async function handle(context) {
       return json({ ok: true, places: next.places, commit: out.commit, commitUrl: out.url });
     }
 
+    /* ── 커피행사달력: 검수 상태 바꾸기(승인·반려·대기) ── */
+    if (act === "coffee_event_status") {
+      if (!dbReady(env)) {
+        return fail(
+          "db_not_bound",
+          "D1(coffee_events) 바인딩이 없습니다. Cloudflare Pages → Settings → Functions → D1 database bindings 에서 변수 이름 DB 로 연결해 주세요.",
+          503
+        );
+      }
+      const id = s(body.id, 60);
+      const status = String(body.status || "").toLowerCase();
+      if (!id) return fail("bad_id", "일정 id가 없습니다.", 400);
+      if (EVENT_STATUSES.indexOf(status) < 0) {
+        return fail("bad_status", "status 는 approved · rejected · pending 중 하나여야 합니다.", 400);
+      }
+      try {
+        const res = await env.DB.prepare(`UPDATE coffee_events SET status = ? WHERE id = ?`)
+          .bind(status, id)
+          .run();
+        const changed = res && res.meta ? Number(res.meta.changes || 0) : 0;
+        if (!changed) return fail("not_found", "그 일정을 찾지 못했습니다.", 404);
+        const counts = await eventCounts(env);
+        return json({ ok: true, id, status, counts });
+      } catch (err) {
+        console.error("admin coffee_event_status", err && err.stack ? err.stack : err);
+        return fail("db_error", "상태를 바꾸지 못했습니다. 잠시 뒤 다시 시도해 주세요.", 500);
+      }
+    }
+
+    /* ── 커피행사달력: 관리자 직접 등록(즉시 공개) ── */
+    if (act === "coffee_event_create") {
+      if (!dbReady(env)) {
+        return fail(
+          "db_not_bound",
+          "D1(coffee_events) 바인딩이 없습니다. Cloudflare Pages → Settings → Functions → D1 database bindings 에서 변수 이름 DB 로 연결해 주세요.",
+          503
+        );
+      }
+      const checked = validateEventInput(body.event || body, { trusted: true });
+      if (!checked.ok) {
+        return fail("invalid", checked.errors[0].message, 400, { errors: checked.errors });
+      }
+      try {
+        const saved = await insertEvent(env, checked.value, "approved");
+        const counts = await eventCounts(env);
+        return json({ ok: true, event: saved, counts, posterDropped: checked.posterDropped === true });
+      } catch (err) {
+        console.error("admin coffee_event_create", err && err.stack ? err.stack : err);
+        return fail("db_error", "일정을 등록하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", 500);
+      }
+    }
+
     if (act === "place-clear") {
       const id = s(body.id, 120);
       if (!id) return fail("bad_id", "산지·농장 id가 없습니다.", 400);
@@ -901,6 +994,33 @@ async function handle(context) {
           extraMissing: extra.missing
         })
       );
+    }
+
+    if (action === "coffee_events") {
+      if (!dbReady(env)) {
+        return json(Object.assign({}, base, {
+          dbBound: false,
+          events: [],
+          counts: { pending: 0, approved: 0, rejected: 0, total: 0 },
+          message: "D1(coffee_events) 바인딩이 없습니다. Cloudflare Pages → Settings → Functions → D1 database bindings 에서 변수 이름 DB 로 연결한 뒤 migrations/0001_coffee_events.sql · 0002_seed_coffee_events.sql 을 적용해 주세요."
+        }));
+      }
+      try {
+        const events = await listAllEvents(env);
+        return json(Object.assign({}, base, {
+          dbBound: true,
+          events,
+          counts: await eventCounts(env)
+        }));
+      } catch (err) {
+        console.error("admin coffee_events", err && err.stack ? err.stack : err);
+        return json(Object.assign({}, base, {
+          dbBound: true,
+          events: [],
+          counts: { pending: 0, approved: 0, rejected: 0, total: 0 },
+          message: "coffee_events 테이블을 읽지 못했습니다. migrations/0001_coffee_events.sql 을 적용했는지 확인해 주세요."
+        }));
+      }
     }
 
     if (action === "places") {

@@ -121,3 +121,65 @@
     });
   });
 })();
+
+/* ── 커피행사달력(2026-12 개편) 화면 문구 ────────────────────────────────
+ * 카드·달력 날짜처럼 스크립트가 그리는 문장은 여기에 없습니다(한국어 그대로).
+ * 새 문장을 페이지에 더하면 여기에도 같은 문장을 열쇠로 넣어 주세요. */
+(function () {
+  var P = {
+    text: {
+      "국내외 주요 커피 대회·박람회와 스페셜티 로스터리의 퍼블릭 커핑 일정을 한눈에 확인하세요. 매장 커핑 포스터만 올리면 일정이 자동으로 채워집니다.":
+        ["Korean and international coffee competitions, expos and specialty roaster public cuppings in one calendar. Upload a poster and the details fill in by themselves.",
+         "国内外のコーヒー大会・展示会とスペシャルティロースターの公開カッピングを一つのカレンダーに。ポスターを上げると日程が自動で入ります。"],
+      "전체": ["All", "すべて"],
+      "퍼블릭 커핑": ["Public cupping", "公開カッピング"],
+      "대회·박람회": ["Competitions · expos", "大会・展示会"],
+      "전체 지역": ["All regions", "すべての地域"],
+      "오늘": ["Today", "今日"],
+      "다가오는 일정": ["Coming up", "これからの日程"],
+      "지난 일정 아카이브": ["Past events", "終了した日程"],
+      "지난 일정이 없습니다.": ["No past events yet.", "終了した日程はありません。"],
+      "＋ 커핑 일정 제보": ["＋ Report a cupping", "＋ カッピングを投稿"],
+      "커핑 일정 제보": ["Report a cupping", "カッピングを投稿"],
+      "등록된 퍼블릭 커핑 일정이 없습니다.": ["No public cuppings listed yet.", "登録された公開カッピングはありません。"],
+      "매장의 커핑 공지를 첫 번째로 등록해 보세요!": ["Be the first to add your shop's cupping.", "お店のカッピングを最初に登録してみましょう！"],
+      "이 날짜에는 등록된 일정이 없습니다.": ["No events on this date.", "この日の日程はありません。"],
+      "다른 날짜를 눌러 보거나 전체 일정 보기로 돌아가세요.": ["Try another date, or go back to the full list.", "別の日を押すか、全日程に戻ってください。"],
+      "이 지역에 예정된 퍼블릭 커핑이 없습니다.": ["No public cuppings in this region yet.", "この地域の公開カッピングはありません。"],
+      "지역을 ‘전체 지역’으로 바꾸거나, 우리 매장 커핑을 첫 번째로 등록해 보세요!": ["Change the region to All, or add your shop's cupping first!", "地域を「すべての地域」に変えるか、お店のカッピングを登録してみましょう！"],
+      "조건에 맞는 예정 일정이 없습니다.": ["No upcoming events match these filters.", "条件に合う予定はありません。"],
+      "다른 유형·지역을 골라 보거나, 커핑 일정을 제보해 주세요.": ["Try another type or region, or report a cupping.", "別の種類・地域を選ぶか、カッピングを投稿してください。"],
+      "전체 일정 보기": ["Show all events", "全日程を見る"],
+      "상세·신청": ["Details · apply", "詳細・申込"],
+      "종료": ["Ended", "終了"],
+      "일정을 불러오는 중…": ["Loading events…", "日程を読み込み中…"],
+      "날짜를 누르면 그날 일정만 아래에 모입니다 · 여러 날 행사는 기간 전체에 점이 찍힙니다":
+        ["Tap a date to gather that day's events below · multi-day events show a dot across the whole run.",
+         "日付を押すとその日の日程だけが下に集まります。複数日の催しは期間全体に点が付きます。"],
+      "제보한 일정은 관리자 확인 후 달력에 올라갑니다.": ["Reported events appear after the admin checks them.", "投稿された日程は管理者の確認後にカレンダーに載ります。"],
+      "포스터 캡처": ["Poster capture", "ポスター画像"],
+      "인스타그램 공지 포스터를 올리면 내용을 자동으로 채워 드립니다. 확인·수정 후 등록 요청하세요.":
+        ["Upload an Instagram poster and the form fills itself in. Check and edit it, then send it for review.",
+         "Instagramの告知ポスターを上げると内容が自動で入ります。確認・修正してから投稿してください。"],
+      "등록 요청": ["Send for review", "投稿する"],
+      "보내는 중": ["Sending", "送信中"],
+      "탭·검색으로도 찾아보세요": ["Or find it by tab and search", "タブや検索からも探せます"]
+    },
+    attr: {
+      "커피행사달력 — 커피 대회·박람회·퍼블릭 커핑 일정 | 온커피로그 ONCOFFEELOG":
+        ["Coffee events calendar — competitions, expos and public cuppings | ONCOFFEELOG",
+         "コーヒーイベントカレンダー — 大会・展示会・公開カッピング | ONCOFFEELOG（オンコーヒーログ）"],
+      "국내외 주요 커피 대회·박람회와 스페셜티 로스터리의 퍼블릭 커핑 일정을 달력 한 장에 모았습니다. 날짜·지역·유형으로 걸러 보고, 포스터만 올리면 일정을 제보할 수 있습니다.":
+        ["Coffee competitions, expos and specialty roaster public cuppings in one calendar. Filter by date, region and type, and report an event with just a poster.",
+         "国内外のコーヒー大会・展示会とスペシャルティロースターの公開カッピングを一つのカレンダーに集めました。日付・地域・種類で絞り込め、ポスターを上げるだけで投稿できます。"]
+    }
+  };
+  var D = window.CI_I18N || (window.CI_I18N = {});
+  ["text", "html", "attr"].forEach(function (k) {
+    D[k] = D[k] || {};
+    var src = P[k] || {};
+    Object.keys(src).forEach(function (key) {
+      if (!D[k][key]) D[k][key] = src[key];
+    });
+  });
+})();

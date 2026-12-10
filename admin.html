@@ -30,7 +30,7 @@
   header.top .tag{margin-left:auto;font-size:10.5px;font-weight:800;letter-spacing:.12em;
     background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 9px}
   header.top a.back{margin-left:auto;font-size:11.5px;color:#EFE7DA;border:1px solid rgba(255,255,255,.28);
-    border-radius:999px;padding:4px 10px}
+    border-radius:999px;padding:4px 10px;white-space:nowrap}
   h1{font-size:21px;letter-spacing:-.02em;margin:22px 0 4px}
   h2{font-size:16px;margin:0 0 10px;letter-spacing:-.01em}
   p.lede{color:var(--soft);font-size:13.5px;margin:0 0 18px}
@@ -103,6 +103,23 @@
   @keyframes sp{to{transform:rotate(360deg)}}
   .note{font-size:12.5px;color:var(--warn);background:#FDF6EC;border:1px solid #F0DEC4;border-radius:10px;padding:10px 12px;margin:12px 0 0}
   .ok{font-size:12.5px;color:var(--navlog);background:#EEF5F0;border:1px solid #CFE0D4;border-radius:10px;padding:10px 12px;margin:12px 0 0}
+
+  /* ── 커피행사달력 관리 ── */
+  .ev{border-bottom:1px solid var(--line);padding:12px 0}
+  .ev:last-child{border-bottom:0}
+  .ev .rowtop{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap}
+  .ev .t{flex:1 1 200px;min-width:0;font-size:14px;font-weight:700;letter-spacing:-.01em;line-height:1.4}
+  .ev .m{font-size:12.5px;color:var(--soft);margin-top:3px;line-height:1.55}
+  .ev .m b{color:var(--ink);font-weight:700}
+  .ev .badges{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+  .ev .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+  .ev .acts .btn{padding:6px 12px;font-size:12px}
+  .ev .poster{flex:none;width:54px;height:54px;border-radius:9px;object-fit:cover;border:1px solid var(--line);background:#F3ECE1}
+  .b.pend{background:#FBF0E6;color:var(--warn)}
+  .b.appr{background:#E9F1EB;color:var(--navlog)}
+  .b.rej{background:#FBEFEC;color:var(--bad)}
+  .chip .n{font-variant-numeric:tabular-nums;opacity:.7;font-weight:800;margin-left:3px}
+  .ev.filtered-empty{padding:14px 0;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -155,7 +172,8 @@
 
     <nav class="tabs" role="tablist" aria-label="관리 항목">
       <button class="tab" role="tab" data-tab="notice" aria-selected="true">공지·문구</button>
-      <button class="tab" role="tab" data-tab="comp" aria-selected="false">커피대회</button>
+      <button class="tab" role="tab" data-tab="comp" aria-selected="false">대회(이전)</button>
+      <button class="tab" role="tab" data-tab="events" aria-selected="false">커피행사달력</button>
       <button class="tab" role="tab" data-tab="farm" aria-selected="false">농장·산지</button>
       <button class="tab" role="tab" data-tab="links" aria-selected="false">바로가기</button>
       <button class="tab" role="tab" data-tab="help" aria-selected="false">도움말</button>
@@ -203,8 +221,15 @@
       <p class="hint">저장하면 GitHub에 커밋되고, Cloudflare Pages가 1~2분 안에 새로 배포합니다.</p>
     </div>
 
-    <!-- 커피대회 -->
+    <!-- 커피대회 (2026-12-10 이후: 일정은 커피행사달력 탭에서 관리합니다. 예전 화면은 숨겨 둡니다) -->
     <div class="panel" id="panel-comp" hidden>
+      <div class="card">
+        <h2>대회 일정은 이제 ‘커피행사달력’에서 관리합니다</h2>
+        <p class="hint">2026년 12월 10일부터 대회·박람회·퍼블릭 커핑 일정은 D1 데이터베이스(<span class="mono">coffee_events</span>)로 옮겼습니다. 승인·반려와 직접 등록은 <b>커피행사달력</b> 탭에서 하세요.</p>
+        <p class="hint">예전 <span class="mono">competitions-extra.json</span>(대회 날짜 덧씌우기) 방식은 더 이상 사이트에 쓰이지 않습니다. 아래 예전 화면은 참고용으로만 남겨 두었습니다.</p>
+        <div class="actions"><button class="btn small" type="button" id="compGoEvents">커피행사달력으로 가기</button></div>
+      </div>
+      <div hidden>
       <div class="card">
         <h2><span class="n">03</span> 대회 일정 고치기</h2>
         <p class="hint">competitions.html의 대회 목록을 읽어 옵니다. 날짜·접수 기간·메모만 덧씌워 저장하므로 원본 목록은 건드리지 않습니다.</p>
@@ -244,6 +269,56 @@
         <div class="chips" id="addCats"></div>
         <label class="f"><span>짧은 메모 (선택)</span><input id="addNote" type="text" maxlength="200" placeholder="예: 접수 시작일은 주최 공지 확인" /></label>
         <div class="actions"><button class="btn" id="addSave" type="button">대회 추가</button><span class="hint" id="addMsg"></span></div>
+      </div>
+      </div>
+    </div>
+
+    <!-- 커피행사달력 (D1 coffee_events) -->
+    <div class="panel" id="panel-events" hidden>
+      <div class="card">
+        <h2><span class="n">08</span> 커피행사달력 관리</h2>
+        <p class="hint">커피행사달력(<b>competitions.html</b>)에 올라가는 일정입니다. 방문자가 제보한 퍼블릭 커핑은 <b>검수 대기(pending)</b>로 들어오고, 여기서 <b>승인</b>해야 달력에 보입니다. 반려하면 목록에 남되 공개되지 않습니다.</p>
+        <div id="evNotice" hidden></div>
+        <div class="chips" id="evFilters">
+          <button type="button" class="chip" data-f="all" aria-pressed="true">전체<span class="n" data-c="total">0</span></button>
+          <button type="button" class="chip" data-f="pending" aria-pressed="false">검수 대기<span class="n" data-c="pending">0</span></button>
+          <button type="button" class="chip" data-f="approved" aria-pressed="false">승인<span class="n" data-c="approved">0</span></button>
+          <button type="button" class="chip" data-f="rejected" aria-pressed="false">반려<span class="n" data-c="rejected">0</span></button>
+        </div>
+        <div class="list" id="evList"><div class="empty">불러오는 중…</div></div>
+      </div>
+
+      <div class="card">
+        <h2><span class="n">09</span> 관리자 직접 등록 <span style="font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--navlog);background:#E9F1EB;border-radius:999px;padding:3px 9px">즉시 공개</span></h2>
+        <p class="hint">대회·박람회와 생두 수입사 정기 커핑처럼 이미 확인된 일정을 바로 올립니다. 저장하면 <b>승인(approved)</b> 상태로 달력에 즉시 반영됩니다.</p>
+        <div class="row">
+          <label class="f"><span>종류</span>
+            <select id="evCat">
+              <option value="competition">대회·박람회</option>
+              <option value="cupping">퍼블릭 커핑</option>
+            </select>
+          </label>
+          <label class="f"><span>지역</span><select id="evDistrict"></select></label>
+        </div>
+        <label class="f"><span>행사명 *</span><input id="evTitle" type="text" maxlength="120" placeholder="예: 2027 KCRC 코리아 커피 로스팅 챔피언십" /></label>
+        <div class="row">
+          <label class="f"><span>주최 로스터리·수입사 *</span><input id="evHost" type="text" maxlength="120" placeholder="예: SCA 한국챕터 · 미래전람" /></label>
+          <label class="f"><span>roasterId (선택)</span><input id="evRid" type="text" maxlength="60" placeholder="예: KR-SEOUL-011" /></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>시작일 *</span><input id="evStart" type="date" /></label>
+          <label class="f"><span>종료일 (하루면 비워 두세요)</span><input id="evEnd" type="date" /></label>
+        </div>
+        <label class="f"><span>장소·주소 *</span><input id="evVenue" type="text" maxlength="200" placeholder="예: 서울특별시 성북구 화랑로32길 108" /></label>
+        <div class="row">
+          <label class="f"><span>시간</span><input id="evTime" type="text" maxlength="80" placeholder="14:00 - 15:30" /></label>
+          <label class="f"><span>참가비·입장 정보</span><input id="evFee" type="text" maxlength="80" placeholder="무료 (선착순 12명)" /></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>태그 (쉼표로 구분, 최대 4개)</span><input id="evTags" type="text" maxlength="120" placeholder="콜롬비아, 뉴크롭" /></label>
+          <label class="f"><span>신청·공지 링크</span><input id="evUrl" type="url" maxlength="500" placeholder="https://…" /></label>
+        </div>
+        <div class="actions"><button class="btn" id="evCreate" type="button">바로 등록</button><span class="hint" id="evMsg"></span></div>
       </div>
     </div>
 
@@ -323,10 +398,21 @@
         <h2>무엇이 바뀌나</h2>
         <dl class="kv">
           <dt>공지·문구</dt><dd><span class="mono">site-config.json</span> — 모든 페이지 상단 배너, 홈 첫 문장</dd>
-          <dt>커피대회</dt><dd><span class="mono">competitions-extra.json</span> — 기존 대회 날짜·접수 덧씌우기, 새 대회 추가</dd>
+          <dt>커피대회(이전)</dt><dd><span class="mono">competitions-extra.json</span> — 2026-12-10부터 쓰지 않습니다. 일정은 커피행사달력으로 옮겼습니다.</dd>
+          <dt>커피행사달력</dt><dd><span class="mono">D1 coffee_events</span> — 커핑·대회 일정 승인/반려, 관리자 직접 등록</dd>
           <dt>농장·산지</dt><dd><span class="mono">admin-overrides.json</span> — 카드의 이야기·향미·고도·품종·공지 덧씌우기</dd>
         </dl>
         <p class="hint">모두 GitHub 커밋으로 저장되고, Cloudflare Pages·GitHub Pages가 각각 1~2분 안에 새로 배포합니다.</p>
+      </div>
+      <div class="card">
+        <h2>커피행사달력(D1) 한 번만 연결하면 되는 것</h2>
+        <p class="hint">달력 일정은 GitHub 파일이 아니라 <b>Cloudflare D1 데이터베이스</b>에 쌓입니다. 아래 세 단계를 한 번만 하면 됩니다.</p>
+        <dl class="kv">
+          <dt>1. DB 만들기</dt><dd><span class="mono">wrangler d1 create oncoffeelog</span></dd>
+          <dt>2. 바인딩</dt><dd>Cloudflare 대시보드 → Workers &amp; Pages → <b>oncoffeelog</b> → Settings → Functions → <b>D1 database bindings</b> → 변수 이름 <span class="mono">DB</span></dd>
+          <dt>3. 스키마·시드</dt><dd><span class="mono">wrangler d1 execute oncoffeelog --remote --file migrations/0001_coffee_events.sql</span><br><span class="mono">wrangler d1 execute oncoffeelog --remote --file migrations/0002_seed_coffee_events.sql</span></dd>
+        </dl>
+        <p class="note">바인딩 전에도 사이트는 깨지지 않고 <b>coffee-schedule-seed.json</b> 으로 달력을 보여 줍니다. 다만 그동안은 제보가 저장되지 않습니다.</p>
       </div>
       <div class="card">
         <h2>지금 연결 상태</h2>
@@ -460,7 +546,7 @@
   });
 
   /* ── 탭 ── */
-  var TABS = ["notice", "comp", "farm", "links", "help"];
+  var TABS = ["notice", "comp", "events", "farm", "links", "help"];
   function selectTab(name) {
     TABS.forEach(function (t) {
       var btn = document.querySelector('.tab[data-tab="' + t + '"]');
@@ -468,7 +554,7 @@
       var panel = $("panel-" + t);
       if (panel) panel.hidden = t !== name;
     });
-    if (name === "comp" && !state.items.length) loadCompetitions();
+    if (name === "events") loadEvents(false);
   }
   document.querySelectorAll(".tab").forEach(function (btn) {
     btn.addEventListener("click", function () { selectTab(btn.dataset.tab); });
@@ -650,6 +736,7 @@
   }
 
   $("compReload").addEventListener("click", loadCompetitions);
+  $("compGoEvents").addEventListener("click", function () { selectTab("events"); });
   $("compQ").addEventListener("input", function () { renderComps(); });
 
   $("addSave").addEventListener("click", function () {
@@ -681,6 +768,186 @@
       toast("대회를 추가했습니다.");
       loadCompetitions();
     }).catch(function (err) { $("addMsg").textContent = err.message; });
+  });
+
+  /* ── 커피행사달력 (D1 coffee_events) ── */
+  var EV = {
+    filter: "all",
+    events: [],
+    counts: { pending: 0, approved: 0, rejected: 0, total: 0 },
+    loaded: false,
+    dbBound: null
+  };
+  var EV_DISTRICTS = ["서울 성수·동북", "서울 마포·서대문", "서울 종로·용산", "서울 강남·서초", "서울 서남·금천", "경기·지방", "온라인"];
+  var EV_STATUS = {
+    pending: { label: "검수 대기", cls: "pend" },
+    approved: { label: "승인", cls: "appr" },
+    rejected: { label: "반려", cls: "rej" }
+  };
+  var EV_CAT = { cupping: "퍼블릭 커핑", competition: "대회·박람회" };
+
+  (function fillEvDistricts() {
+    $("evDistrict").innerHTML = EV_DISTRICTS.map(function (d) {
+      return '<option value="' + esc(d) + '">' + (d === "온라인" ? "온라인 전용" : esc(d)) + "</option>";
+    }).join("");
+  })();
+
+  function evWhen(e) {
+    return e.startDate === e.endDate ? e.startDate : e.startDate + " ~ " + e.endDate;
+  }
+
+  function evRow(e) {
+    var st = EV_STATUS[e.status] || EV_STATUS.pending;
+    var poster = e.posterImageUrl
+      ? '<img class="poster" src="' + esc(e.posterImageUrl) + '" alt="" loading="lazy" />'
+      : "";
+    var acts = [];
+    if (e.status !== "approved") acts.push('<button type="button" class="btn small" data-st="approved" data-id="' + esc(e.id) + '">승인</button>');
+    if (e.status !== "rejected") acts.push('<button type="button" class="btn danger small" data-st="rejected" data-id="' + esc(e.id) + '">반려</button>');
+    if (e.status !== "pending") acts.push('<button type="button" class="btn ghost small" data-st="pending" data-id="' + esc(e.id) + '">검수 대기로</button>');
+    var tags = (e.tags || []).map(function (t) { return '<span class="b">' + esc(t) + "</span>"; }).join("");
+    var url = /^https?:\/\//i.test(e.applyUrl || "")
+      ? ' · <a href="' + esc(e.applyUrl) + '" target="_blank" rel="noopener noreferrer">신청 링크</a>'
+      : "";
+    return '<div class="ev">' +
+      '<div class="rowtop">' + poster +
+        '<div style="flex:1 1 200px;min-width:0">' +
+          '<div class="t">' + esc(e.title) + "</div>" +
+          '<div class="m"><b>' + esc(evWhen(e)) + "</b>" + (e.time ? " · " + esc(e.time) : "") + "</div>" +
+          '<div class="m">' + esc(e.hostName) + " · " + esc(e.district) + " · " + esc(e.venue) + "</div>" +
+          (e.fee ? '<div class="m">' + esc(e.fee) + "</div>" : "") +
+          '<div class="badges">' +
+            '<span class="b ' + st.cls + '">' + st.label + "</span>" +
+            '<span class="b">' + esc(EV_CAT[e.category] || e.category) + "</span>" +
+            tags +
+          "</div>" +
+          '<div class="m" style="margin-top:6px"><span class="mono">' + esc(e.id) + "</span>" + url + "</div>" +
+        "</div>" +
+      "</div>" +
+      '<div class="acts">' + acts.join("") + "</div>" +
+    "</div>";
+  }
+
+  function renderEvents() {
+    var box = $("evList");
+    ["total", "pending", "approved", "rejected"].forEach(function (k) {
+      var el = document.querySelector('[data-c="' + k + '"]');
+      if (el) el.textContent = String((EV.counts || {})[k] || 0);
+    });
+    Object.keys(EV_STATUS).forEach(function (k) {
+      var btn = document.querySelector('[data-f="' + k + '"]');
+      if (btn) btn.setAttribute("aria-pressed", String(EV.filter === k));
+    });
+    var allBtn = document.querySelector('[data-f="all"]');
+    if (allBtn) allBtn.setAttribute("aria-pressed", String(EV.filter === "all"));
+
+    if (EV.dbBound === false) {
+      box.innerHTML = '<div class="empty">D1(coffee_events)이 아직 연결되지 않았습니다. 도움말 탭의 세 단계를 확인해 주세요.</div>';
+      return;
+    }
+    var list = EV.events.filter(function (e) { return EV.filter === "all" || e.status === EV.filter; });
+    if (!list.length) {
+      box.innerHTML = '<div class="filtered-empty">' + (EV.filter === "all" ? "아직 등록된 일정이 없습니다." : "이 상태의 일정이 없습니다.") + "</div>";
+      return;
+    }
+    box.innerHTML = list.map(evRow).join("");
+    box.querySelectorAll("[data-st]").forEach(function (b) {
+      b.addEventListener("click", function () { setEventStatus(b.dataset.id, b.dataset.st, b); });
+    });
+  }
+
+  function loadEvents(force) {
+    if (EV.loaded && !force) return;
+    $("evList").innerHTML = '<div class="empty">불러오는 중…</div>';
+    api("action=coffee_events").then(function (r) {
+      if (!r.ok) {
+        $("evList").innerHTML = '<div class="empty">' + esc(r.message || "일정을 불러오지 못했습니다.") + "</div>";
+        return;
+      }
+      EV.dbBound = r.dbBound !== false;
+      EV.events = r.events || [];
+      EV.counts = r.counts || { pending: 0, approved: 0, rejected: 0, total: 0 };
+      EV.loaded = true;
+      var notice = $("evNotice");
+      if (r.message || EV.dbBound === false) {
+        notice.hidden = false;
+        notice.className = "note";
+        notice.innerHTML = "<b>D1 연결이 필요합니다.</b><br>" + esc(r.message || "");
+      } else {
+        notice.hidden = true;
+      }
+      renderEvents();
+    }).catch(function (err) {
+      $("evList").innerHTML = '<div class="empty">' + esc(err.message) + "</div>";
+    });
+  }
+
+  function setEventStatus(id, status, btn) {
+    if (!id || !status) return;
+    var prev = btn ? btn.textContent : "";
+    if (btn) { btn.disabled = true; btn.textContent = "저장 중…"; }
+    api("", { method: "POST", body: { action: "coffee_event_status", id: id, status: status } }).then(function (r) {
+      if (!r.ok) {
+        toast(r.message || "상태를 바꾸지 못했습니다.", true);
+        if (btn) { btn.disabled = false; btn.textContent = prev; }
+        return;
+      }
+      toast(status === "approved" ? "승인했습니다. 달력에 올라갑니다."
+        : status === "rejected" ? "반려했습니다. 달력에는 보이지 않습니다."
+        : "검수 대기로 되돌렸습니다.");
+      if (r.counts) EV.counts = r.counts;
+      loadEvents(true);
+    }).catch(function (err) {
+      toast(err.message, true);
+      if (btn) { btn.disabled = false; btn.textContent = prev; }
+    });
+  }
+
+  document.querySelectorAll("#evFilters [data-f]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      EV.filter = b.dataset.f;
+      renderEvents();
+    });
+  });
+
+  $("evCreate").addEventListener("click", function () {
+    var msg = $("evMsg");
+    var fields = {
+      category: $("evCat").value,
+      title: $("evTitle").value.trim(),
+      hostName: $("evHost").value.trim(),
+      roasterId: $("evRid").value.trim(),
+      district: $("evDistrict").value,
+      venue: $("evVenue").value.trim(),
+      startDate: $("evStart").value,
+      endDate: $("evEnd").value || $("evStart").value,
+      time: $("evTime").value.trim(),
+      fee: $("evFee").value.trim(),
+      tags: $("evTags").value.split(/[,，]/).map(function (t) { return t.trim(); }).filter(Boolean).slice(0, 4),
+      applyUrl: $("evUrl").value.trim()
+    };
+    if (!fields.title) { msg.textContent = "행사명을 적어 주세요."; return; }
+    if (!fields.hostName) { msg.textContent = "주최를 적어 주세요."; return; }
+    if (!fields.startDate) { msg.textContent = "시작일을 골라 주세요."; return; }
+    if (!fields.venue) { msg.textContent = "장소를 적어 주세요."; return; }
+    if (fields.endDate < fields.startDate) { msg.textContent = "종료일이 시작일보다 빠릅니다."; return; }
+    var btn = this;
+    btn.disabled = true;
+    msg.textContent = "등록 중…";
+    api("", { method: "POST", body: { action: "coffee_event_create", event: fields } }).then(function (r) {
+      if (!r.ok) {
+        msg.textContent = r.message || "등록하지 못했습니다.";
+        if (r.errors && r.errors.length) msg.textContent = r.errors[0].message;
+        return;
+      }
+      msg.textContent = "등록했습니다. 달력에 바로 반영됩니다.";
+      toast("일정을 등록했습니다.");
+      ["evTitle", "evHost", "evRid", "evVenue", "evStart", "evEnd", "evTime", "evFee", "evTags", "evUrl"].forEach(function (id) { $(id).value = ""; });
+      EV.loaded = false;
+      loadEvents(true);
+    }).catch(function (err) {
+      msg.textContent = err.message;
+    }).then(function () { btn.disabled = false; });
   });
 
   /* ── 농장·산지 ── */

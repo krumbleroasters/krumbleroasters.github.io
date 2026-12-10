@@ -60,8 +60,8 @@
   /* ---------------- 1) 이름 (KO/EN/JA) ---------------- */
   var LABEL = {
     ko: {
-      tabs: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "대회 일정", biz: "카페·로스터" },
-      desk: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "주요대회일정", biz: "카페·로스터" },
+      tabs: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "커피행사달력", biz: "카페·로스터" },
+      desk: { explore: "커피 찾기", log: "내 커피로그", magazine: "매거진", events: "커피행사달력", biz: "카페·로스터" },
       subs: { map: "지도 보기", list: "농장 목록", hot: "핫이슈", guide: "입문 가이드", column: "칼럼", research: "연구·논문", qr: "카페 QR 만들기", importers: "국내 생두 수입사" },
       search: "제목·내용에서 검색",
       emptyTitle: "검색 결과가 없습니다",

@@ -8,7 +8,7 @@
 - [지도](https://oncoffeelog.com/): 산지·농장 지도. 생두 3,000여 종, 산지·농장 730여 곳.
 - [산지·품종·가공 가이드](https://oncoffeelog.com/guide.html): 산지, 품종, 가공방식 설명.
 - [농장 아카이브](https://oncoffeelog.com/farms.html): 농장별 연혁·수상·좌표 근거.
-- [커피대회 일정](https://oncoffeelog.com/competitions.html): 국내 커피대회 일정과 접수 기간.
+- [커피행사달력](https://oncoffeelog.com/competitions.html): 국내외 커피 대회·박람회와 퍼블릭 커핑 일정을 달력으로. 방문자가 포스터를 올려 커핑 일정을 제보하고, 관리자 승인 뒤 공개된다.
 - [커피 칼럼](https://oncoffeelog.com/columns/): 가공·로스팅·산미·물·추출·라벨·유통을 다루는 편집 칼럼 7편.
 - [커피 학술자료](https://oncoffeelog.com/research.html): 논문 190편 정리. 2022~2026 최신 논문 최신순 배치, 로스팅 4단계 분류, 한국어 요약.
 - [핫이슈](https://oncoffeelog.com/hotissues.html): 논문과 커피 과학 회의에서 나온 커피 이야기 3건. 커피 물맛은 경도(칼슘·마그네슘)가 아니라 알칼리도(중탄산염)가 정한다는 코펜하겐대 연구(중탄산염 300mg/L에서 산미 12.0→2.9), 1차 크랙 직전 예열·냉각·재로스팅으로 커핑 87.71점을 낸 케냐 뉴크롭 더블 로스팅 논문, 생두 예열로 로스팅 에너지를 최대 20% 아끼는 법과 산지 화학 지문·AI 로스팅을 다룬 제1회 Science-Driven Coffee Cup. 카드뉴스·표·원문 출처와 함께 정리. 지난 호 아카이브 포함.
