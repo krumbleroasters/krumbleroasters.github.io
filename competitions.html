@@ -320,10 +320,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   })();
   var SEED = "coffee-schedule-seed.json";
 
-  var DISTRICTS = [
-    "서울 성수·동북", "서울 마포·서대문", "서울 종로·용산",
-    "서울 강남·서초", "서울 서남·금천", "경기·지방", "온라인"
-  ];
+  /* 권역 구분 — 2026-12 개편: 서울 구 단위 묶음을 없애고 시·도 권역으로 통일했습니다 */
+  var DISTRICTS = ["서울", "경기", "강원", "충청", "전라", "경상", "제주", "온라인"];
   var WEEK = ["일", "월", "화", "수", "목", "금", "토"];
   var CAT = {
     cupping: { label: "퍼블릭 커핑", color: "#1B5E3A", cls: "cup" },
@@ -569,10 +567,11 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     var show = state.type !== "competition";
     row.hidden = !show;
     if (!show) return;
-    /* 실제 데이터에 있는 지역을 우선 보여 주고, 나머지 기본 지역을 뒤에 붙입니다 */
+    /* 권역 8개는 항상 같은 순서로 보여 주고,
+       데이터에만 남아 있는 다른 값(옛 지역명·해외 등)은 뒤에 덧붙입니다 */
     var have = {};
     EVENTS.forEach(function (e) { if (e.district) have[e.district] = true; });
-    var list = DISTRICTS.filter(function (d) { return have[d]; });
+    var list = DISTRICTS.slice();
     Object.keys(have).forEach(function (d) { if (list.indexOf(d) < 0) list.push(d); });
     var html = '<button type="button" class="fchip sub" data-region="all" aria-pressed="' + (state.region === "all") + '">전체 지역</button>';
     list.forEach(function (r) {
@@ -994,14 +993,17 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     return out;
   }
 
+  /* 포스터 OCR 글자에서 권역을 고르는 힌트 — 위에서부터 먼저 맞는 것을 씁니다.
+     '온라인 접수 · 심사는 서울' 같은 출품전은 온라인이 먼저 걸리도록 맨 위에 둡니다. */
   var REGION_HINTS = [
-    ["온라인", /온라인|online|줌|zoom|비대면/i],
-    ["서울 성수·동북", /성수|성동|성북|동대문|중랑|광진|노원|도봉|강북|화랑로|이문|회기|청량리|왕십리|건대/],
-    ["서울 마포·서대문", /마포|서대문|은평|홍대|연남|합정|상수|망원|상암|공덕/],
-    ["서울 종로·용산", /종로|용산|을지로|이태원|한남|명동|광화문|시청|중구/],
-    ["서울 강남·서초", /강남|서초|코엑스|COEX|양재|선릉|역삼|삼성동|신사|압구정|청담/i],
-    ["서울 서남·금천", /금천|구로|영등포|가산|여의도|마곡|독산/],
-    ["경기·지방", /부산|대구|인천|광주|대전|울산|경기|수원|성남|판교|고양|킨텍스|KINTEX|부천|안양|제주|강릉|파주|시흥|청주|전주|창원|춘천|원주|포항/i]
+    ["온라인", /온라인|online|줌|zoom|비대면|유튜브\s*라이브|인스타\s*라이브|인스타그램\s*라이브/i],
+    ["서울", /서울|성수|성동|성북|동대문|중랑|광진|노원|도봉|강북|마포|서대문|은평|홍대|연남|합정|상수|망원|종로|용산|을지로|이태원|한남|명동|광화문|강남|서초|코엑스|COEX|양재|선릉|역삼|삼성동|신사|압구정|청담|송파|잠실|강동|영등포|여의도|구로|금천|가산|마곡|강서|관악|동작|화랑로|이문|회기|상암|노량진|건대|왕십리/i],
+    ["경기", /경기|인천|수원|성남|판교|분당|고양|일산|킨텍스|KINTEX|부천|안양|평촌|파주|시흥|용인|김포|하남|남양주|의정부|화성|동탄|평택|안산|광명|구리/i],
+    ["강원", /강원|춘천|원주|강릉|속초|동해|삼척|양양|고성|홍천/i],
+    ["충청", /충청|충북|충남|대전|세종|청주|천안|아산|충주|제천|서산|당진|공주|보령/i],
+    ["전라", /전라|전북|전남|광주|전주|목포|여수|순천|익산|군산|나주|광양|담양/i],
+    ["경상", /경상|경북|경남|부산|대구|울산|창원|포항|김해|경주|진주|구미|안동|거제|통영|양산|해운대|서면|전포|광안리|동성로|수성구/i],
+    ["제주", /제주|서귀포|애월|조천|한림/i]
   ];
 
   var TAG_WORDS = [
