@@ -70,10 +70,12 @@ UPDATE coffee_events SET district = CASE id
   WHEN 'EVT-2026-1218-dgn2lc' THEN '경상'
   WHEN 'EVT-2026-1218-i1k5il' THEN '서울'
   WHEN 'EVT-2026-1218-krca_final' THEN '경상'
+  WHEN 'EVT-2026-1219-cup1' THEN '서울'
   WHEN 'EVT-2026-1219-tekqdk' THEN '경상'
   WHEN 'EVT-2026-1221-1tnylw' THEN '서울'
   WHEN 'EVT-2026-1221-9ebbw2' THEN '경상'
   WHEN 'EVT-2026-1222-nfa0w3' THEN '경상'
+  WHEN 'EVT-2026-1226-cup1' THEN '서울'
   WHEN 'EVT-2026-1228-uvikup' THEN '서울'
   WHEN 'EVT-2026-1230-zhvbhg' THEN '경기'
   WHEN 'EVT-2027-0101-krca_1' THEN '온라인'
@@ -102,8 +104,8 @@ WHERE id IN (
   'EVT-2026-1216-3j9vrg', 'EVT-2026-1216-a2dolq', 'EVT-2026-1216-gq1esq',
   'EVT-2026-1216-yrkyqy', 'EVT-2026-1217-9j3w3m', 'EVT-2026-1217-gefy3r',
   'EVT-2026-1217-y6mais', 'EVT-2026-1218-dgn2lc', 'EVT-2026-1218-i1k5il',
-  'EVT-2026-1218-krca_final', 'EVT-2026-1219-tekqdk', 'EVT-2026-1221-1tnylw',
-  'EVT-2026-1221-9ebbw2', 'EVT-2026-1222-nfa0w3', 'EVT-2026-1228-uvikup',
-  'EVT-2026-1230-zhvbhg', 'EVT-2027-0101-krca_1', 'EVT-2027-0114-wrl_l3',
-  'EVT-2027-0217-wrl_final'
+  'EVT-2026-1218-krca_final', 'EVT-2026-1219-cup1', 'EVT-2026-1219-tekqdk',
+  'EVT-2026-1221-1tnylw', 'EVT-2026-1221-9ebbw2', 'EVT-2026-1222-nfa0w3',
+  'EVT-2026-1226-cup1', 'EVT-2026-1228-uvikup', 'EVT-2026-1230-zhvbhg',
+  'EVT-2027-0101-krca_1', 'EVT-2027-0114-wrl_l3', 'EVT-2027-0217-wrl_final'
 );
