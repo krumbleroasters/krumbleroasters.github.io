@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>온커피로그 ONCOFFEELOG</title>
     <link>https://oncoffeelog.com/</link>
@@ -7,6 +7,7 @@
     <language>ko</language>
     <lastBuildDate>Sat, 12 Dec 2026 21:30:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
+    <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>핫이슈 2026-12-12 — OXO 래피드 브루어 85°C SOUP, 아카이아 Onyx, 그라인더 먼저</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
