@@ -799,8 +799,10 @@
 
   function evRow(e) {
     var st = EV_STATUS[e.status] || EV_STATUS.pending;
-    var poster = e.posterImageUrl
-      ? '<img class="poster" src="' + esc(e.posterImageUrl) + '" alt="" loading="lazy" />'
+    var rawPoster = String(e.posterImageUrl || "").trim();
+    var safePoster = (/^https?:\/\//i.test(rawPoster) || /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/i.test(rawPoster)) ? rawPoster : "";
+    var poster = safePoster
+      ? '<img class="poster" src="' + esc(safePoster) + '" alt="" loading="lazy" />'
       : "";
     var acts = [];
     if (e.status !== "approved") acts.push('<button type="button" class="btn small" data-st="approved" data-id="' + esc(e.id) + '">승인</button>');

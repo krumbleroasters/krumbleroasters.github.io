@@ -368,7 +368,8 @@ export async function checkRateLimit(env, ipHash) {
         ).bind(ipHash).run();
         count = Number(row.count) + 1;
       }
-      MEM_RATE.set(ipHash, { windowStart: now, count });
+      const winStart = (!row || now - Number(row.window_start) >= RATE_WINDOW_MS) ? now : Number(row.window_start);
+      MEM_RATE.set(ipHash, { windowStart: winStart, count });
       if (MEM_RATE.size > 1000) MEM_RATE.clear();
       return { limited: false, remaining: Math.max(0, RATE_MAX - count) };
     } catch (e) {
