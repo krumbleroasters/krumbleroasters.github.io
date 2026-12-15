@@ -7,18 +7,18 @@
 "beans": 3192,
 "listings": 4293,
 "countries": 39,
-"places": 742,
-"regions": 236,
-"farms": 472,
+"places": 746,
+"regions": 237,
+"farms": 475,
 "jpBeans": 292,
 "auctions": 723,
 "auctionPlaces": 384
 },
 "precision": {
 "farm": 77,
-"region": 1126,
+"region": 1127,
 "village": 531,
-"country": 1458
+"country": 1457
 },
 "harvestSchedule": {
 "patch": "harvest-schedule-patch.json",
@@ -28,14 +28,14 @@
 },
 "coordSource": "Photon/OpenStreetMap (ODbL), 일부 주요 산지는 관리 중심지 좌표로 보정",
 "profileFill": {
-"elevation": 446,
-"harvest": 423,
-"terroir": 425,
-"varieties": 738,
-"processes": 737,
-"flavorProfile": 422,
-"trend": 416,
-"story": 742
+"elevation": 450,
+"harvest": 427,
+"terroir": 429,
+"varieties": 742,
+"processes": 741,
+"flavorProfile": 426,
+"trend": 420,
+"story": 746
 },
 "profileFallback": 58,
 "process": {
@@ -602,7 +602,7 @@
 "precision": "country",
 "evidence": "Ethiopia, Ethiopia",
 "id": "C|에티오피아",
-"beanCount": 82,
+"beanCount": 81,
 "story": "에티오피아는 아라비카가 처음 자란 나라입니다. 남서부 짐마·게라·리무의 원생 숲과 남부 시다마·게데오의 고지에서 소농들이 작은 행정구역 단위로 체리를 모아 가공하며, 지역마다 다른 토착 품종이 남아 있습니다.",
 "varieties": "에티오피아 재래종(Heirloom) · JARC 선발종(74110·74112 등)",
 "processes": "워시드 · 내추럴 (최근 무산소 발효 확대)",
@@ -659,7 +659,7 @@
 "evidence": "산지 중심(관리자 보정)",
 "source": "",
 "id": "R|에티오피아|시다모",
-"beanCount": 75,
+"beanCount": 73,
 "story": "시다마 고지의 화산성 토양과 원생림 그늘에서 해발 1,550~2,200m 재래종을 기릅니다. 예가체프보다 산미가 부드럽고 바디가 조금 더 차 있어 스페셜티를 처음 접하는 사람에게 권하기 좋고, 옛 행정명 대신 '시다마'로 적는 랏이 늘었습니다.",
 "varieties": "에티오피아 재래종(Heirloom)",
 "processes": "워시드 · 내추럴",
@@ -4134,59 +4134,6 @@
 }
 },
 {
-"kind": "region",
-"country": "에티오피아",
-"name": "우라가",
-"nameEn": "Uraga",
-"lat": 6.0584553,
-"lon": 38.5113947,
-"precision": "region",
-"evidence": "Uraga, Oromia Region, Ethiopia",
-"id": "R|에티오피아|우라가",
-"beanCount": 15,
-"story": "구지 고지의 화산성 토양과 원생림이 남은 경사지, 해발 1,850~2,200m에서 소농이 재래종을 기릅니다. 워싱스테이션마다 체리를 나눠 가공해 구지 안에서도 선별이 유난히 꼼꼼한 마이크로 랏이 나옵니다.",
-"varieties": "에티오피아 재래종(Heirloom)",
-"processes": "내추럴 · 워시드",
-"elevation": "1,850~2,200m",
-"trend": "구지 안에서도 정밀하게 선별한 마이크로랏으로 이름을 올립니다.",
-"producerHighlight": [],
-"terroir": "구지 고지 · 원생림 · 화산성 토양",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-1,
-2,
-11,
-12
-],
-"secondary": [],
-"koreaNewCrop": [
-2,
-3,
-4,
-5
-],
-"inherited": false
-},
-"harvest": "11월~2월 (주 수확기)",
-"flavorProfile": "베리 · 핵과일 · 꽃향",
-"photo": {
-"f": "photos/et-cherry-sorting.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
-"a": "Niels Van Iperen",
-"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg",
-"c": {
-"ko": "건조대 위에서 커피 체리를 고르는 모습",
-"en": "Sorting coffee cherries on raised beds",
-"ja": "乾燥棚でコーヒーチェリーを選別する様子"
-},
-"m": "exact_origin",
-"s": "commons",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0"
-}
-},
-{
 "id": "F|에티오피아|케라모",
 "kind": "farm",
 "country": "에티오피아",
@@ -4694,6 +4641,59 @@
 "ko": "생두 선별 라인",
 "en": "A green bean sorting line",
 "ja": "生豆の選別ライン"
+},
+"m": "exact_origin",
+"s": "commons",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+},
+{
+"kind": "region",
+"country": "에티오피아",
+"name": "우라가",
+"nameEn": "Uraga",
+"lat": 6.0584553,
+"lon": 38.5113947,
+"precision": "region",
+"evidence": "Uraga, Oromia Region, Ethiopia",
+"id": "R|에티오피아|우라가",
+"beanCount": 14,
+"story": "구지 고지의 화산성 토양과 원생림이 남은 경사지, 해발 1,850~2,200m에서 소농이 재래종을 기릅니다. 워싱스테이션마다 체리를 나눠 가공해 구지 안에서도 선별이 유난히 꼼꼼한 마이크로 랏이 나옵니다.",
+"varieties": "에티오피아 재래종(Heirloom)",
+"processes": "내추럴 · 워시드",
+"elevation": "1,850~2,200m",
+"trend": "구지 안에서도 정밀하게 선별한 마이크로랏으로 이름을 올립니다.",
+"producerHighlight": [],
+"terroir": "구지 고지 · 원생림 · 화산성 토양",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+1,
+2,
+11,
+12
+],
+"secondary": [],
+"koreaNewCrop": [
+2,
+3,
+4,
+5
+],
+"inherited": false
+},
+"harvest": "11월~2월 (주 수확기)",
+"flavorProfile": "베리 · 핵과일 · 꽃향",
+"photo": {
+"f": "photos/et-cherry-sorting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
+"a": "Niels Van Iperen",
+"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg",
+"c": {
+"ko": "건조대 위에서 커피 체리를 고르는 모습",
+"en": "Sorting coffee cherries on raised beds",
+"ja": "乾燥棚でコーヒーチェリーを選別する様子"
 },
 "m": "exact_origin",
 "s": "commons",
@@ -5826,9 +5826,12 @@
 "source": "https://www.muraagocoffee.com/",
 "alias": [
 "murago",
-"ムラゴ"
+"ムラゴ",
+"alo murago",
+"murago village",
+"무라고 마을"
 ],
-"producer": "무라고 커피(제네베 게날레) · 다예 벤사(코르마 콘토마) · 베켈레 카차라 가문 등 여러 스테이션",
+"producer": "무라고 커피(제네베 게날레) · 다예 벤사(코르마 콘토마) · 베켈레 카차라 가문 · 알로 커피(두메 스테이션)",
 "founded": "2019~2021년 무렵 스테이션들이 잇달아 문을 열었습니다.",
 "refs": [
 {
@@ -5841,7 +5844,7 @@
 }
 ],
 "elevation": "2,100~2,350m (자료에 따라 2,625m까지 표기)",
-"story": "시다마 벤사, 봄베 산맥 남쪽의 무라고 마을에 있습니다. 최근 몇 해 사이 이 마을에 스테이션이 잇달아 들어섰습니다. 다예 벤사의 코르마 콘토마는 2,100~2,300m에서 74158 중심의 내추럴·워시드를 내고, 무라고 커피는 68헥타르 농장과 3,000여 소농을 묶어 2,100~2,625m 커피를 내보냅니다. 베켈레 카차라 가문은 2,350m 위성 사이트에서 아들 벨라이가 가공을 맡아 무산소·워시드 실험을 이어 갑니다.",
+"story": "시다마 벤사, 봄베 산맥 남쪽의 무라고 마을에 있습니다. 최근 몇 해 사이 이 마을에 스테이션이 잇달아 들어섰습니다. 다예 벤사의 코르마 콘토마는 2,100~2,300m에서 74158 중심의 내추럴·워시드를 내고, 무라고 커피는 68헥타르 농장과 3,000여 소농을 묶어 2,100~2,625m 커피를 내보냅니다. 베켈레 카차라 가문은 2,350m 위성 사이트에서 아들 벨라이가 가공을 맡아 무산소·워시드 실험을 이어 갑니다. 2025~2026년에는 알로 커피(타미루 타데세)가 마을 위 2,400~2,500m에 두메(Dume) 스테이션을 열어 74158을 어두운 방에서 천천히 말립니다.",
 "varieties": "74158 중심 · 재래종",
 "processes": "내추럴 · 워시드 · 허니 · 무산소",
 "flavorProfile": "라즈베리 · 자스민 · 살구",
@@ -10829,6 +10832,81 @@
 }
 },
 {
+"id": "F|에티오피아|투레 와지 (수쿠 커피)",
+"kind": "farm",
+"country": "에티오피아",
+"name": "투레 와지 (수쿠 커피)",
+"nameEn": "Ture Waji (Sookoo Coffee)",
+"nameJa": "トゥレ・ワジ（スクーコーヒー）",
+"lat": 6.0584553,
+"lon": 38.5113947,
+"precision": "region",
+"evidence": "구지 존 우라가 워레다 테라가 케벨레 · 좌표는 우라가 워레다 중심(OSM)",
+"source": "https://sookoocoffee.com/",
+"alias": [
+"라이요",
+"라이요 랏",
+"laayyoo",
+"layyoo",
+"laayoo",
+"투레 와지",
+"투레와지",
+"ture waji",
+"수쿠 커피",
+"sookoo coffee",
+"sookoo",
+"하로 와추",
+"haro wachu",
+"harowachu"
+],
+"producer": "투레 와지 (Ture Waji) · 수쿠 커피(Sookoo Coffee)",
+"elevation": "2,100~2,350m",
+"story": "구지에서 나고 자란 투레 와지가 2018년 세운 수쿠 커피(Sookoo Coffee)의 내추럴 랏입니다. 원예를 전공한 그는 모르모라 에스테이트와 구지 하이랜드에서 일한 뒤 자기 회사를 세웠고, '구지의 왕'으로 불립니다. 우라가와 샤키소에 건조장을 두고, 그중 라이요 랏은 우라가 워레다 테라가 케벨레의 소농 35가구 남짓이 체리를 보내 하로 와추(Haro Wachu) 건조장에서 말립니다. 커피밭은 2,100~2,350m에 있고 재배 품종은 74110과 74112입니다. 농가들은 체리를 밤에 건조장으로 옮겨 발효를 줄이고, 선별한 체리를 아프리카 베드에 4cm 이하로 얇게 펴 하루 여섯 번 뒤집으며 21~28일 동안 말립니다. 수쿠 커피는 수확기에 여성 채용을 먼저 하는 원칙을 두고, 농가에 수확 전 자금을 빌려 주며, 마을에 학교와 길을 지었습니다. 라이요는 이 일대 커피밭에 그늘을 만드는 토종 나무 이름입니다.",
+"varieties": "74110 · 74112",
+"processes": "내추럴",
+"flavorProfile": "블루베리 · 파파야 · 꽃향",
+"harvest": "11월~2월 (주 수확기)",
+"refs": [
+{
+"t": "스테이션·가공",
+"u": "https://www.thecoffeequest.com/laayyoo-natural/"
+},
+{
+"t": "농장 소개",
+"u": "https://www.hyperioncoffee.com/mega-blog/ella-women-owned-farms-pjb8k-z3jyj-ggnla-s3fre"
+},
+{
+"t": "생산자 기록",
+"u": "https://bag.coffee/producers/ture-waji"
+},
+{
+"t": "농장 공식",
+"u": "https://sookoocoffee.com/"
+}
+],
+"beanCount": 4,
+"founded": "2018년 투레 와지가 세웠고, 우라가·샤키소 등에 건조장을 두고 있습니다.",
+"trend": "구지 내추럴을 깨끗하게 마무리하는 얇은 건조 방식으로 알려지면서 해마다 스테이션이 늘고 있습니다.",
+"terroir": "구지 우라가 고지 · 테라가 케벨레 커피밭 · 그늘을 만드는 토종 나무",
+"tagline": "테라가의 라이요 랏, '구지의 왕' 투레 와지의 수쿠 커피",
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/et-cherry-drying.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Coffee_berry_sorting_process%2C_near_Hawassa.jpg/960px-Coffee_berry_sorting_process%2C_near_Hawassa.jpg",
+"c": {
+"ko": "에티오피아에서 햇볕에 체리를 말리는 모습 (지역 참고 사진, 이 농장 사진 아님)",
+"en": "Coffee cherries drying in the sun in Ethiopia (regional reference, not this farm)",
+"ja": "エチオピアで天日干しするコーヒーチェリー（地域参考写真、この農園の写真ではありません）"
+},
+"a": "Niels Van Iperen",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Coffee_berry_sorting_process,_near_Hawassa.jpg"
+}
+},
+{
 "kind": "region",
 "country": "에티오피아",
 "name": "하라르",
@@ -13815,57 +13893,6 @@
 ],
 "inherited": false
 },
-"photo": {
-"f": "photos/et-hand-sorting.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Girls_cleaning_coffee.JPG/960px-Girls_cleaning_coffee.JPG",
-"a": "Natnael Tadele",
-"p": "https://commons.wikimedia.org/wiki/File:Girls_cleaning_coffee.JPG",
-"c": {
-"ko": "손으로 생두를 고르는 모습",
-"en": "Hand sorting green coffee",
-"ja": "手作業で生豆を選別する様子"
-},
-"m": "exact_origin",
-"s": "commons",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0"
-}
-},
-{
-"kind": "region",
-"country": "에티오피아",
-"name": "하로",
-"nameEn": "Haro",
-"lat": 7.95,
-"lon": 37.1,
-"precision": "region",
-"evidence": "산지 중심(관리자 보정)",
-"id": "R|에티오피아|하로",
-"beanCount": 3,
-"story": "짐마 고지의 원생림 아래 해발 1,600~1,900m에서 소농이 재래종을 기르고 마을에서 가공합니다. 소규모 랏이 꾸준히 유통됩니다.",
-"varieties": "에티오피아 재래종(Heirloom)",
-"processes": "내추럴 · 워시드",
-"elevation": "약 1,600~1,900m",
-"trend": "짐마 인근의 소농 랏이 시장에 나와 있습니다.",
-"producerHighlight": [],
-"terroir": "짐마 고지 · 원생림",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-10,
-11,
-12
-],
-"secondary": [],
-"koreaNewCrop": [
-1,
-2,
-3
-],
-"inherited": false
-},
-"harvest": "10월~12월 (주 수확기)",
-"flavorProfile": "과일 · 초콜릿 · 부드러운 단맛",
 "photo": {
 "f": "photos/et-hand-sorting.jpg",
 "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Girls_cleaning_coffee.JPG/960px-Girls_cleaning_coffee.JPG",
@@ -17500,6 +17527,72 @@
 "s": "commons",
 "l": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+},
+{
+"id": "F|에티오피아|알로 파피초",
+"kind": "farm",
+"country": "에티오피아",
+"name": "알로 파피초",
+"nameEn": "Alo Faficho",
+"nameJa": "アロ・ファフィチョ",
+"lat": 6.5137771,
+"lon": 38.8316517,
+"precision": "region",
+"evidence": "시다마 벤사 파피초 마을 · 좌표는 벤사 워레다 중심(OSM)",
+"source": "https://alo-coffee.com/our-coffee/",
+"alias": [
+"알로파피초",
+"alo faficho",
+"faficho",
+"faficho village",
+"파피초"
+],
+"producer": "타미루 타데세 테세마 · 알로 커피(Alo Coffee)",
+"elevation": "2,300~2,400m",
+"story": "시다마 벤사, 파피초 마을의 2,300~2,400m 고지에서 난 체리로 만드는 알로 커피의 랏입니다. 알로 커피는 2020년 타미루 타데세 테세마와 아내 메시가 세운 회사로, 벤사·보나·부라와 웨스트 아르시 넨세보에 스테이션을 두고 있습니다. 파피초 마을 체리는 알로 메인 스테이션(사포)이나 칠라카 스테이션으로 옮겨 가공합니다. 주 품종은 74158이고, 내추럴은 베드에서 20일 안팎 말린 뒤 40일 넘게 쉬었다가 밀링하며, 제로 발효 워시드는 발효 없이 바로 세척해 그늘에서 7~12일 말립니다. 알로는 2021년 에티오피아 컵 오브 엑설런스에서 1위와 5위에 올랐습니다.",
+"varieties": "74158",
+"processes": "내추럴 · 제로 발효 워시드",
+"flavorProfile": "베리 · 넥타린 · 꽃향",
+"harvest": "12월~2월",
+"refs": [
+{
+"t": "농장·가공",
+"u": "https://noumenon.coffee/products/ethiopia-alo-faficho-zero-fermentation-washed"
+},
+{
+"t": "스테이션",
+"u": "https://kierto.coffee/products/alo-safo-station-zero-fermentation-74158-washed"
+},
+{
+"t": "회사 공식",
+"u": "https://alo-coffee.com/our-coffee/"
+},
+{
+"t": "대회 결과",
+"u": "https://allianceforcoffeeexcellence.org/ethiopia-2021/"
+}
+],
+"beanCount": 2,
+"founded": "2020년 타미루 타데세 테세마와 아내 메시가 알로 커피를 세웠습니다.",
+"trend": "알로의 제로 발효 워시드가 이름을 얻으면서 파피초 마을 체리도 내추럴과 워시드 양쪽으로 나옵니다.",
+"terroir": "벤사 파피초 마을 고지 · 2,300~2,400m의 밭",
+"tagline": "벤사 파피초 마을 2,300m 고지, 알로 74158의 산지",
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/et-cherry-sorting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
+"c": {
+"ko": "건조대 위에서 커피 체리를 고르는 모습 (지역 참고 사진, 이 농장 사진 아님)",
+"en": "Sorting coffee cherries on raised beds (regional reference, not this farm)",
+"ja": "乾燥棚でコーヒーチェリーを選別する様子（地域参考写真、この農園の写真ではありません）"
+},
+"a": "Niels Van Iperen",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg"
 }
 },
 {
@@ -23830,6 +23923,57 @@
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
 "o": "50% 62%"
+}
+},
+{
+"kind": "region",
+"country": "에티오피아",
+"name": "하로",
+"nameEn": "Haro",
+"lat": 7.95,
+"lon": 37.1,
+"precision": "region",
+"evidence": "산지 중심(관리자 보정)",
+"id": "R|에티오피아|하로",
+"beanCount": 1,
+"story": "짐마 고지의 원생림 아래 해발 1,600~1,900m에서 소농이 재래종을 기르고 마을에서 가공합니다. 소규모 랏이 꾸준히 유통됩니다.",
+"varieties": "에티오피아 재래종(Heirloom)",
+"processes": "내추럴 · 워시드",
+"elevation": "약 1,600~1,900m",
+"trend": "짐마 인근의 소농 랏이 시장에 나와 있습니다.",
+"producerHighlight": [],
+"terroir": "짐마 고지 · 원생림",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+10,
+11,
+12
+],
+"secondary": [],
+"koreaNewCrop": [
+1,
+2,
+3
+],
+"inherited": false
+},
+"harvest": "10월~12월 (주 수확기)",
+"flavorProfile": "과일 · 초콜릿 · 부드러운 단맛",
+"photo": {
+"f": "photos/et-hand-sorting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Girls_cleaning_coffee.JPG/960px-Girls_cleaning_coffee.JPG",
+"a": "Natnael Tadele",
+"p": "https://commons.wikimedia.org/wiki/File:Girls_cleaning_coffee.JPG",
+"c": {
+"ko": "손으로 생두를 고르는 모습",
+"en": "Hand sorting green coffee",
+"ja": "手作業で生豆を選別する様子"
+},
+"m": "exact_origin",
+"s": "commons",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 },
 {
@@ -42497,6 +42641,74 @@
 }
 },
 {
+"id": "F|에티오피아|알로 두메",
+"kind": "farm",
+"country": "에티오피아",
+"name": "알로 두메",
+"nameEn": "Alo Dume",
+"nameJa": "アロ・ドゥメ",
+"lat": 6.5137771,
+"lon": 38.8316517,
+"precision": "region",
+"evidence": "시다마 벤사 무라고 마을 · 좌표는 벤사 워레다 중심(OSM)",
+"source": "https://alo-coffee.com/our-coffee/",
+"alias": [
+"알로두메",
+"alo dume",
+"dume",
+"dume station",
+"두메 스테이션",
+"alo murago dume",
+"murago dume"
+],
+"producer": "타미루 타데세 테세마 · 알로 커피(Alo Coffee)",
+"elevation": "2,400~2,500m",
+"story": "시다마 벤사, 무라고 마을 2,400~2,500m 고지에 있는 알로 커피의 스테이션입니다. 알로 커피는 2020년 타미루 타데세 테세마와 아내 메시가 세웠고, 이듬해 에티오피아 컵 오브 엑설런스에서 1위(90.60점, 74165 무산소)와 5위(90.10점, 74158 내추럴)를 함께 냈습니다. 두메는 시다믹어로 '붉은'을 뜻하고, 이 일대의 붉은 흙과 잘 익은 붉은 체리에서 이름을 가져왔습니다. 공식 사이트에는 같은 마을 스테이션이 무라고 아딜로 1·2로 적혀 있고, 수출 랏 가운데 더 높은 곳에 새로 세운 스테이션을 두메로 부릅니다. 주 품종은 74158이며 내추럴과 제로 발효 워시드로 냅니다. 체리는 어두운 방에서 천천히 말리다가 며칠 쉬었다가 다시 말리는 방식으로 수분을 고르게 맞춥니다.",
+"varieties": "74158",
+"processes": "내추럴 · 제로 발효 워시드",
+"flavorProfile": "블루베리 · 리치 · 열대과일",
+"harvest": "12월~2월",
+"refs": [
+{
+"t": "스테이션 소개",
+"u": "https://botany-rd.com/products/alo-coffee-murago-natural-ethiopia"
+},
+{
+"t": "스테이션·고도",
+"u": "https://specialitycoffee.ca/products/hatch-alo-coffee-dume-station-natural"
+},
+{
+"t": "회사 공식",
+"u": "https://alo-coffee.com/our-coffee/"
+},
+{
+"t": "대회 결과",
+"u": "https://allianceforcoffeeexcellence.org/ethiopia-2021/"
+}
+],
+"beanCount": 0,
+"founded": "2020년 타미루 타데세 테세마와 아내 메시가 알로 커피를 세웠습니다.",
+"trend": "알로는 어두운 방 건조와 제로 발효 워시드로 이름이 났고, 두메는 그 방식을 벤사에서 가장 높은 마을 중 한 곳으로 옮긴 스테이션입니다.",
+"terroir": "벤사 무라고 마을 고지 · 붉은 흙(니티솔) · 밤에 크게 떨어지는 기온",
+"tagline": "벤사 무라고 2,400m, 붉은 흙 '두메'에 선 알로의 새 스테이션",
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/et-cherry-sorting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
+"c": {
+"ko": "건조대 위에서 커피 체리를 고르는 모습 (지역 참고 사진, 이 농장 사진 아님)",
+"en": "Sorting coffee cherries on raised beds (regional reference, not this farm)",
+"ja": "乾燥棚でコーヒーチェリーを選別する様子（地域参考写真、この農園の写真ではありません）"
+},
+"a": "Niels Van Iperen",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg"
+}
+},
+{
 "id": "F|에티오피아|알리이 고베나 헤사",
 "kind": "farm",
 "country": "에티오피아",
@@ -45660,7 +45872,10 @@
 "evidence": "벤사 워레다 중심",
 "source": "https://allianceforcoffeeexcellence.org/ethiopia-2021/",
 "alias": [
-"Tamiru Tadesse Tesema"
+"Tamiru Tadesse Tesema",
+"alo coffee",
+"알로 커피",
+"tamiru tadesse tesema"
 ],
 "producer": "Tamiru Tadesse Tesema",
 "story": "에티오피아 시다마 벤사 지역에서 타미루 타데세 테세마가 운영하는 소농 농가입니다. 74165와 74158 품종을 재배하며 무산소 발효와 내추럴 방식으로 커피를 가공해 생산합니다. 2021년 에티오피아 컵 오브 엑설런스(CoE)에서 무산소 발효 가공 74165로 공동 1위(1A·1B, 90.60점)를 차지했고, 같은 해 내추럴 가공 74158로 5위(90.10점)에도 올랐습니다. 경매에서 국내외 여러 로스터리와 바이어에게 공동 낙찰되었습니다.",
@@ -50712,6 +50927,64 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:Siguatepeque08.JPG"
+}
+},
+{
+"id": "R|중국|멍롄",
+"kind": "region",
+"country": "중국",
+"name": "멍롄",
+"nameEn": "Menglian",
+"nameJa": "メンリェン",
+"lat": 22.3287763,
+"lon": 99.5917207,
+"precision": "region",
+"evidence": "푸얼시 멍롄 다이·라후·와 자치현 중심(OSM) · 미얀마 국경",
+"source": "http://yn.people.com.cn/n2/2026/0113/c372455-41470653.html",
+"alias": [
+"멍롄현",
+"menglian",
+"menglian county"
+],
+"beanCount": 0,
+"story": "중국 운남성 푸얼시 남쪽, 미얀마와 국경을 맞댄 멍롄 다이·라후·와 자치현입니다. 1988년부터 커피를 산업적으로 기르기 시작했고, 지금은 커피밭 12만 무(약 8,000헥타르)에 1만 6,000여 농가가 참여하는 중국 대표 스페셜티 산지가 됐습니다. 커피밭의 70%가 1,300~1,700m의 '황금 고도'에 걸쳐 있고, 게이샤·사침 등 우량 품종 재배면적은 4만 6,500무(약 3,100헥타르)로 늘었습니다. 2024/2025년 생산량은 1만 2,300t, 스페셜티 비율 71%로 운남에서 네 해 연속 1위였습니다. 2026년 '젬스 오브 윈난'에서는 현내 협동조합의 허니 게이샤가 89.81점으로 4위에 올랐습니다.",
+"varieties": "카티모르 중심 · 게이샤·사침 등 우량 품종",
+"processes": "워시드 중심 · 허니·내추럴",
+"elevation": "1,300~1,700m (게이샤 1,600~1,800m)",
+"trend": "게이샤 등 우량 품종이 3,000헥타르를 넘고, 2024/2025년 스페셜티 비율 71%로 운남 1위를 이어 가고 있습니다.",
+"refs": [
+{
+"t": "산지 통계",
+"u": "http://yn.people.com.cn/n2/2026/0113/c372455-41470653.html"
+},
+{
+"t": "품종·생산",
+"u": "http://www.yn.xinhuanet.com/20250826/5a2bc60e566343f68637c31f5af56c55/c.html"
+},
+{
+"t": "대회 결과",
+"u": "https://allianceforcoffeeexcellence.org/gems-of-yunnan-2026/"
+}
+],
+"terroir": "푸얼 남부 · 미얀마 국경의 아열대 계곡 · 아침 안개",
+"tagline": "푸얼 멍롄현, 게이샤가 자라는 중국 스페셜티의 첫 고지",
+"profileLevel": "place",
+"harvest": "11월~2월 (주 수확기)",
+"flavorProfile": "견과 · 캐러멜 중심, 게이샤 랏은 과일향",
+"photo": {
+"m": "country_fallback",
+"f": "photos/1-yunnan-20251225-coffea-arabica-trees-in-the-xishuangbanna-tropical-.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/20251225_Coffea_arabica_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/960px-20251225_Coffea_arabica_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+"c": {
+"ko": "운난의 커피나무 (지역 참고 사진, 멍롄 사진 아님)",
+"en": "Coffee trees in Yunnan (regional reference, not Menglian)",
+"ja": "雲南のコーヒーの木（地域参考写真、メンリェンの写真ではありません）"
+},
+"a": "Yumeto",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:20251225_Coffea_arabica_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg"
 }
 },
 {
@@ -99758,7 +100031,7 @@
 "Milk Chocolate",
 "Honey"
 ],
-"placeId": "R|에티오피아|우라가",
+"placeId": "F|에티오피아|투레 와지 (수쿠 커피)",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -100004,7 +100277,7 @@
 "붉은베리류",
 "핵과류"
 ],
-"placeId": "R|에티오피아|시다모",
+"placeId": "F|에티오피아|알로 파피초",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -100854,7 +101127,7 @@
 "백도",
 "제비꽃"
 ],
-"placeId": "R|에티오피아|시다모",
+"placeId": "F|에티오피아|알로 파피초",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -102987,7 +103260,7 @@
 "밀크초콜릿",
 "꿀"
 ],
-"placeId": "C|에티오피아",
+"placeId": "F|에티오피아|투레 와지 (수쿠 커피)",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -103007,7 +103280,7 @@
 "복숭아",
 "밀크초콜릿"
 ],
-"placeId": "R|에티오피아|하로",
+"placeId": "F|에티오피아|투레 와지 (수쿠 커피)",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -103164,7 +103437,7 @@
 "Peach",
 "Milk Chocolate"
 ],
-"placeId": "R|에티오피아|하로",
+"placeId": "F|에티오피아|투레 와지 (수쿠 커피)",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
