@@ -312,7 +312,7 @@ window.CI_PROCESS = {
 "ja": "湿らせた生豆を高圧容器に入れ、液体に近い状態のCO2を通します。CO2がカフェインを溶かし、分離後は回収して再利用します。"
 },
 "cup": {
-"ko": "카페인 외 성분을 덜 건드려 원두의 향과 바디가 가장 잘 남는다고 평가됩니다. 다만 설비가 커 소량 랏에서는 보기 드뭅니다.",
+"ko": "카페인 외 성분을 덜 건드려 원두의 향과 바디가 가장 잘 남는다고 평가됩니다. 다만 설비가 커 소량 로트에서는 보기 드뭅니다.",
 "en": "It disturbs less beyond caffeine, so aroma and body are said to survive best; large equipment keeps it rare in small lots.",
 "ja": "カフェイン以外の成分をあまり触らないため、香りとボディが最も残ると評価されます。設備が大きいため少量ロットではまれです。"
 },
@@ -539,7 +539,7 @@ window.CI_PROCESS = {
 "ja": "ヨーグルトやバターのようなやわらかな酸味、クリーミーなボディ、桃やあんずの甘さ。苦味が減って飲みやすいです。"
 },
 "roast": {
-"ko": "산이 부드러워 중배전까지 안정적입니다. 다만 과발효된 랏은 배전 후반에 시큼한 냄새가 올라옵니다.",
+"ko": "산이 부드러워 중배전까지 안정적입니다. 다만 과발효된 로트는 배전 후반에 시큼한 냄새가 올라옵니다.",
 "en": "Soft acidity holds to medium. Over-fermented lots, though, throw a sour note late in the roast.",
 "ja": "酸がやわらかく中煎りまで安定します。ただし過発酵ロットは焙煎後半に酸っぱい臭いが上がります。"
 },
@@ -879,7 +879,7 @@ window.CI_PROCESS = {
 "ja": "エチオピアのグジ・イルガチェフェ、パナマのエリダ（ラマストゥス）。ラマストゥスは120時間発酵と5週間乾燥で知られます。"
 },
 "caution": {
-"ko": "ASD는 단체 표준이 아니라 생산자·수입사가 쓰는 이름입니다. 발효 4~10일, 건조 3~5주처럼 랏마다 숫자가 달라, 이름보다 숫자를 함께 봐야 합니다.",
+"ko": "ASD는 단체 표준이 아니라 생산자·수입사가 쓰는 이름입니다. 발효 4~10일, 건조 3~5주처럼 로트마다 숫자가 달라, 이름보다 숫자를 함께 봐야 합니다.",
 "en": "ASD is a producer and importer term, not a standard. Fermentation of four to ten days and drying of three to five weeks vary by lot, so read the numbers with the name.",
 "ja": "ASDは団体の標準ではなく、生産者や輸入業者が使う名称です。発酵4〜10日、乾燥3〜5週間のようにロットごとに数字が違うため、名前より数字も一緒に見る必要があります。"
 }
@@ -1982,7 +1982,7 @@ window.CI_PROCESS = {
 "ja": "精製ではなく表面の仕上げなので、カップの変化は小さいです。見た目がきれいになり、雑味が少し減る程度です。"
 },
 "roast": {
-"ko": "일반 생두와 같은 프로파일로 볶습니다. 다만 재건조가 덜 된 랏은 수분이 높아 초반 열량을 조금 줄입니다.",
+"ko": "일반 생두와 같은 프로파일로 볶습니다. 다만 재건조가 덜 된 로트는 수분이 높아 초반 열량을 조금 줄입니다.",
 "en": "Roast it like any green bean. If re-drying was incomplete, moisture runs high, so ease the early heat.",
 "ja": "通常の生豆と同じプロファイルで焙煎します。再乾燥が不十分なロットは水分が高いので、序盤の熱量を少し下げます。"
 },
@@ -2988,62 +2988,61 @@ window.CI_PROCESS = {
 ]
 },
 "counts": {
-"beans": 3005,
+"beans": 3192,
 "groups": {
-"washed": 1319,
-"natural": 714,
-"decaf": 110,
-"anaerobic": 314,
-"infused": 77,
-"honey": 259,
-"semi": 42,
+"natural": 773,
+"washed": 1385,
+"decaf": 125,
+"anaerobic": 319,
+"infused": 85,
+"honey": 289,
+"semi": 45,
 "other": 26
 },
 "processes": {
-"washed": 1128,
-"natural": 703,
-"decaf-ea": 35,
+"natural": 762,
+"washed": 1179,
+"decaf-ea": 43,
 "wet-polished": 14,
-"anaerobic-natural": 172,
-"co-fermentation": 67,
+"yeast": 17,
+"anaerobic-natural": 174,
+"co-fermentation": 74,
 "decaf-swiss-water": 13,
-"full-washed": 117,
-"asd": 15,
-"honey": 155,
-"decaf-mountain-water": 47,
+"full-washed": 129,
+"decaf-mountain-water": 53,
 "decaf-co2": 6,
-"koji": 2,
+"honey": 170,
+"asd": 10,
 "kenya-double-washed": 1,
-"mosto": 10,
-"yeast": 14,
-"red-honey": 17,
-"pulped-natural": 58,
-"decaf": 9,
-"infused": 10,
-"anaerobic-honey": 12,
-"carbonic-maceration": 16,
-"black-honey": 14,
-"anaerobic-washed": 32,
-"extended-washed": 12,
-"anaerobic": 16,
-"yellow-honey": 5,
-"wet-hulled": 42,
-"semi-washed": 30,
+"anaerobic-honey": 15,
+"anaerobic-washed": 35,
+"red-honey": 23,
+"pulped-natural": 62,
+"decaf": 10,
+"infused": 11,
+"carbonic-maceration": 15,
+"black-honey": 18,
+"extended-washed": 13,
+"anaerobic": 18,
+"yellow-honey": 4,
+"mosto": 7,
+"wet-hulled": 45,
+"semi-washed": 31,
 "double-fermented-natural": 5,
 "experimental-other": 16,
 "raisin-honey": 1,
-"double-anaerobic": 15,
-"double-fermented-washed": 10,
+"double-anaerobic": 16,
+"double-fermented-washed": 13,
 "double-fermentation": 2,
 "lactic": 3,
 "double-fermented-honey": 3,
 "dark-room-natural": 6,
-"dark-room-washed": 7,
-"dark-room": 2,
-"thermal-shock": 2,
-"white-honey": 4,
-"light-honey": 2,
-"ef2": 1
+"dark-room-washed": 5,
+"koji": 1,
+"dark-room": 3,
+"white-honey": 6,
+"thermal-shock": 3,
+"light-honey": 2
 }
 }
 };
