@@ -7,8 +7,8 @@
 "beans": 3188,
 "listings": 4295,
 "countries": 39,
-"places": 747,
-"regions": 237,
+"places": 755,
+"regions": 245,
 "farms": 476,
 "jpBeans": 292,
 "auctions": 723,
@@ -16,9 +16,9 @@
 },
 "precision": {
 "farm": 76,
-"region": 1122,
-"village": 533,
-"country": 1457
+"region": 1132,
+"village": 559,
+"country": 1421
 },
 "harvestSchedule": {
 "patch": "harvest-schedule-patch.json",
@@ -28,14 +28,14 @@
 },
 "coordSource": "Photon/OpenStreetMap (ODbL), 일부 주요 산지는 관리 중심지 좌표로 보정",
 "profileFill": {
-"elevation": 451,
-"harvest": 428,
-"terroir": 430,
-"varieties": 743,
-"processes": 742,
-"flavorProfile": 427,
-"trend": 421,
-"story": 747
+"elevation": 459,
+"harvest": 436,
+"terroir": 438,
+"varieties": 751,
+"processes": 750,
+"flavorProfile": 435,
+"trend": 429,
+"story": 755
 },
 "profileFallback": 58,
 "process": {
@@ -66,7 +66,7 @@
 "precision": "country",
 "evidence": "Colombia, Colombia",
 "id": "C|콜롬비아",
-"beanCount": 262,
+"beanCount": 255,
 "story": "콜롬비아는 브라질 다음으로 아라비카를 많이 짓는 나라입니다. 안데스 산맥을 따라 수십만 가구의 소농이 커피를 기르고, 적도에 걸쳐 있어 대부분 지역이 1년에 두 번 수확합니다. 남부 우일라·카우카·나리뇨는 고도와 미기후가 달라 같은 나라 안에서도 컵이 크게 갈립니다.",
 "varieties": "카투라 · 카스티요 · 콜롬비아 · 버번 (최근 핑크 버번·시드라·게이샤)",
 "processes": "워시드 중심 · 허니·내추럴·무산소 발효 확대",
@@ -204,7 +204,7 @@
 "precision": "country",
 "evidence": "Guatemala, Guatemala",
 "id": "C|과테말라",
-"beanCount": 136,
+"beanCount": 134,
 "auctions": [
 {
 "id": "coe-guatemala-2024-los-andes-nw",
@@ -491,7 +491,7 @@
 "precision": "country",
 "evidence": "Kenya, Kenya",
 "id": "C|케냐",
-"beanCount": 106,
+"beanCount": 105,
 "story": "케냐 커피는 케냐산과 아베르다레 산맥 주변 중부 고지의 소농 협동조합과 대농장에서 납니다. 1,400~2,000m의 붉은 화산성 토양에서 SL28·SL34 같은 품종을 기르고, 소농이 체리를 공동 팩토리(습식 가공장)에 내면 더블 워시드로 가공해 강한 산미와 두터운 바디가 나옵니다. 1930년대 스콧 연구소가 선발한 품종이 지금도 케냐 컵의 뼈대입니다.",
 "varieties": "SL28 · SL34 · 루이루 11 · 바티안 · K7",
 "processes": "워시드 중심 (더블 워시드)",
@@ -593,62 +593,6 @@
 }
 },
 {
-"kind": "country",
-"country": "에티오피아",
-"name": "에티오피아",
-"nameEn": "Ethiopia",
-"lat": 10.2116702,
-"lon": 38.6521203,
-"precision": "country",
-"evidence": "Ethiopia, Ethiopia",
-"id": "C|에티오피아",
-"beanCount": 84,
-"story": "에티오피아는 아라비카가 처음 자란 나라입니다. 남서부 짐마·게라·리무의 원생 숲과 남부 시다마·게데오의 고지에서 소농들이 작은 행정구역 단위로 체리를 모아 가공하며, 지역마다 다른 토착 품종이 남아 있습니다.",
-"varieties": "에티오피아 재래종(Heirloom) · JARC 선발종(74110·74112 등)",
-"processes": "워시드 · 내추럴 (최근 무산소 발효 확대)",
-"elevation": "1,400~2,200m (구지 등 2,300m까지)",
-"trend": "수출 유통 개편 이후 생산자 직거래가 늘었고, 작은 행정구역별 랏과 무산소 내추럴이 빠르게 퍼졌습니다.",
-"producerHighlight": [],
-"terroir": "화산성 니티솔 토양 · 원생림 그늘 · 고지의 큰 일교차",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-1,
-10,
-11,
-12
-],
-"secondary": [
-2
-],
-"koreaNewCrop": [
-1,
-2,
-3,
-4
-],
-"inherited": false
-},
-"harvest": "10월~1월 (저지) · 11월~2월 (고지)",
-"flavorProfile": "자스민 · 베르가못 · 복숭아 · 시트러스",
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-sifting-good-beans-from-bad.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sifting_good_beans_from_bad.jpg/960px-Sifting_good_beans_from_bad.jpg",
-"c": {
-"ko": "에티오피아 커피 선별 (국가 대표 사진)",
-"en": "Ethiopia coffee sorting (country representative photo)",
-"ja": "エチオピアのコーヒー選別（代表写真）"
-},
-"a": "DFID - UK Department for International Development",
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
-"o": "50% 62%"
-}
-},
-{
 "kind": "region",
 "country": "에티오피아",
 "name": "시다모",
@@ -706,6 +650,62 @@
 },
 {
 "kind": "country",
+"country": "에티오피아",
+"name": "에티오피아",
+"nameEn": "Ethiopia",
+"lat": 10.2116702,
+"lon": 38.6521203,
+"precision": "country",
+"evidence": "Ethiopia, Ethiopia",
+"id": "C|에티오피아",
+"beanCount": 66,
+"story": "에티오피아는 아라비카가 처음 자란 나라입니다. 남서부 짐마·게라·리무의 원생 숲과 남부 시다마·게데오의 고지에서 소농들이 작은 행정구역 단위로 체리를 모아 가공하며, 지역마다 다른 토착 품종이 남아 있습니다.",
+"varieties": "에티오피아 재래종(Heirloom) · JARC 선발종(74110·74112 등)",
+"processes": "워시드 · 내추럴 (최근 무산소 발효 확대)",
+"elevation": "1,400~2,200m (구지 등 2,300m까지)",
+"trend": "수출 유통 개편 이후 생산자 직거래가 늘었고, 작은 행정구역별 랏과 무산소 내추럴이 빠르게 퍼졌습니다.",
+"producerHighlight": [],
+"terroir": "화산성 니티솔 토양 · 원생림 그늘 · 고지의 큰 일교차",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+1,
+10,
+11,
+12
+],
+"secondary": [
+2
+],
+"koreaNewCrop": [
+1,
+2,
+3,
+4
+],
+"inherited": false
+},
+"harvest": "10월~1월 (저지) · 11월~2월 (고지)",
+"flavorProfile": "자스민 · 베르가못 · 복숭아 · 시트러스",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-sifting-good-beans-from-bad.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sifting_good_beans_from_bad.jpg/960px-Sifting_good_beans_from_bad.jpg",
+"c": {
+"ko": "에티오피아 커피 선별 (국가 대표 사진)",
+"en": "Ethiopia coffee sorting (country representative photo)",
+"ja": "エチオピアのコーヒー選別（代表写真）"
+},
+"a": "DFID - UK Department for International Development",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
+"o": "50% 62%"
+}
+},
+{
+"kind": "country",
 "country": "베트남",
 "name": "베트남",
 "nameEn": "Vietnam",
@@ -714,7 +714,7 @@
 "precision": "country",
 "evidence": "Vietnam, Vietnam",
 "id": "C|베트남",
-"beanCount": 61,
+"beanCount": 59,
 "story": "베트남은 세계 2위 커피 생산국으로, 생산의 대부분이 중부 고원의 로부스타입니다. 붉은 바살트 토양에서 건기와 우기가 뚜렷이 갈리고, 아라비카는 다랏과 람동 고지, 북서부 손라에서 1,000~1,600m 고도로 소규모 재배합니다. 최근에는 까우닷 일대 소농들이 정밀 선별한 스페셜티 랏을 내면서 베트남 커피의 인상이 조금씩 달라지고 있습니다.",
 "varieties": "로부스타(주로) · 카티모르 · 버번 · 모카 (아라비카)",
 "processes": "내추럴(로부스타) · 워시드·허니 (아라비카)",
@@ -1118,7 +1118,7 @@
 "precision": "country",
 "evidence": "Peru, Peru",
 "id": "C|페루",
-"beanCount": 46,
+"beanCount": 44,
 "story": "페루는 안데스 동사면의 고지에서 커피를 짓는 나라로, 소농 비중이 높고 유기농 재배가 많습니다. 1,200~2,000m의 건조한 고지에서 티피카·카투라·카투아이·버번을 워시드로 가공해 부드러운 과일과 카라멜의 둥근 산미가 나옵니다. 북부 카하마르카와 산이그나시오, 남부 쿠스코가 주요 산지입니다.",
 "varieties": "티피카 · 카투라 · 카투아이 · 버번",
 "processes": "워시드 중심",
@@ -1817,59 +1817,6 @@
 }
 },
 {
-"kind": "country",
-"country": "인도",
-"name": "인도",
-"nameEn": "India",
-"lat": 22.3511148,
-"lon": 78.6677428,
-"precision": "country",
-"evidence": "India, India",
-"id": "C|인도",
-"beanCount": 26,
-"story": "인도 커피는 카르나타카 주의 쿠르그·치크마갈루르 일대에서 주로 납니다. 900~1,500m의 서고츠 산맥 그늘 아래에서 S795·켄트·SL9 같은 아라비카와 로부스타를 기르고, 몬순 비를 맞춰 말리는 몬순 말라바 같은 독특한 가공도 있습니다. 아라비카는 그늘 재배로 길러 스파이스와 초콜릿, 부드러운 산미를 냅니다.",
-"varieties": "S795 · 켄트 · SL9 · 카우베리 (아라비카) · 로부스타",
-"processes": "워시드 · 내추럴 · 몬순 말라바",
-"elevation": "900~1,500m (아라비카)",
-"trend": "아라쿠 등 동부 고지의 스페셜티 아라비카와 정밀 가공 랏이 힘을 얻었습니다.",
-"producerHighlight": [],
-"terroir": "서고츠 산맥 · 그늘 재배 · 몬순 비",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-1,
-2,
-11,
-12
-],
-"secondary": [],
-"koreaNewCrop": [
-2,
-3,
-4,
-5
-],
-"inherited": false
-},
-"harvest": "11월~2월 (주 수확기)",
-"flavorProfile": "스파이스 · 초콜릿 · 견과, 낮은 산미",
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-india-coffee-bean-collecting.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/India_coffee_bean_collecting.jpg/960px-India_coffee_bean_collecting.jpg",
-"c": {
-"ko": "인도 커피 원두 (국가 대표 사진)",
-"en": "India coffee beans (country representative photo)",
-"ja": "インドのコーヒー豆（代表写真）"
-},
-"a": "Emil Bendixen",
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:India_coffee_bean_collecting.jpg"
-}
-},
-{
 "kind": "farm",
 "country": "콜롬비아",
 "name": "핀카 리오 네그로",
@@ -1949,6 +1896,59 @@
 "lu": "https://creativecommons.org/licenses/by-sa/2.0",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:NP_2DU_colombia_16_lo_(5244849876).jpg"
+}
+},
+{
+"kind": "country",
+"country": "인도",
+"name": "인도",
+"nameEn": "India",
+"lat": 22.3511148,
+"lon": 78.6677428,
+"precision": "country",
+"evidence": "India, India",
+"id": "C|인도",
+"beanCount": 24,
+"story": "인도 커피는 카르나타카 주의 쿠르그·치크마갈루르 일대에서 주로 납니다. 900~1,500m의 서고츠 산맥 그늘 아래에서 S795·켄트·SL9 같은 아라비카와 로부스타를 기르고, 몬순 비를 맞춰 말리는 몬순 말라바 같은 독특한 가공도 있습니다. 아라비카는 그늘 재배로 길러 스파이스와 초콜릿, 부드러운 산미를 냅니다.",
+"varieties": "S795 · 켄트 · SL9 · 카우베리 (아라비카) · 로부스타",
+"processes": "워시드 · 내추럴 · 몬순 말라바",
+"elevation": "900~1,500m (아라비카)",
+"trend": "아라쿠 등 동부 고지의 스페셜티 아라비카와 정밀 가공 랏이 힘을 얻었습니다.",
+"producerHighlight": [],
+"terroir": "서고츠 산맥 · 그늘 재배 · 몬순 비",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+1,
+2,
+11,
+12
+],
+"secondary": [],
+"koreaNewCrop": [
+2,
+3,
+4,
+5
+],
+"inherited": false
+},
+"harvest": "11월~2월 (주 수확기)",
+"flavorProfile": "스파이스 · 초콜릿 · 견과, 낮은 산미",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-india-coffee-bean-collecting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/India_coffee_bean_collecting.jpg/960px-India_coffee_bean_collecting.jpg",
+"c": {
+"ko": "인도 커피 원두 (국가 대표 사진)",
+"en": "India coffee beans (country representative photo)",
+"ja": "インドのコーヒー豆（代表写真）"
+},
+"a": "Emil Bendixen",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:India_coffee_bean_collecting.jpg"
 }
 },
 {
@@ -2729,6 +2729,57 @@
 }
 },
 {
+"kind": "region",
+"country": "에티오피아",
+"name": "게뎁",
+"nameEn": "Gedeb",
+"lat": 5.91667,
+"lon": 38.25,
+"precision": "village",
+"evidence": "Gedeb, Gedeo, South Ethiopia Regional State, Ethiopia",
+"id": "R|에티오피아|게뎁",
+"beanCount": 22,
+"story": "게데오 고지의 화산성 니티솔과 원생림 그늘 아래 해발 1,900~2,200m에서 재래종을 기릅니다. 고지의 소농 밭에서 난 체리를 마을 워싱스테이션에서 선별하고, 워카·첼첼레 같은 이름의 랏이 게뎁 이름으로 널리 유통됩니다.",
+"varieties": "에티오피아 재래종(Heirloom)",
+"processes": "내추럴 · 워시드",
+"elevation": "1,900~2,200m",
+"trend": "워카·첼첼레 등 워싱스테이션 랏이 게뎁 이름으로 널리 유통됩니다.",
+"producerHighlight": [],
+"terroir": "게데오 고지 · 화산성 니티솔 · 원생림 그늘",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+1,
+11,
+12
+],
+"secondary": [],
+"koreaNewCrop": [
+2,
+3,
+4
+],
+"inherited": false
+},
+"harvest": "11월~1월 (주 수확기)",
+"flavorProfile": "베리 · 꽃향 · 시트러스",
+"photo": {
+"f": "photos/et-cherry-sorting.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
+"a": "Niels Van Iperen",
+"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg",
+"c": {
+"ko": "건조대 위에서 커피 체리를 고르는 모습",
+"en": "Sorting coffee cherries on raised beds",
+"ja": "乾燥棚でコーヒーチェリーを選別する様子"
+},
+"m": "exact_origin",
+"s": "commons",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+},
+{
 "kind": "country",
 "country": "카메룬",
 "name": "카메룬",
@@ -2781,65 +2832,6 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:Traitement_du_caf%C3%A9.jpg"
-}
-},
-{
-"kind": "region",
-"country": "콜롬비아",
-"name": "나리뇨",
-"nameEn": "Nariño",
-"lat": 1.5842268,
-"lon": -77.8585766,
-"precision": "region",
-"evidence": "Nariño, Colombia",
-"id": "R|콜롬비아|나리뇨",
-"beanCount": 22,
-"story": "나리뇨는 에콰도르 국경에 닿은 남부 주로, 갈레라스 화산 자락의 높은 밭에서 커피를 짓습니다. 해발 2,300m까지 밭이 올라가 콜롬비아에서 가장 높은 재배 지대를 이루고, 강한 일교차가 레드베리와 진한 단맛, 긴 여운을 만듭니다. 다른 지역과 수확 시기가 달라 연중 콜롬비아 커피가 나오는 이유의 한 축입니다.",
-"varieties": "카투라 · 카스티요 · 게이샤",
-"processes": "워시드 중심 · 허니·내추럴 일부",
-"elevation": "1,500~2,300m",
-"trend": "재배 지대가 콜롬비아에서 가장 높습니다. 해발 한계를 밀어붙인 랏이 경매에 오르기도 합니다.",
-"producerHighlight": [],
-"terroir": "갈레라스 화산 자락 · 적도 고지 · 강한 일교차",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-4,
-5,
-6,
-7,
-8
-],
-"secondary": [
-10,
-11,
-12
-],
-"koreaNewCrop": [
-7,
-8,
-9,
-10,
-11
-],
-"inherited": false
-},
-"harvest": "4월~8월 (주 수확기) · 10~12월 (일부)",
-"flavorProfile": "레드베리 · 시트러스 · 진한 단맛과 긴 여운",
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-kaffee-finca-kolumbien-13158677133.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kaffee_Finca%2C_Kolumbien_%2813158677133%29.jpg/960px-Kaffee_Finca%2C_Kolumbien_%2813158677133%29.jpg",
-"c": {
-"ko": "콜롬비아 커피 가공 (국가 대표 사진)",
-"en": "Colombia coffee processing (country representative photo)",
-"ja": "コロンビアのコーヒー加工（代表写真）"
-},
-"a": "M M from Switzerland",
-"l": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Kaffee_Finca,_Kolumbien_(13158677133).jpg"
 }
 },
 {
@@ -3046,6 +3038,65 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:RAW_COFFEE.jpg"
+}
+},
+{
+"kind": "region",
+"country": "콜롬비아",
+"name": "나리뇨",
+"nameEn": "Nariño",
+"lat": 1.5842268,
+"lon": -77.8585766,
+"precision": "region",
+"evidence": "Nariño, Colombia",
+"id": "R|콜롬비아|나리뇨",
+"beanCount": 21,
+"story": "나리뇨는 에콰도르 국경에 닿은 남부 주로, 갈레라스 화산 자락의 높은 밭에서 커피를 짓습니다. 해발 2,300m까지 밭이 올라가 콜롬비아에서 가장 높은 재배 지대를 이루고, 강한 일교차가 레드베리와 진한 단맛, 긴 여운을 만듭니다. 다른 지역과 수확 시기가 달라 연중 콜롬비아 커피가 나오는 이유의 한 축입니다.",
+"varieties": "카투라 · 카스티요 · 게이샤",
+"processes": "워시드 중심 · 허니·내추럴 일부",
+"elevation": "1,500~2,300m",
+"trend": "재배 지대가 콜롬비아에서 가장 높습니다. 해발 한계를 밀어붙인 랏이 경매에 오르기도 합니다.",
+"producerHighlight": [],
+"terroir": "갈레라스 화산 자락 · 적도 고지 · 강한 일교차",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+4,
+5,
+6,
+7,
+8
+],
+"secondary": [
+10,
+11,
+12
+],
+"koreaNewCrop": [
+7,
+8,
+9,
+10,
+11
+],
+"inherited": false
+},
+"harvest": "4월~8월 (주 수확기) · 10~12월 (일부)",
+"flavorProfile": "레드베리 · 시트러스 · 진한 단맛과 긴 여운",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-kaffee-finca-kolumbien-13158677133.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kaffee_Finca%2C_Kolumbien_%2813158677133%29.jpg/960px-Kaffee_Finca%2C_Kolumbien_%2813158677133%29.jpg",
+"c": {
+"ko": "콜롬비아 커피 가공 (국가 대표 사진)",
+"en": "Colombia coffee processing (country representative photo)",
+"ja": "コロンビアのコーヒー加工（代表写真）"
+},
+"a": "M M from Switzerland",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Kaffee_Finca,_Kolumbien_(13158677133).jpg"
 }
 },
 {
@@ -4265,6 +4316,378 @@
 },
 {
 "kind": "region",
+"country": "페루",
+"name": "카하마르카",
+"nameEn": "Cajamarca",
+"lat": -7.0651962,
+"lon": -78.5949411,
+"precision": "region",
+"evidence": "Cajamarca, Province of Cajamarca, Department of Cajamarca, Peru",
+"source": "",
+"id": "R|페루|카하마르카",
+"beanCount": 15,
+"auctions": [
+{
+"id": "coe-peru-2025-finca-wilder-garcia-13",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "13",
+"score": 88.22,
+"farm": "Finca Wilder Garcia",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"브랜치커피",
+"스기커피",
+"아다치커피",
+"야마다커피",
+"챠토라커피",
+"커피어고고",
+"타베이커피",
+"토트커피"
+],
+"buyersEn": [
+"BRANCH COFFEE",
+"Sugi Coffee Roasting",
+"ADACHI COFFEE",
+"YAMADA COFFEE",
+"CHATORA COFFEE",
+"COFFEE A GO! GO!",
+"TABEI COFFEE",
+"THOTH COFFEE"
+],
+"buyersJa": [
+"ブランチコーヒー",
+"杉コーヒー",
+"アダチコーヒー",
+"ヤマダコーヒー",
+"チャトラコーヒー",
+"コーヒーアゴーゴー",
+"タベイコーヒー",
+"トートコーヒー"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-la-catarata-1b",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "1B",
+"score": 90.64,
+"farm": "La Catarata",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"칼디커피팜"
+],
+"buyersEn": [
+"KALDI COFFEE FARM"
+],
+"buyersJa": [
+"カルディコーヒーファーム"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-el-romerillo-23",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "23",
+"score": 87.44,
+"farm": "El Romerillo",
+"variety": "Geisha, Bourbon",
+"process": "Washed",
+"buyers": [
+"미커피"
+],
+"buyersEn": [
+"MI Coffee Corporation"
+],
+"buyersJa": [
+"MI Coffee Corporation"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-el-romerillo-27",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "27",
+"score": 87.22,
+"farm": "El Romerillo",
+"variety": "Bourbon, Caturra",
+"process": "Washed",
+"buyers": [
+"와타루"
+],
+"buyersEn": [
+"Wataru & Co., Ltd."
+],
+"buyersJa": [
+"ワタル"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-camino-viejo-29",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "29",
+"score": 87.19,
+"farm": "Camino Viejo",
+"variety": "Geisha, Red Caturra",
+"process": "Washed",
+"buyers": [
+"스기커피",
+"아다치커피",
+"알이씨커피",
+"유어커피",
+"이콤재팬",
+"코페아엑스리브리스",
+"토트커피",
+"트라이브커피"
+],
+"buyersEn": [
+"Sugi Coffee Roasting",
+"ADACHI COFFEE",
+"REC COFFEE",
+"Your Coffee",
+"ECOM Japan Ltd.",
+"COFFEA EXLIBRIS",
+"THOTH COFFEE",
+"TRIBE COFFEE"
+],
+"buyersJa": [
+"杉コーヒー",
+"アダチコーヒー",
+"RECコーヒー",
+"ユアコーヒー",
+"ECOMジャパン",
+"コッフェア・エクスリブリス",
+"トートコーヒー",
+"トライブコーヒー"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-finca-la-ponderoza-2a",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "2A",
+"score": 90.42,
+"farm": "Finca La Ponderoza",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"페블커피"
+],
+"buyersEn": [
+"Pebble Coffee"
+],
+"buyersJa": [
+"Pebble Coffee"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2025-la-miel-7",
+"competition": "CoE Peru 2025",
+"year": 2025,
+"rank": "7",
+"score": 89.69,
+"farm": "La Miel",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"와타루",
+"타카무라커피"
+],
+"buyersEn": [
+"Wataru & Co., Ltd.",
+"Takamura Coffee Roasters"
+],
+"buyersJa": [
+"ワタル",
+"タカムラコーヒー"
+],
+"joint": false,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
+},
+{
+"id": "coe-peru-2024-la-lucuma-15",
+"competition": "CoE Peru 2024",
+"year": 2024,
+"rank": "15",
+"score": 87.93,
+"farm": "La Lucuma",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"와타루"
+],
+"buyersEn": [
+"Wataru & Co., Ltd."
+],
+"buyersJa": [
+"ワタル"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
+},
+{
+"id": "coe-peru-2024-la-lucuma-17",
+"competition": "CoE Peru 2024",
+"year": 2024,
+"rank": "17",
+"score": 87.86,
+"farm": "La Lucuma",
+"variety": "Bourbon, Marcellesa",
+"process": "Natural",
+"buyers": [
+"커피리브레"
+],
+"buyersEn": [
+"Coffee Libre"
+],
+"buyersJa": [
+"Coffee Libre"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
+},
+{
+"id": "coe-peru-2024-pen-a-de-leon-25",
+"competition": "CoE Peru 2024",
+"year": 2024,
+"rank": "25",
+"score": 87.0,
+"farm": "Peña De Leon",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"와타루"
+],
+"buyersEn": [
+"Wataru & Co., Ltd."
+],
+"buyersJa": [
+"ワタル"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
+},
+{
+"id": "coe-peru-2024-el-mirador-nw",
+"competition": "CoE Peru 2024",
+"year": 2024,
+"rank": "NW",
+"score": 86.18,
+"farm": "El Mirador",
+"variety": "Geisha",
+"process": "Washed",
+"buyers": [
+"커피몽타주",
+"커피플레이스",
+"커피템플",
+"향미사",
+"노다웃커피",
+"로우스터프"
+],
+"buyersEn": [
+"Coffee Montage",
+"COFFEE PLACE",
+"Coffee Temple",
+"HYANGMISA",
+"No Doubt Coffee",
+"Raw Stuff"
+],
+"buyersJa": [
+"Coffee Montage",
+"COFFEE PLACE",
+"Coffee Temple",
+"HYANGMISA",
+"No Doubt Coffee",
+"Raw Stuff"
+],
+"joint": true,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
+}
+],
+"auctionCount": 11,
+"story": "카하마르카는 페루 북부의 커피 중심지로, 건조한 공기와 화산성 토양의 1,500~2,000m 고지에 소농 밭이 흩어져 있습니다. 천천히 익은 체리를 워시드로 가공해 카라멜·오렌지 같은 부드러운 산미가 나오고, 유기농 인증 비중도 높습니다.",
+"varieties": "티피카 · 카투라 · 카투아이 · 버번",
+"processes": "워시드 중심",
+"elevation": "1,500~2,000m",
+"trend": "스페셜티 랏과 유기농 인증이 함께 늘어난 페루 최대 산지입니다.",
+"producerHighlight": [],
+"terroir": "안데스 북부 고지 · 건조한 공기 · 화산성 토양",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+4,
+5,
+6,
+7,
+8
+],
+"secondary": [],
+"koreaNewCrop": [
+7,
+8,
+9,
+10,
+11
+],
+"inherited": false
+},
+"harvest": "4월~8월 (주 수확기)",
+"flavorProfile": "카라멜 · 오렌지 · 부드러운 산미",
+"photo": {
+"m": "country_fallback",
+"f": "photos/1-peru-dagobero-marin-chacra-d-dago.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg/960px-Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg",
+"c": {
+"ko": "페루 커피 농장 (국가 대표 사진)",
+"en": "Peru coffee farm (country representative photo)",
+"ja": "ペルーのコーヒー農園（代表写真）"
+},
+"a": "Lachacraddago",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg"
+}
+},
+{
+"kind": "region",
 "country": "브라질",
 "name": "모지아나",
 "nameEn": "Mogiana",
@@ -5075,378 +5498,6 @@
 "s": "commons",
 "l": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-}
-},
-{
-"kind": "region",
-"country": "페루",
-"name": "카하마르카",
-"nameEn": "Cajamarca",
-"lat": -7.0651962,
-"lon": -78.5949411,
-"precision": "region",
-"evidence": "Cajamarca, Province of Cajamarca, Department of Cajamarca, Peru",
-"source": "",
-"id": "R|페루|카하마르카",
-"beanCount": 13,
-"auctions": [
-{
-"id": "coe-peru-2025-finca-wilder-garcia-13",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "13",
-"score": 88.22,
-"farm": "Finca Wilder Garcia",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"브랜치커피",
-"스기커피",
-"아다치커피",
-"야마다커피",
-"챠토라커피",
-"커피어고고",
-"타베이커피",
-"토트커피"
-],
-"buyersEn": [
-"BRANCH COFFEE",
-"Sugi Coffee Roasting",
-"ADACHI COFFEE",
-"YAMADA COFFEE",
-"CHATORA COFFEE",
-"COFFEE A GO! GO!",
-"TABEI COFFEE",
-"THOTH COFFEE"
-],
-"buyersJa": [
-"ブランチコーヒー",
-"杉コーヒー",
-"アダチコーヒー",
-"ヤマダコーヒー",
-"チャトラコーヒー",
-"コーヒーアゴーゴー",
-"タベイコーヒー",
-"トートコーヒー"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-la-catarata-1b",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "1B",
-"score": 90.64,
-"farm": "La Catarata",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"칼디커피팜"
-],
-"buyersEn": [
-"KALDI COFFEE FARM"
-],
-"buyersJa": [
-"カルディコーヒーファーム"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-el-romerillo-23",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "23",
-"score": 87.44,
-"farm": "El Romerillo",
-"variety": "Geisha, Bourbon",
-"process": "Washed",
-"buyers": [
-"미커피"
-],
-"buyersEn": [
-"MI Coffee Corporation"
-],
-"buyersJa": [
-"MI Coffee Corporation"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-el-romerillo-27",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "27",
-"score": 87.22,
-"farm": "El Romerillo",
-"variety": "Bourbon, Caturra",
-"process": "Washed",
-"buyers": [
-"와타루"
-],
-"buyersEn": [
-"Wataru & Co., Ltd."
-],
-"buyersJa": [
-"ワタル"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-camino-viejo-29",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "29",
-"score": 87.19,
-"farm": "Camino Viejo",
-"variety": "Geisha, Red Caturra",
-"process": "Washed",
-"buyers": [
-"스기커피",
-"아다치커피",
-"알이씨커피",
-"유어커피",
-"이콤재팬",
-"코페아엑스리브리스",
-"토트커피",
-"트라이브커피"
-],
-"buyersEn": [
-"Sugi Coffee Roasting",
-"ADACHI COFFEE",
-"REC COFFEE",
-"Your Coffee",
-"ECOM Japan Ltd.",
-"COFFEA EXLIBRIS",
-"THOTH COFFEE",
-"TRIBE COFFEE"
-],
-"buyersJa": [
-"杉コーヒー",
-"アダチコーヒー",
-"RECコーヒー",
-"ユアコーヒー",
-"ECOMジャパン",
-"コッフェア・エクスリブリス",
-"トートコーヒー",
-"トライブコーヒー"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-finca-la-ponderoza-2a",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "2A",
-"score": 90.42,
-"farm": "Finca La Ponderoza",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"페블커피"
-],
-"buyersEn": [
-"Pebble Coffee"
-],
-"buyersJa": [
-"Pebble Coffee"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2025-la-miel-7",
-"competition": "CoE Peru 2025",
-"year": 2025,
-"rank": "7",
-"score": 89.69,
-"farm": "La Miel",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"와타루",
-"타카무라커피"
-],
-"buyersEn": [
-"Wataru & Co., Ltd.",
-"Takamura Coffee Roasters"
-],
-"buyersJa": [
-"ワタル",
-"タカムラコーヒー"
-],
-"joint": false,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2025/"
-},
-{
-"id": "coe-peru-2024-la-lucuma-15",
-"competition": "CoE Peru 2024",
-"year": 2024,
-"rank": "15",
-"score": 87.93,
-"farm": "La Lucuma",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"와타루"
-],
-"buyersEn": [
-"Wataru & Co., Ltd."
-],
-"buyersJa": [
-"ワタル"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
-},
-{
-"id": "coe-peru-2024-la-lucuma-17",
-"competition": "CoE Peru 2024",
-"year": 2024,
-"rank": "17",
-"score": 87.86,
-"farm": "La Lucuma",
-"variety": "Bourbon, Marcellesa",
-"process": "Natural",
-"buyers": [
-"커피리브레"
-],
-"buyersEn": [
-"Coffee Libre"
-],
-"buyersJa": [
-"Coffee Libre"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
-},
-{
-"id": "coe-peru-2024-pen-a-de-leon-25",
-"competition": "CoE Peru 2024",
-"year": 2024,
-"rank": "25",
-"score": 87.0,
-"farm": "Peña De Leon",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"와타루"
-],
-"buyersEn": [
-"Wataru & Co., Ltd."
-],
-"buyersJa": [
-"ワタル"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
-},
-{
-"id": "coe-peru-2024-el-mirador-nw",
-"competition": "CoE Peru 2024",
-"year": 2024,
-"rank": "NW",
-"score": 86.18,
-"farm": "El Mirador",
-"variety": "Geisha",
-"process": "Washed",
-"buyers": [
-"커피몽타주",
-"커피플레이스",
-"커피템플",
-"향미사",
-"노다웃커피",
-"로우스터프"
-],
-"buyersEn": [
-"Coffee Montage",
-"COFFEE PLACE",
-"Coffee Temple",
-"HYANGMISA",
-"No Doubt Coffee",
-"Raw Stuff"
-],
-"buyersJa": [
-"Coffee Montage",
-"COFFEE PLACE",
-"Coffee Temple",
-"HYANGMISA",
-"No Doubt Coffee",
-"Raw Stuff"
-],
-"joint": true,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/peru-2024/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/peru-2024/"
-}
-],
-"auctionCount": 11,
-"story": "카하마르카는 페루 북부의 커피 중심지로, 건조한 공기와 화산성 토양의 1,500~2,000m 고지에 소농 밭이 흩어져 있습니다. 천천히 익은 체리를 워시드로 가공해 카라멜·오렌지 같은 부드러운 산미가 나오고, 유기농 인증 비중도 높습니다.",
-"varieties": "티피카 · 카투라 · 카투아이 · 버번",
-"processes": "워시드 중심",
-"elevation": "1,500~2,000m",
-"trend": "스페셜티 랏과 유기농 인증이 함께 늘어난 페루 최대 산지입니다.",
-"producerHighlight": [],
-"terroir": "안데스 북부 고지 · 건조한 공기 · 화산성 토양",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-4,
-5,
-6,
-7,
-8
-],
-"secondary": [],
-"koreaNewCrop": [
-7,
-8,
-9,
-10,
-11
-],
-"inherited": false
-},
-"harvest": "4월~8월 (주 수확기)",
-"flavorProfile": "카라멜 · 오렌지 · 부드러운 산미",
-"photo": {
-"m": "country_fallback",
-"f": "photos/1-peru-dagobero-marin-chacra-d-dago.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg/960px-Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg",
-"c": {
-"ko": "페루 커피 농장 (국가 대표 사진)",
-"en": "Peru coffee farm (country representative photo)",
-"ja": "ペルーのコーヒー農園（代表写真）"
-},
-"a": "Lachacraddago",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Dagobero_Marin_-_Chacra_D%E2%80%99Dago.jpg"
 }
 },
 {
@@ -8987,57 +9038,6 @@
 }
 },
 {
-"kind": "region",
-"country": "에티오피아",
-"name": "게뎁",
-"nameEn": "Gedeb",
-"lat": 5.91667,
-"lon": 38.25,
-"precision": "village",
-"evidence": "Gedeb, Gedeo, South Ethiopia Regional State, Ethiopia",
-"id": "R|에티오피아|게뎁",
-"beanCount": 5,
-"story": "게데오 고지의 화산성 니티솔과 원생림 그늘 아래 해발 1,900~2,200m에서 재래종을 기릅니다. 고지의 소농 밭에서 난 체리를 마을 워싱스테이션에서 선별하고, 워카·첼첼레 같은 이름의 랏이 게뎁 이름으로 널리 유통됩니다.",
-"varieties": "에티오피아 재래종(Heirloom)",
-"processes": "내추럴 · 워시드",
-"elevation": "1,900~2,200m",
-"trend": "워카·첼첼레 등 워싱스테이션 랏이 게뎁 이름으로 널리 유통됩니다.",
-"producerHighlight": [],
-"terroir": "게데오 고지 · 화산성 니티솔 · 원생림 그늘",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-1,
-11,
-12
-],
-"secondary": [],
-"koreaNewCrop": [
-2,
-3,
-4
-],
-"inherited": false
-},
-"harvest": "11월~1월 (주 수확기)",
-"flavorProfile": "베리 · 꽃향 · 시트러스",
-"photo": {
-"f": "photos/et-cherry-sorting.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ethiopia-47.jpg/960px-Ethiopia-47.jpg",
-"a": "Niels Van Iperen",
-"p": "https://commons.wikimedia.org/wiki/File:Ethiopia-47.jpg",
-"c": {
-"ko": "건조대 위에서 커피 체리를 고르는 모습",
-"en": "Sorting coffee cherries on raised beds",
-"ja": "乾燥棚でコーヒーチェリーを選別する様子"
-},
-"m": "exact_origin",
-"s": "commons",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0"
-}
-},
-{
 "id": "F|에티오피아|니구세",
 "kind": "farm",
 "country": "에티오피아",
@@ -9258,6 +9258,49 @@
 "s": "commons",
 "l": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+},
+{
+"id": "R|에티오피아|벤사",
+"kind": "region",
+"country": "에티오피아",
+"name": "벤사",
+"nameEn": "Bensa",
+"lat": 6.5137771,
+"lon": 38.8316517,
+"precision": "village",
+"evidence": "Bensa, Sidama, Ethiopia",
+"alias": [
+"bensa",
+"알로 보레",
+"alo bore",
+"Bensa"
+],
+"beanCount": 5,
+"elevation": "1,900~2,500m",
+"harvest": "11월~2월 (주 수확기)",
+"terroir": "시다마 남동부 고지 · 붉은 화산성 토양 · 원생림 그늘",
+"varieties": "74158 · 74110 · 74112 등 에티오피아 재래종(Heirloom)",
+"processes": "내추럴 · 무산소 내추럴 · 워시드",
+"flavorProfile": "블루베리 · 스트로베리 · 꽃향 · 시트러스",
+"trend": "게이샤를 대신하는 에티오피아의 고급 내추럴 산지로 떠오르며, 벤사 이름을 건 워싱스테이션 랏이 늘었습니다.",
+"story": "벤사는 시다마 남동부 고지의 산지로, 해발 1,900~2,500m의 붉은 화산성 토양에서 74158 같은 재래종을 기릅니다. 좁은 밭의 체리를 높은 고도에서 천천히 익혀 과일 향이 짙고 꽃향이 살아 있는 내추럴이 잘 나오며, 최근 벤사 이름을 건 워싱스테이션 랏이 스페셜티 시장에 크게 늘었습니다.",
+"profileLevel": "place",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-sifting-good-beans-from-bad.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sifting_good_beans_from_bad.jpg/960px-Sifting_good_beans_from_bad.jpg",
+"c": {
+"ko": "에티오피아 커피 선별 (국가 대표 사진)",
+"en": "Ethiopia coffee sorting (country representative photo)",
+"ja": "エチオピアのコーヒー選別（代表写真）"
+},
+"a": "DFID - UK Department for International Development",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
+"o": "50% 62%"
 }
 },
 {
@@ -10519,47 +10562,6 @@
 "s": "commons",
 "l": "CC BY-SA 4.0",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-}
-},
-{
-"id": "R|에티오피아|벤사",
-"kind": "region",
-"country": "에티오피아",
-"name": "벤사",
-"nameEn": "Bensa",
-"lat": 6.5137771,
-"lon": 38.8316517,
-"precision": "village",
-"evidence": "Bensa, Sidama, Ethiopia",
-"alias": [
-"bensa",
-"Bensa"
-],
-"beanCount": 4,
-"elevation": "1,900~2,500m",
-"harvest": "11월~2월 (주 수확기)",
-"terroir": "시다마 남동부 고지 · 붉은 화산성 토양 · 원생림 그늘",
-"varieties": "74158 · 74110 · 74112 등 에티오피아 재래종(Heirloom)",
-"processes": "내추럴 · 무산소 내추럴 · 워시드",
-"flavorProfile": "블루베리 · 스트로베리 · 꽃향 · 시트러스",
-"trend": "게이샤를 대신하는 에티오피아의 고급 내추럴 산지로 떠오르며, 벤사 이름을 건 워싱스테이션 랏이 늘었습니다.",
-"story": "벤사는 시다마 남동부 고지의 산지로, 해발 1,900~2,500m의 붉은 화산성 토양에서 74158 같은 재래종을 기릅니다. 좁은 밭의 체리를 높은 고도에서 천천히 익혀 과일 향이 짙고 꽃향이 살아 있는 내추럴이 잘 나오며, 최근 벤사 이름을 건 워싱스테이션 랏이 스페셜티 시장에 크게 늘었습니다.",
-"profileLevel": "place",
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-sifting-good-beans-from-bad.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sifting_good_beans_from_bad.jpg/960px-Sifting_good_beans_from_bad.jpg",
-"c": {
-"ko": "에티오피아 커피 선별 (국가 대표 사진)",
-"en": "Ethiopia coffee sorting (country representative photo)",
-"ja": "エチオピアのコーヒー選別（代表写真）"
-},
-"a": "DFID - UK Department for International Development",
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
-"o": "50% 62%"
 }
 },
 {
@@ -15021,6 +15023,48 @@
 }
 },
 {
+"id": "R|콜롬비아|아폰테",
+"kind": "region",
+"country": "콜롬비아",
+"name": "아폰테",
+"nameEn": "Aponte",
+"lat": 1.39529,
+"lon": -77.0264678,
+"precision": "village",
+"evidence": "Aponte, Resguardo Indigena, El Tablón de Gómez, Nariño, Colombia",
+"alias": [
+"aponte",
+"핀카 엘 플란",
+"노스 핀카 엘 플란",
+"Aponte"
+],
+"beanCount": 3,
+"elevation": "1,700~2,100m",
+"harvest": "4월~8월 (주 수확기) · 10~12월 (일부)",
+"terroir": "후안암부 강 협곡 · 원주민 공동체 농지 · 강한 일교차",
+"varieties": "카스티요 · 카투라 · 게이샤 · 파카마라",
+"processes": "워시드 중심 · 무산소·벨지안에일 워시드 같은 실험 가공",
+"flavorProfile": "레몬그라스 · 시트러스 · 후추, 깨끗한 산미",
+"trend": "원주민 공동체가 직접 랏을 만들어 게이샤·실험 가공을 내놓는 사례가 늘었습니다.",
+"story": "아폰테는 나리뇨 주 엘 타블론 데 고메스에 있는 원주민 공동체(레스구아르도) 마을로, 후안암부 강이 깎아 놓은 깊은 협곡에 밭이 걸쳐 있습니다. 1,700~2,100m 고지의 커피는 낮에 따뜻하고 밤에 크게 식는 기후 덕에 체리가 천천히 익고, 엘 플란 농장처럼 2,000m를 넘는 밭에서는 게이샤를 벨지안에일 워시드로 가공한 랏도 나옵니다.",
+"profileLevel": "place",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/NP_2DU_colombia_16_lo_%285244849876%29.jpg/960px-NP_2DU_colombia_16_lo_%285244849876%29.jpg",
+"c": {
+"ko": "콜롬비아 커피 체리 (국가 대표 사진)",
+"en": "Colombia coffee cherries (country representative photo)",
+"ja": "コロンビアのコーヒーチェリー（代表写真）"
+},
+"a": "CIAT",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:NP_2DU_colombia_16_lo_(5244849876).jpg"
+}
+},
+{
 "kind": "farm",
 "country": "콜롬비아",
 "name": "엘 트리운포",
@@ -16942,56 +16986,92 @@
 }
 },
 {
-"kind": "country",
-"country": "볼리비아",
-"name": "볼리비아",
-"nameEn": "Bolivia",
-"lat": -17.0568696,
-"lon": -64.9912286,
-"precision": "country",
-"evidence": "Bolivia, Bolivia",
-"id": "C|볼리비아",
+"id": "R|베트남|지아 라이",
+"kind": "region",
+"country": "베트남",
+"name": "지아 라이",
+"nameEn": "Gia Lai",
+"lat": 14.0201373,
+"lon": 108.6354524,
+"precision": "region",
+"evidence": "Gia Lai province, Vietnam",
+"alias": [
+"지아라이",
+"gia lai",
+"Gia Lai"
+],
 "beanCount": 2,
-"story": "볼리비아는 유가스 계곡의 좁은 협곡에서 커피를 짓습니다. 1,200~2,000m의 안데스 동사면에서 티피카·카투라·카투아이를 워시드로 가공하고, 꽃향과 시트러스가 부드러운 바디로 이어집니다. 생산량이 적고 소농 중심이라 물량은 많지 않습니다.",
-"varieties": "티피카 · 카투라 · 카투아이",
-"processes": "워시드 중심",
-"elevation": "1,200~2,000m",
-"trend": "생산량은 적지만 유가스의 소농 마이크로 랏이 꾸준히 이름을 올립니다.",
-"producerHighlight": [],
-"terroir": "유가스 계곡 · 안데스 동사면 · 좁은 협곡",
+"elevation": "400~800m (로부스타) · 900m 이상 일부 아라비카",
+"harvest": "11월~1월 (주 수확기)",
+"terroir": "중부 고원 북부 · 붉은 바살트 토양 · 건기와 우기의 뚜렷한 구분",
+"varieties": "로부스타 중심 · 일부 아라비카",
+"processes": "웻 폴리시드·내추럴 중심",
+"flavorProfile": "피넛버터 · 코코아 · 갈색 설탕, 두툼한 바디",
+"trend": "고지 로부스타를 정교하게 가공해 싱글 오리진으로 내는 랏이 늘었습니다.",
+"story": "지아 라이는 베트남 중부 고원 북쪽에 있는 주로, 닥락·람동과 함께 로부스타 대규모 재배지입니다. 붉은 바살트 토양의 400~800m 구릉에서 로부스타를 기르고, 11월부터 이듬해 1월까지 체리를 땁니다. 최근에는 잘 익은 체리만 골라 웻 폴리시드나 내추럴로 가공해 피넛버터·코코아 같은 고소한 단맛을 살린 싱글 오리진 랏도 나옵니다.",
 "profileLevel": "place",
-"harvestSchedule": {
-"main": [
-4,
-5,
-6,
-7,
-8,
-9
-],
-"secondary": [],
-"koreaNewCrop": [
-7,
-8,
-9,
-10,
-11,
-12
-],
-"inherited": false
-},
-"harvest": "4월~9월 (주 수확기)",
-"flavorProfile": "꽃향 · 시트러스 · 부드러운 바디",
 "photo": {
-"m": "country_fallback",
+"m": "exact_origin",
+"f": "photos/vn-gia-lai-pines.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gia_Lai%2C_Vietnam.jpg/960px-Gia_Lai%2C_Vietnam.jpg",
+"c": {
+"ko": "자라이성의 소나무 가로수 길과 들판 — 중부 고원 북쪽의 로부스타 산지",
+"en": "A pine-lined road through the fields of Gia Lai, a robusta province in Vietnam's northern Central Highlands",
+"ja": "ザライ省の松並木と畑 — 中部高原北部のロブスタ産地"
+},
+"a": "Quangpraha",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Gia_Lai,_Vietnam.jpg"
+}
+},
+{
+"id": "R|볼리비아|카라나비",
+"kind": "region",
+"country": "볼리비아",
+"name": "카라나비",
+"nameEn": "Caranavi",
+"lat": -15.6946194,
+"lon": -67.3920699,
+"precision": "region",
+"evidence": "Caranavi, La Paz, Bolivia",
+"alias": [
+"caranavi",
+"센다 살바예",
+"senda salvaje",
+"Caranavi"
+],
+"beanCount": 2,
+"elevation": "600~1,800m",
+"harvest": "5월~9월 (주 수확기)",
+"terroir": "융가스 계곡 · 검은 토양 · 원시림과 뒤섞인 혼농림",
+"varieties": "파카마라 · 카투아이 · 티피카 · 자바 · 게이샤",
+"processes": "워시드 중심 · 케냐식 더블워시드·내추럴",
+"flavorProfile": "플로럴 · 자몽 · 황설탕, 긴 여운",
+"trend": "작은 가족 농장이 케냐식 더블워시드와 품종 실험으로 스페셜티 랏을 늘리고 있습니다.",
+"story": "카라나비는 라파스 주 융가스 계곡에 있는 볼리비아 커피의 중심지입니다. 안데스 고원에서 아마존으로 떨어지는 산비탈에 밭이 흩어져 있고, 원시림과 뒤섞인 그늘 아래에서 파카마라·카투아이 같은 품종을 기릅니다. 센다 살바예(카르멜로 유흐라·데이시 라모스 부부)처럼 컵오브엑셀런스 품질 관리 일을 하던 사람이 직접 농장을 일구는 사례도 늘고, 케냐식 더블워시드로 산미를 살린 랏이 해외 로스터리에 오릅니다.",
+"refs": [
+{
+"t": "농장 소개",
+"u": "https://lightupcoffee.com/blogs/magazine/senda-salvaje-catuai-bolivia"
+},
+{
+"t": "해외 아카이브",
+"u": "https://torrefacteur-lab.tokyo/item/bolivia-finca-senda-salvaje-red-catuai-double-washed"
+}
+],
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
 "f": "photos/1-finca-isabel-caranavi-coffe1-lo.jpg",
 "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Caranavi_coffe1_lo_%284387023094%29.jpg/960px-Caranavi_coffe1_lo_%284387023094%29.jpg",
 "c": {
-"ko": "볼리비아 커피 체리 (국가 대표 사진)",
-"en": "Bolivia coffee cherries (country representative photo)",
-"ja": "ボリビアのコーヒーチェリー（代表写真）"
+"ko": "카라나비 일대 유기농 농장의 익어가는 커피 체리",
+"en": "Ripening coffee cherries at an organic farm around Caranavi",
+"ja": "カラナビ周辺の有機農園で熟していくコーヒーチェリー"
 },
-"a": "CIAT",
+"a": "CIAT (Neil Palmer)",
 "l": "CC BY-SA 2.0",
 "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
 "s": "commons",
@@ -18461,6 +18541,46 @@
 }
 },
 {
+"id": "R|인도|케랄라",
+"kind": "region",
+"country": "인도",
+"name": "케랄라",
+"nameEn": "Kerala",
+"lat": 10.3528744,
+"lon": 76.5120396,
+"precision": "region",
+"evidence": "Kerala, India",
+"alias": [
+"kerala",
+"Kerala"
+],
+"beanCount": 2,
+"elevation": "300~900m (로부스타) · 700~1,200m (아라비카)",
+"harvest": "11월~2월 (주 수확기)",
+"terroir": "서고츠 산맥 · 그늘 재배 · 몬순 비",
+"varieties": "로부스타 중심 · 아라비카(카투라·켄트)·카피로얄 일부",
+"processes": "내추럴·웻 폴리시드 중심 · 워시드 일부",
+"flavorProfile": "다크초콜릿 · 땅콩 · 향신료, 묵직한 바디",
+"trend": "로부스타 체리를 내추럴로 말려 스페셜티 로스터리에 내는 랏이 늘었습니다.",
+"story": "케랄라는 인도 남서쪽 서고츠 산맥에 걸쳐 있는 주로, 와야나드와 이두키 같은 고지에서 커피를 기릅니다. 낮은 구릉의 300~900m에서는 로부스타를, 700~1,200m의 서늘한 그늘 밭에서는 아라비카를 기르고, 몬순 비가 그친 뒤 11월부터 체리를 땁니다. 로부스타 체리를 통째로 말린 내추럴 랏은 묵직한 단맛과 향신료 같은 향으로 국내에도 들어옵니다.",
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/kr-kerala-nelliampathy.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Coffee_Plantation_%40_Nelliampathy_-_panoramio.jpg/960px-Coffee_Plantation_%40_Nelliampathy_-_panoramio.jpg",
+"c": {
+"ko": "넬리아파티(케랄라 팔라카드)의 강가 커피 농장 — 서고츠 산맥 그늘 아래 이어지는 밭",
+"en": "Coffee plantation beside a river at Nelliampathy, Palakkad, Kerala, under the shade of the Western Ghats",
+"ja": "ケーララ州パラッカード、ネッリアンパティの川沿いのコーヒー農園 — 西ガーツ山脈の日陰に続く畑"
+},
+"a": "Jaseem Hamza",
+"l": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Coffee_Plantation_@_Nelliampathy_-_panoramio.jpg"
+}
+},
+{
 "kind": "country",
 "country": "중국",
 "name": "중국",
@@ -19136,6 +19256,111 @@
 ],
 "inherited": true
 },
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/NP_2DU_colombia_16_lo_%285244849876%29.jpg/960px-NP_2DU_colombia_16_lo_%285244849876%29.jpg",
+"c": {
+"ko": "콜롬비아 커피 체리 (국가 대표 사진)",
+"en": "Colombia coffee cherries (country representative photo)",
+"ja": "コロンビアのコーヒーチェリー（代表写真）"
+},
+"a": "CIAT",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:NP_2DU_colombia_16_lo_(5244849876).jpg"
+}
+},
+{
+"id": "R|콜롬비아|브루셀라스",
+"kind": "region",
+"country": "콜롬비아",
+"name": "브루셀라스",
+"nameEn": "Bruselas",
+"lat": 1.7765585,
+"lon": -76.1742988,
+"precision": "village",
+"evidence": "Bruselas, Pitalito, Sur, Huila, Colombia",
+"alias": [
+"bruselas",
+"사르사",
+"Bruselas"
+],
+"beanCount": 2,
+"elevation": "1,550~1,900m",
+"harvest": "9월~12월 (주 수확기) · 4~6월 (미타카)",
+"terroir": "마그달레나 강 상류 협곡 · 화산성 토양 · 안개 잦은 산비탈",
+"varieties": "시드라 · 아히 버번 · 옴블리곤 · 핑크 버번 · 카투라",
+"processes": "워시드 · 무산소 워시드 · 크리미 워시드 등 실험 가공",
+"flavorProfile": "베리 · 풍선껌 · 열대과일, 진한 단맛",
+"trend": "희귀 품종과 긴 발효 랏이 브루셀라스 일대 소농·가족 농장에서 자주 나옵니다.",
+"story": "브루셀라스는 피탈리토에서 산 아구스틴으로 가는 길목에 있는 마을입니다. 해발 1,550~1,900m의 안개 잦은 산비탈에서 시드라·아히 버번·옴블리곤 같은 희귀 품종을 기르고, 산타 아나 같은 가족 농장은 체리를 오래 발효시킨 무산소·크리미 워시드 랏을 만듭니다. 엘 디비소를 운영하는 라쏘 가문의 농장들도 이 마을에 있습니다.",
+"refs": [
+{
+"t": "농장 소개",
+"u": "https://roasttocup.coffee/dictionary/finca-zarza-huila-profile/"
+},
+{
+"t": "해외 아카이브",
+"u": "https://bag.coffee/producers/jhonatan-gasca"
+}
+],
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/co-pitalito-farm.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Finca_cafetera_en_Pitalito%2C_Huila%2C_Colombia.jpg/960px-Finca_cafetera_en_Pitalito%2C_Huila%2C_Colombia.jpg",
+"c": {
+"ko": "피탈리토(브루셀라스가 속한 시)의 커피 농가 — 마을 뒤로 이어지는 커피 산비탈",
+"en": "A coffee farm in Pitalito, the municipality that includes Bruselas, with coffee hills behind the house",
+"ja": "ピタリート（ブルセラスが属する市）のコーヒー農家 — 家の背後に続くコーヒーの山腹"
+},
+"a": "Jhysus",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Finca_cafetera_en_Pitalito,_Huila,_Colombia.jpg"
+}
+},
+{
+"id": "R|콜롬비아|산타마리아",
+"kind": "region",
+"country": "콜롬비아",
+"name": "산타마리아",
+"nameEn": "Santa María",
+"lat": 2.9374927,
+"lon": -75.5867503,
+"precision": "village",
+"evidence": "Santa María, Norte, Huila, Colombia",
+"alias": [
+"santa maria",
+"엘 트리앙굴로",
+"el triangulo",
+"페를리타스",
+"perlitas",
+"Santa María"
+],
+"beanCount": 2,
+"elevation": "1,600~2,300m",
+"harvest": "9월~12월 (주 수확기) · 4~6월 (미타카)",
+"terroir": "안데스 동부 산맥 자락 · 마그달레나 강 상류 · 큰 일교차",
+"varieties": "핑크 버번 · 게이샤 · 카투라 · 카스티요",
+"processes": "워시드 중심 · 무산소·허니 확대",
+"flavorProfile": "만다린 · 자스민 · 말린 꽃, 맑은 산미",
+"trend": "1,800m를 넘는 소농 밭에서 핑크 버번·게이샤 마이크로 랏이 계속 나옵니다.",
+"story": "산타마리아는 우일라 주 북쪽, 마그달레나 강 상류를 끼고 있는 작은 군입니다. 커피 밭은 1,600~2,300m의 가파른 경사에 흩어져 있고, 엘 플라세르 일대의 트리앙굴로 농장은 2헥타르 남짓한 밭에서 1,815m 게이샤를 길러 대회와 해외 로스터리에 랏을 내고 있습니다. 같은 군의 페를리타스 일대에서는 1,900~2,300m 고지 소농들이 핑크 버번을 모아 워시드로 가공합니다.",
+"refs": [
+{
+"t": "해외 아카이브",
+"u": "https://sybariscoffee.com/product-page/colombia-geisha-el-triangulo-2-by-james-cubillos"
+},
+{
+"t": "농장 소개",
+"u": "https://opencoffeehub.com/products/a19aaf9b-0cda-55cd-b146-e814bb01759b"
+}
+],
+"profileLevel": "place",
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -20532,6 +20757,133 @@
 },
 "harvest": "12월~3월 (주 수확기)",
 "flavorProfile": "카라멜 · 시트러스 · 중간 바디",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg/960px-Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg",
+"c": {
+"ko": "과테말라 커피 건조 (국가 대표 사진)",
+"en": "Guatemala coffee drying (country representative photo)",
+"ja": "グアテマラのコーヒー乾燥（代表写真）"
+},
+"a": "Caffe Vita",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg"
+}
+},
+{
+"id": "R|과테말라|몬하스",
+"kind": "region",
+"country": "과테말라",
+"name": "몬하스",
+"nameEn": "Monjas",
+"lat": 14.5134295,
+"lon": -89.8990143,
+"precision": "region",
+"evidence": "Monjas, Jalapa, Guatemala",
+"alias": [
+"monjas",
+"엘 피날",
+"el pinal",
+"Monjas"
+],
+"beanCount": 1,
+"elevation": "1,300~1,800m",
+"harvest": "11월~3월 (주 수확기)",
+"terroir": "동부 할라파 계곡 · 화산성·석회질 토양 · 건조한 공기",
+"varieties": "게이샤 · 부르봉 · 카투아이 · 파카마라",
+"processes": "풀리 워시드 중심",
+"flavorProfile": "꽃향 · 살구 · 밀크초콜릿, 깔끔한 단맛",
+"trend": "동부의 조용한 산지에서 게이샤 마이크로 랏이 해외로 나가기 시작했습니다.",
+"story": "몬하스는 과테말라 동부 할라파 주의 작은 군으로, 안티구아나 우에우에테낭고처럼 이름이 알려진 산지는 아닙니다. 해발 1,300~1,800m의 계곡 경사에 밭이 흩어져 있고, 엘 피날 농장처럼 게이샤를 소량 재배해 풀리 워시드로 가공하는 농가가 있습니다. 꽃향과 살구 같은 과일 향이 깔끔하게 잡히는 것이 이 일대 게이샤의 인상입니다.",
+"profileLevel": "place",
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg/960px-Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg",
+"c": {
+"ko": "과테말라 커피 건조 (국가 대표 사진)",
+"en": "Guatemala coffee drying (country representative photo)",
+"ja": "グアテマラのコーヒー乾燥（代表写真）"
+},
+"a": "Caffe Vita",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg"
+}
+},
+{
+"kind": "region",
+"country": "과테말라",
+"name": "산 아구스틴 아카사구아스틀란",
+"nameEn": "San Agustín Acasaguastlán",
+"lat": 15.016637,
+"lon": -89.991798,
+"precision": "region",
+"evidence": "San Agustín Acasaguastlán, El Progreso, Guatemala",
+"source": "https://nominatim.openstreetmap.org/search?q=San+Agustin+Acasaguastlan,+Guatemala",
+"id": "R|과테말라|산 아구스틴 아카사구아스틀란",
+"beanCount": 1,
+"auctions": [
+{
+"id": "coe-guatemala-2025-la-tormenta-6",
+"competition": "CoE Guatemala 2025 · One Of A Kind",
+"year": 2025,
+"rank": "6",
+"score": 87.47,
+"farm": "La Tormenta",
+"variety": "Villa Sarchi",
+"process": "Honey",
+"buyers": [
+"보일라커피",
+"와타루"
+],
+"buyersEn": [
+"Voila Coffee",
+"Wataru & Co., Ltd."
+],
+"buyersJa": [
+"ボイラコーヒー",
+"ワタル"
+],
+"joint": false,
+"level": "region",
+"src": "https://allianceforcoffeeexcellence.org/guatemala-2025/",
+"src2": "https://catastro.coffee/en/cup-of-excellence/guatemala-2025/"
+}
+],
+"auctionCount": 1,
+"story": "과테말라 엘 프로그레소 주 산 아구스틴 아카사구아스틀란 일대의 커피 산지입니다. 2025년 과테말라 컵 오브 엑설런스(CoE)에서 이 지역 농장(La Tormenta)이 6위(87.47점)에 오르며 품질을 인정받았습니다.",
+"varieties": "버번 · 카투아이 · 카투라 (스페셜티 랏에 파카마라·게이샤)",
+"processes": "워시드 중심 · 허니·내추럴 확대",
+"elevation": "1,300~2,000m (우에우에테낭고 2,000m 이상)",
+"trend": "안아카페 같은 지역 대회를 거치며 무산소·파카마라 랏이 늘었고, 농장마다 품종 실험이 이어집니다.",
+"producerHighlight": [],
+"terroir": "화산 산맥과 고원 · 산지마다 갈리는 토양과 바람",
+"profileLevel": "country",
+"harvestSchedule": {
+"main": [
+1,
+2,
+3,
+11,
+12
+],
+"secondary": [],
+"koreaNewCrop": [
+2,
+3,
+4,
+5,
+6
+],
+"inherited": false
+},
+"harvest": "11월~3월 (주 수확기)",
+"flavorProfile": "밀크초콜릿 · 오렌지 · 스파이스의 묵직한 단맛",
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -25425,6 +25777,75 @@
 }
 },
 {
+"id": "F|케냐|티티 팩토리",
+"kind": "farm",
+"country": "케냐",
+"name": "티티 팩토리",
+"nameEn": "Thithi Coffee Factory",
+"nameJa": "ティティ・ファクトリー",
+"lat": -0.831709,
+"lon": 37.004922,
+"precision": "region",
+"evidence": "무랑가 주 티티 팩토리 · OSM/Photon",
+"source": "https://www.openstreetmap.org/search?query=Thithi+Coffee+Factory",
+"alias": [
+"Thithi Coffee Factory",
+"케냐 티티",
+"thithi"
+],
+"producer": "티카기키 농부 협동조합(Thikagiki FCS)",
+"elevation": "1,650~1,800m",
+"story": "케냐 무랑가 지역 티카기키 농부 협동조합(Thikagiki FCS) 산하의 가공소입니다. 해발 1,650~1,800m에서 재배한 SL28, SL34, 루이루 11, 바티안 품종을 풀리 워시드 방식으로 가공해 생산합니다. 국내에 소개된 랏은 발렌시아 오렌지와 캐러멜, 밀크초콜릿 계열의 향미로 알려져 있습니다.",
+"varieties": "SL28 · SL34 · 루이루11 · 바티안",
+"processes": "풀리 워시드",
+"refs": [
+{
+"t": "농장 정보",
+"u": "https://opencoffeehub.com/farms/dcd46409-d563-5748-b8b8-7bc487fb9176"
+}
+],
+"beanCount": 1,
+"producerHighlight": [
+"티카기키 농부 협동조합(Thikagiki FCS)"
+],
+"tagline": "발렌시아 오렌지·캐러멜 향이 돋보이는 무랑가 티카기키 조합 가공소",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+10,
+11,
+12
+],
+"secondary": [
+4,
+5,
+6,
+7
+],
+"koreaNewCrop": [
+1,
+2,
+3
+],
+"inherited": true
+},
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-coffee-beans-drying-at-fairview-estate-kiambu-ke.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg/960px-Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
+"c": {
+"ko": "케냐 커피 건조 (국가 대표 사진)",
+"en": "Kenya coffee drying (country representative photo)",
+"ja": "ケニアのコーヒー乾燥（代表写真）"
+},
+"a": "Daniel Case",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Coffee_beans_drying_at_Fairview_Estate,_Kiambu,_KE.jpg"
+}
+},
+{
 "kind": "farm",
 "country": "코스타리카",
 "name": "산타 테레사 2000",
@@ -25646,6 +26067,58 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Costa_Rica,_grano_de_oro.jpg"
+}
+},
+{
+"id": "R|콜롬비아|네이라",
+"kind": "region",
+"country": "콜롬비아",
+"name": "네이라",
+"nameEn": "Neira",
+"lat": 5.1674333,
+"lon": -75.5209779,
+"precision": "village",
+"evidence": "Neira, Neira, Centrosur, Caldas, Colombia",
+"alias": [
+"neira",
+"둘세 미스테리오",
+"dulce misterio",
+"Neira"
+],
+"beanCount": 1,
+"elevation": "1,400~2,040m",
+"harvest": "9월~12월 (주 수확기) · 4~6월 (미타카)",
+"terroir": "네바도 델 루이스 화산 자락 · 화산성 토양 · 큰 일교차",
+"varieties": "게이샤 · 핑크 버번 · 부르봉 아히 · 카투라 치로소",
+"processes": "워시드 중심 · 무산소·탄산 침용",
+"flavorProfile": "오렌지 꽃 · 자스민 · 라임, 꿀 같은 단맛",
+"trend": "1,850m를 넘는 고지에 희귀 품종을 심는 소규모 프로젝트 농장이 늘었습니다.",
+"story": "네이라와 마니살레스 사이, 네바도 델 루이스 화산에서 흘러내린 비옥한 땅에 커피 밭이 이어집니다. 커피 수출 일을 하던 마우리시오 두케가 2019년 이 일대 농장을 사들여 '둘세 미스테리오'라는 이름으로 1,850~2,040m 고지에서 게이샤·핑크 버번·부르봉 아히를 기릅니다. 같은 산비탈에 흙과 고도를 직접 재어 고른 두 농장이 있어, 이름은 달라도 한 가족이 같은 방식으로 관리합니다.",
+"refs": [
+{
+"t": "농장 소개",
+"u": "https://www.lbfgroupitalia.com/en/colombia-colombia-geisha-balcon-de-la-montana.c509"
+},
+{
+"t": "해외 아카이브",
+"u": "https://www.coffeelist.co/b/sumo-coffee-roasters/espresso-dulce-gesha-washed-colombia"
+}
+],
+"profileLevel": "place",
+"photo": {
+"m": "exact_origin",
+"f": "photos/co-neira-park.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Parque_principal_de_Neira_-_vista_desde_el_atrio.jpg/960px-Parque_principal_de_Neira_-_vista_desde_el_atrio.jpg",
+"c": {
+"ko": "네이라 중심 광장 — 칼다스 커피 벨트의 작은 군",
+"en": "The main square of Neira, a small town in Colombia's Caldas coffee belt",
+"ja": "ネイラ中心広場 — カルダス・コーヒーベルトの小さな町"
+},
+"a": "XalD",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Parque_principal_de_Neira_-_vista_desde_el_atrio.jpg"
 }
 },
 {
@@ -28165,91 +28638,6 @@
 ],
 "auctionCount": 1,
 "story": "과테말라 치말테낭고 주 산 마르틴 힐로테페케 일대의 커피 산지입니다. 2025년 과테말라 컵 오브 엑설런스(CoE)에서 이 지역 농장(La Colina)이 내셔널 위너(86.88점)에 오르며 품질을 인정받았습니다.",
-"varieties": "버번 · 카투아이 · 카투라 (스페셜티 랏에 파카마라·게이샤)",
-"processes": "워시드 중심 · 허니·내추럴 확대",
-"elevation": "1,300~2,000m (우에우에테낭고 2,000m 이상)",
-"trend": "안아카페 같은 지역 대회를 거치며 무산소·파카마라 랏이 늘었고, 농장마다 품종 실험이 이어집니다.",
-"producerHighlight": [],
-"terroir": "화산 산맥과 고원 · 산지마다 갈리는 토양과 바람",
-"profileLevel": "country",
-"harvestSchedule": {
-"main": [
-1,
-2,
-3,
-11,
-12
-],
-"secondary": [],
-"koreaNewCrop": [
-2,
-3,
-4,
-5,
-6
-],
-"inherited": false
-},
-"harvest": "11월~3월 (주 수확기)",
-"flavorProfile": "밀크초콜릿 · 오렌지 · 스파이스의 묵직한 단맛",
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg/960px-Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg",
-"c": {
-"ko": "과테말라 커피 건조 (국가 대표 사진)",
-"en": "Guatemala coffee drying (country representative photo)",
-"ja": "グアテマラのコーヒー乾燥（代表写真）"
-},
-"a": "Caffe Vita",
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Guatemala_2011_228_-_San_Mart%C3%ADn_Jilotepeque_Coffee_Harvest.jpg"
-}
-},
-{
-"kind": "region",
-"country": "과테말라",
-"name": "산 아구스틴 아카사구아스틀란",
-"nameEn": "San Agustín Acasaguastlán",
-"lat": 15.016637,
-"lon": -89.991798,
-"precision": "region",
-"evidence": "San Agustín Acasaguastlán, El Progreso, Guatemala",
-"source": "https://nominatim.openstreetmap.org/search?q=San+Agustin+Acasaguastlan,+Guatemala",
-"id": "R|과테말라|산 아구스틴 아카사구아스틀란",
-"beanCount": 0,
-"auctions": [
-{
-"id": "coe-guatemala-2025-la-tormenta-6",
-"competition": "CoE Guatemala 2025 · One Of A Kind",
-"year": 2025,
-"rank": "6",
-"score": 87.47,
-"farm": "La Tormenta",
-"variety": "Villa Sarchi",
-"process": "Honey",
-"buyers": [
-"보일라커피",
-"와타루"
-],
-"buyersEn": [
-"Voila Coffee",
-"Wataru & Co., Ltd."
-],
-"buyersJa": [
-"ボイラコーヒー",
-"ワタル"
-],
-"joint": false,
-"level": "region",
-"src": "https://allianceforcoffeeexcellence.org/guatemala-2025/",
-"src2": "https://catastro.coffee/en/cup-of-excellence/guatemala-2025/"
-}
-],
-"auctionCount": 1,
-"story": "과테말라 엘 프로그레소 주 산 아구스틴 아카사구아스틀란 일대의 커피 산지입니다. 2025년 과테말라 컵 오브 엑설런스(CoE)에서 이 지역 농장(La Tormenta)이 6위(87.47점)에 오르며 품질을 인정받았습니다.",
 "varieties": "버번 · 카투아이 · 카투라 (스페셜티 랏에 파카마라·게이샤)",
 "processes": "워시드 중심 · 허니·내추럴 확대",
 "elevation": "1,300~2,000m (우에우에테낭고 2,000m 이상)",
@@ -32053,6 +32441,63 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "s": "commons",
 "p": "https://commons.wikimedia.org/wiki/File:Kaffeebohnen_der_Sorte_Arabica.jpg"
+}
+},
+{
+"kind": "country",
+"country": "볼리비아",
+"name": "볼리비아",
+"nameEn": "Bolivia",
+"lat": -17.0568696,
+"lon": -64.9912286,
+"precision": "country",
+"evidence": "Bolivia, Bolivia",
+"id": "C|볼리비아",
+"beanCount": 0,
+"story": "볼리비아는 유가스 계곡의 좁은 협곡에서 커피를 짓습니다. 1,200~2,000m의 안데스 동사면에서 티피카·카투라·카투아이를 워시드로 가공하고, 꽃향과 시트러스가 부드러운 바디로 이어집니다. 생산량이 적고 소농 중심이라 물량은 많지 않습니다.",
+"varieties": "티피카 · 카투라 · 카투아이",
+"processes": "워시드 중심",
+"elevation": "1,200~2,000m",
+"trend": "생산량은 적지만 유가스의 소농 마이크로 랏이 꾸준히 이름을 올립니다.",
+"producerHighlight": [],
+"terroir": "유가스 계곡 · 안데스 동사면 · 좁은 협곡",
+"profileLevel": "place",
+"harvestSchedule": {
+"main": [
+4,
+5,
+6,
+7,
+8,
+9
+],
+"secondary": [],
+"koreaNewCrop": [
+7,
+8,
+9,
+10,
+11,
+12
+],
+"inherited": false
+},
+"harvest": "4월~9월 (주 수확기)",
+"flavorProfile": "꽃향 · 시트러스 · 부드러운 바디",
+"photo": {
+"m": "country_fallback",
+"f": "photos/1-finca-isabel-caranavi-coffe1-lo.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Caranavi_coffe1_lo_%284387023094%29.jpg/960px-Caranavi_coffe1_lo_%284387023094%29.jpg",
+"c": {
+"ko": "볼리비아 커피 체리 (국가 대표 사진)",
+"en": "Bolivia coffee cherries (country representative photo)",
+"ja": "ボリビアのコーヒーチェリー（代表写真）"
+},
+"a": "CIAT",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0/",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Caranavi_coffe1_lo_(4387023094).jpg"
 }
 },
 {
@@ -51205,77 +51650,6 @@
 }
 },
 {
-"id": "F|케냐|티티 팩토리",
-"kind": "farm",
-"country": "케냐",
-"name": "티티 팩토리",
-"nameEn": "Thithi Coffee Factory",
-"nameJa": "ティティ・ファクトリー",
-"lat": -0.831709,
-"lon": 37.004922,
-"precision": "region",
-"evidence": "무랑가 주 티티 팩토리 · OSM/Photon",
-"source": "https://www.openstreetmap.org/search?query=Thithi+Coffee+Factory",
-"alias": [
-"Thithi Coffee Factory"
-],
-"producer": "티카기키 농부 협동조합(Thikagiki FCS)",
-"elevation": "1,650~1,800m",
-"story": "케냐 무랑가 지역 티카기키 농부 협동조합(Thikagiki FCS) 산하의 가공소입니다. 해발 1,650~1,800m에서 재배한 SL28, SL34, 루이루 11, 바티안 품종을 풀리 워시드 방식으로 가공해 생산합니다. 국내에 소개된 랏은 발렌시아 오렌지와 캐러멜, 밀크초콜릿 계열의 향미로 알려져 있습니다.",
-"varieties": "SL28 · SL34 · 루이루11 · 바티안",
-"processes": "풀리 워시드",
-"refs": [
-{
-"t": "농장 소개",
-"u": "https://namusairo.com/product/%EB%AA%BD%EC%83%81%EC%8A%A4/522/"
-},
-{
-"t": "농장 소개",
-"u": "https://namusairo.com"
-}
-],
-"beanCount": 0,
-"producerHighlight": [
-"티카기키 농부 협동조합(Thikagiki FCS)"
-],
-"tagline": "발렌시아 오렌지·캐러멜 향이 돋보이는 무랑가 티카기키 조합 가공소",
-"profileLevel": "place",
-"harvestSchedule": {
-"main": [
-10,
-11,
-12
-],
-"secondary": [
-4,
-5,
-6,
-7
-],
-"koreaNewCrop": [
-1,
-2,
-3
-],
-"inherited": true
-},
-"photo": {
-"m": "country_fallback",
-"f": "photos/up-coffee-beans-drying-at-fairview-estate-kiambu-ke.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg/960px-Coffee_beans_drying_at_Fairview_Estate%2C_Kiambu%2C_KE.jpg",
-"c": {
-"ko": "케냐 커피 건조 (국가 대표 사진)",
-"en": "Kenya coffee drying (country representative photo)",
-"ja": "ケニアのコーヒー乾燥（代表写真）"
-},
-"a": "Daniel Case",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Coffee_beans_drying_at_Fairview_Estate,_Kiambu,_KE.jpg"
-}
-},
-{
 "id": "F|코스타리카|산 마르틴",
 "kind": "farm",
 "country": "코스타리카",
@@ -69052,7 +69426,7 @@
 "id": "b0052",
 "name": "과테말라 라 벨라 비야 사치 워시드",
 "country": "과테말라",
-"region": null,
+"region": "산 아구스틴 아카사구아스틀란",
 "farm": null,
 "variety": "Villa Sarchi",
 "process": "풀리 워시드",
@@ -69062,7 +69436,7 @@
 "마카다미아",
 "캐러멜"
 ],
-"placeId": "C|과테말라",
+"placeId": "R|과테말라|산 아구스틴 아카사구아스틀란",
 "listingCount": 2,
 "processId": "full-washed",
 "processGroup": "washed",
@@ -70005,12 +70379,12 @@
 "id": "b0099",
 "name": "과테말라 엘 피날 게이샤 워시드",
 "country": "과테말라",
-"region": null,
+"region": "몬하스",
 "farm": null,
 "variety": "Geisha",
 "process": "풀리 워시드",
 "cupNotes": [],
-"placeId": "C|과테말라",
+"placeId": "R|과테말라|몬하스",
 "listingCount": 2,
 "processId": "full-washed",
 "processGroup": "washed",
@@ -73377,7 +73751,7 @@
 "리치",
 "패션프루트"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 2,
 "processId": "black-honey",
 "processGroup": "honey"
@@ -75778,7 +76152,7 @@
 "요거트",
 "과일와인"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 2,
 "processId": "red-honey",
 "processGroup": "honey"
@@ -81696,12 +82070,12 @@
 "id": "b0669",
 "name": "콜롬비아 나리뇨 아폰테 허니",
 "country": "콜롬비아",
-"region": "나리뇨",
+"region": "아폰테",
 "farm": null,
 "variety": null,
 "process": "허니",
 "cupNotes": [],
-"placeId": "R|콜롬비아|나리뇨",
+"placeId": "R|콜롬비아|아폰테",
 "listingCount": 2,
 "processId": "honey",
 "processGroup": "honey"
@@ -81767,8 +82141,8 @@
 "id": "b0673",
 "name": "콜롬비아 노스 핀카 엘 플란 게이샤 벨지안에일 워시드 26",
 "country": "콜롬비아",
-"region": null,
-"farm": "핀카 플란 벨지안에일",
+"region": "아폰테",
+"farm": null,
 "variety": "Geisha",
 "process": "벨지안에일 워시드",
 "cupNotes": [
@@ -81777,7 +82151,7 @@
 "페퍼",
 "고수씨"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|아폰테",
 "listingCount": 2,
 "processId": "washed",
 "processGroup": "washed"
@@ -81786,7 +82160,7 @@
 "id": "b0674",
 "name": "콜롬비아 둘세 미스테리오 게이샤",
 "country": "콜롬비아",
-"region": null,
+"region": "네이라",
 "farm": null,
 "variety": null,
 "process": "워시드",
@@ -81795,7 +82169,7 @@
 "시트러스",
 "사탕수수"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|네이라",
 "listingCount": 2,
 "processId": "washed",
 "processGroup": "washed"
@@ -82594,7 +82968,7 @@
 "id": "b0714",
 "name": "콜롬비아 사르사 시드라버번 애너러빅 워시드 26",
 "country": "콜롬비아",
-"region": null,
+"region": "브루셀라스",
 "farm": null,
 "variety": "Sidra Bourbon",
 "process": "무산소 워시드",
@@ -82604,7 +82978,7 @@
 "파파야",
 "밀크소다"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|브루셀라스",
 "listingCount": 2,
 "processId": "anaerobic-washed",
 "processGroup": "anaerobic",
@@ -82616,7 +82990,7 @@
 "id": "b0715",
 "name": "콜롬비아 사르사 아히버번 크리미워시드 26",
 "country": "콜롬비아",
-"region": null,
+"region": "브루셀라스",
 "farm": null,
 "variety": "Aji Bourbon",
 "process": "크리미 워시드",
@@ -82626,7 +83000,7 @@
 "아인슈페너",
 "암바사"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|브루셀라스",
 "listingCount": 2,
 "processId": "washed",
 "processGroup": "washed"
@@ -85400,7 +85774,7 @@
 "id": "b0852",
 "name": "콜롬비아 페를리타스 핑크버번 워시드 26",
 "country": "콜롬비아",
-"region": null,
+"region": "산타마리아",
 "farm": null,
 "variety": "Pink Bourbon",
 "process": "워시드",
@@ -85409,7 +85783,7 @@
 "시트러스",
 "말린꽃"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|산타마리아",
 "listingCount": 2,
 "processId": "washed",
 "processGroup": "washed"
@@ -87854,8 +88228,8 @@
 "id": "b0975",
 "name": "과테말라 Finca El Pinal 린다 비스타 프리메라 게이샤 워시드",
 "country": "과테말라",
-"region": null,
-"farm": "finca el pinal",
+"region": "몬하스",
+"farm": null,
 "variety": null,
 "process": "워시드",
 "cupNotes": [],
@@ -90471,8 +90845,8 @@
 "id": "b1109",
 "name": "과테말라 핀카 엘 피날 린다 비스타 프리메라 게이샤 워시드",
 "country": "과테말라",
-"region": null,
-"farm": "핀카 피날 린다",
+"region": "몬하스",
+"farm": null,
 "variety": null,
 "process": "워시드",
 "cupNotes": [
@@ -91954,12 +92328,12 @@
 "id": "b1195",
 "name": "★12/15 입고 가격인하★ [베트남] 스윗피넛버터 로부스터 G1A 웻펄프드_지아 라이",
 "country": "베트남",
-"region": null,
+"region": "지아 라이",
 "farm": null,
 "variety": null,
 "process": "웻펄프드",
 "cupNotes": [],
-"placeId": "C|베트남",
+"placeId": "R|베트남|지아 라이",
 "listingCount": 1,
 "processId": "wet-polished",
 "processGroup": "washed",
@@ -92646,7 +93020,7 @@
 "id": "b1234",
 "name": "베트남 스윗피넛버터 로부스터 G1A 웻펄프드 지아 라이",
 "country": "베트남",
-"region": null,
+"region": "지아 라이",
 "farm": null,
 "variety": null,
 "process": "웻폴리시드",
@@ -92656,7 +93030,7 @@
 "시리얼",
 "몰트"
 ],
-"placeId": "C|베트남",
+"placeId": "R|베트남|지아 라이",
 "listingCount": 1,
 "processId": "wet-polished",
 "processGroup": "washed"
@@ -92725,12 +93099,12 @@
 "id": "b1239",
 "name": "볼리비아 센다 살바예 게이샤 워시드",
 "country": "볼리비아",
-"region": null,
+"region": "카라나비",
 "farm": null,
 "variety": null,
 "process": "워시드",
 "cupNotes": [],
-"placeId": "C|볼리비아",
+"placeId": "R|볼리비아|카라나비",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -92739,12 +93113,12 @@
 "id": "b1240",
 "name": "볼리비아 센다 살바예 파카마라 워시드",
 "country": "볼리비아",
-"region": null,
+"region": "카라나비",
 "farm": null,
 "variety": null,
 "process": "워시드",
 "cupNotes": [],
-"placeId": "C|볼리비아",
+"placeId": "R|볼리비아|카라나비",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -96880,7 +97254,7 @@
 "variety": null,
 "process": "내추럴",
 "cupNotes": [],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -96894,7 +97268,7 @@
 "variety": null,
 "process": "워시드",
 "cupNotes": [],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -97035,7 +97409,7 @@
 "variety": null,
 "process": "내추럴",
 "cupNotes": [],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -97304,7 +97678,7 @@
 "살구",
 "밀크초콜릿"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -97322,7 +97696,7 @@
 "체리",
 "밀크초콜릿"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "honey",
 "processGroup": "honey"
@@ -97807,7 +98181,7 @@
 "라임",
 "재스민"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -99792,7 +100166,7 @@
 "variety": null,
 "process": "허니",
 "cupNotes": [],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "honey",
 "processGroup": "honey"
@@ -101263,7 +101637,7 @@
 "id": "b1717",
 "name": "에티오피아 알로 보레 워시드 타미루",
 "country": "에티오피아",
-"region": null,
+"region": "벤사",
 "farm": null,
 "variety": null,
 "process": "워시드",
@@ -101273,7 +101647,7 @@
 "복숭아",
 "레몬그라스"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|벤사",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -102946,7 +103320,7 @@
 "Milk Chocolate",
 "Syrup"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -102965,7 +103339,7 @@
 "Milk Chocolate",
 "Syrup"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural",
@@ -102986,7 +103360,7 @@
 "라즈베리",
 "레몬그라스"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -103006,7 +103380,7 @@
 "복숭아",
 "화이트와인"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -103026,7 +103400,7 @@
 "와인",
 "믹스베리요거트"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -103044,7 +103418,7 @@
 "파인애플",
 "사루비아꿀"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -103431,7 +103805,7 @@
 "variety": null,
 "process": "내추럴",
 "cupNotes": [],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -103451,7 +103825,7 @@
 "사과",
 "로즈마리"
 ],
-"placeId": "C|에티오피아",
+"placeId": "R|에티오피아|게뎁",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -105857,7 +106231,7 @@
 "variety": null,
 "process": "내추럴",
 "cupNotes": [],
-"placeId": "C|인도",
+"placeId": "R|인도|케랄라",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -105983,7 +106357,7 @@
 "비스킷",
 "다크초콜릿"
 ],
-"placeId": "C|인도",
+"placeId": "R|인도|케랄라",
 "listingCount": 1,
 "processId": "natural",
 "processGroup": "natural"
@@ -110506,7 +110880,7 @@
 "체리",
 "자몽"
 ],
-"placeId": "C|케냐",
+"placeId": "F|케냐|티티 팩토리",
 "listingCount": 1,
 "processId": "full-washed",
 "processGroup": "washed",
@@ -115005,12 +115379,12 @@
 "id": "b2502",
 "name": "콜롬비아 산타마리아 엘 트리앙굴로 게이샤",
 "country": "콜롬비아",
-"region": null,
-"farm": "산타마리아 트리앙굴로",
+"region": "산타마리아",
+"farm": null,
 "variety": null,
 "process": "워시드",
 "cupNotes": [],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|산타마리아",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -115602,7 +115976,7 @@
 "id": "b2535",
 "name": "콜롬비아 아폰테 카투라 워시드",
 "country": "콜롬비아",
-"region": null,
+"region": "아폰테",
 "farm": null,
 "variety": null,
 "process": "워시드",
@@ -115612,7 +115986,7 @@
 "건사구",
 "밀크캐러멜"
 ],
-"placeId": "C|콜롬비아",
+"placeId": "R|콜롬비아|아폰테",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -121796,7 +122170,7 @@
 "id": "b2882",
 "name": "페루 카자마르카 G1 워시드",
 "country": "페루",
-"region": null,
+"region": "카하마르카",
 "farm": null,
 "variety": null,
 "process": "워시드",
@@ -121805,7 +122179,7 @@
 "캐러멜",
 "아몬드"
 ],
-"placeId": "C|페루",
+"placeId": "R|페루|카하마르카",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
@@ -121832,7 +122206,7 @@
 "id": "b2884",
 "name": "페루 카자마르카 셀렉토 SHB G1",
 "country": "페루",
-"region": null,
+"region": "카하마르카",
 "farm": null,
 "variety": null,
 "process": "워시드",
@@ -121841,7 +122215,7 @@
 "시트러스",
 "땅콩"
 ],
-"placeId": "C|페루",
+"placeId": "R|페루|카하마르카",
 "listingCount": 1,
 "processId": "washed",
 "processGroup": "washed"
