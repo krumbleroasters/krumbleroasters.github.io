@@ -359,6 +359,10 @@ window.CI_I18N = (function () {
 
   /* 국가 · 가공 · 컵노트 등 짧은 낱말 */
   var G = [
+    "멍롄||Menglian||メンリェン",
+    "투레 와지 (수쿠 커피)||Ture Waji (Sookoo Coffee)||トゥレ・ワジ（スクーコーヒー）",
+    "알로 두메||Alo Dume||アロ・ドゥメ",
+    "알로 파피초||Alo Faficho||アロ・ファフィチョ",
     "게이샤||Geisha||ゲイシャ",
     "카티모르||Catimor||カティモール",
     "카투아이||Catuai||カトゥアイ",
