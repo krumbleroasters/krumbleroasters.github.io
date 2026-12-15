@@ -1877,6 +1877,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카 리오네그로",
+"finca rio negro",
+"rio negro"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -3677,6 +3682,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘파라이소",
+"finca el paraiso",
+"el paraiso"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-colombia-coffee-farm-in-colombia.jpg",
@@ -3912,6 +3922,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"la esmeralda",
+"hacienda esmeralda"
+],
 "photo": {
 "m": "exact_farm",
 "f": "photos/farm-esmeralda-official.jpg",
@@ -4683,6 +4697,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"돈마요",
+"don mayo"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica.jpg",
@@ -4757,6 +4775,9 @@
 ],
 "inherited": false
 },
+"alias": [
+"inmaculada"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -5361,6 +5382,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카돈라파",
+"핀카 라파",
+"finca don rafa",
+"don rafa"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffeeberrieslachonita.jpg",
@@ -5664,6 +5691,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"몬테비디오",
+"montevideo"
+],
 "photo": {
 "m": "exact_farm",
 "f": "photos/farm-montevideo-official.jpg",
@@ -5741,6 +5772,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘디비소",
+"el diviso"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-kaffee-finca-kolumbien-13158677133.jpg",
@@ -6085,6 +6120,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"카페로사리오",
+"카피야 델 로사리오",
+"capilla rosario",
+"cafe rosario"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-22-lo-5244856244.jpg",
@@ -6156,6 +6197,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"라스 팔마스",
+"라스팔마스",
+"finca las palmas",
+"las palmas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -6297,6 +6344,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"로스꼬네호스",
+"꼬네호스",
+"los conejos"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -6545,6 +6597,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라스라하스",
+"las lajas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-costa-rica-cafetal-en-santa-b-rbara-de-heredia.jpg",
@@ -8100,6 +8156,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"카페 리벤스",
+"리벤세",
+"리벤스",
+"rivense"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica.jpg",
@@ -8173,6 +8235,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카 엘엔칸토",
+"finca el encanto",
+"el encanto"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -8247,6 +8314,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라스브루하스",
+"las brujas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-panama-coffee-drying-panama.jpg",
@@ -8350,6 +8421,9 @@
 ],
 "inherited": false
 },
+"alias": [
+"lerida"
+],
 "photo": {
 "m": "exact_farm",
 "f": "photos/1-finca-l-rida-finca-lerida-boquete-panama.jpg",
@@ -8474,6 +8548,9 @@
 ],
 "inherited": false
 },
+"alias": [
+"elida"
+],
 "photo": {
 "m": "exact_farm",
 "f": "photos/farm-elida-official.jpg",
@@ -8666,6 +8743,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘인헤르또",
+"인헤르토",
+"el injerto"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -8737,6 +8819,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카메디나",
+"finca medina",
+"medina"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -8921,6 +9008,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"돈사비노",
+"don sabino"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica-grano-de-oro.jpg",
@@ -9504,6 +9595,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"퍼스트 밸리",
+"퍼스트밸리",
+"first valley"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-thailand-doichang2.jpg",
@@ -9630,6 +9726,9 @@
 ],
 "inherited": false
 },
+"alias": [
+"santa felisa"
+],
 "photo": {
 "m": "exact_farm",
 "f": "photos/farm-santa-felisa-official.jpg",
@@ -9777,6 +9876,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘소코로",
+"el socorro"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -9852,6 +9955,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카리브레",
+"fincalibre",
+"finca libre"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-nicaragua-cafe-tuma-la-dalia.jpg",
@@ -11192,6 +11300,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타 아니타",
+"산타아니타",
+"santa anita"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica-grano-de-oro.jpg",
@@ -11371,6 +11484,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라스 플로레스",
+"finca las flores"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-22-lo-5244856244.jpg",
@@ -11446,6 +11563,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"로스 노갈레스",
+"로스노갈레스",
+"finca los nogales",
+"los nogales"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -11893,6 +12016,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"라 솜브라",
+"라솜브라",
+"finca la sombra",
+"la sombra"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -12823,6 +12952,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘캄발라체",
+"캄발라체",
+"cambalache"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-nicaragua-cafe-tuma-la-dalia.jpg",
@@ -13223,6 +13357,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"크루즈 로마",
+"크루즈로마",
+"finca cruz loma",
+"cruz loma"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-vilcabamba-ecuador-1461.jpg",
@@ -13961,6 +14101,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"아자드힌드",
+"아자드",
+"azad hind"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffea-canephora-1-at-aanakkulam.jpg",
@@ -14182,6 +14327,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라로카",
+"la roca"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-berries-in-hacienda-guayabal-colombia.jpg",
@@ -14528,6 +14677,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘트리운포",
+"el triunfo"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-berries-in-hacienda-guayabal-colombia.jpg",
@@ -14596,6 +14749,15 @@
 ],
 "inherited": false
 },
+"alias": [
+"파라이소92",
+"그란하파라이소",
+"그란하 파라이소",
+"paraiso92",
+"paraiso 92",
+"el paraiso 92",
+"granja paraiso"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -14663,6 +14825,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카벨라비스타",
+"finca bella vista"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -14731,6 +14897,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"빌라 마리아",
+"빌라마리아",
+"finca villa maria",
+"villa maria"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -14805,6 +14977,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"케브라디타스",
+"quebraditas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-16-lo-5244849876.jpg",
@@ -15276,6 +15452,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"아수빔",
+"산타클라라라구나",
+"santa clara la laguna"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -17850,6 +18031,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타테레사2000",
+"santa teresa 2000"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica.jpg",
@@ -17921,6 +18106,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라스 마르가리타스",
+"las margaritas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-22-lo-5244856244.jpg",
@@ -18520,6 +18709,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"페냐스 블랑카",
+"피냐스 블랑카",
+"penas blancas"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-colombia-coffee-farm-in-colombia.jpg",
@@ -18587,6 +18781,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"마타레돈다",
+"finca matarredonda",
+"matarredonda",
+"mataredonda"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-kaffee-finca-kolumbien-13158677133.jpg",
@@ -18660,6 +18860,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타 모니카",
+"산타모니카",
+"finca santa monica",
+"santa monica"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -18733,6 +18939,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카아나야",
+"finca anaya",
+"anaya"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -18806,6 +19017,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"카사 네그라",
+"카사네그라",
+"finca casa negra",
+"casa negra"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-berries-in-hacienda-guayabal-colombia.jpg",
@@ -18861,6 +19078,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"도이인타논",
+"doi inthanon"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-thailand-doichang2.jpg",
@@ -19252,6 +19473,9 @@
 ],
 "inherited": false
 },
+"alias": [
+"hartmann"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-panama-coffee-drying-panama.jpg",
@@ -19451,18 +19675,18 @@
 "country": "페루",
 "name": "핀카 엘 세로",
 "nameEn": "Finca El Cerro",
-"lat": -5.13092,
-"lon": -79.00659,
+"lat": -5.2464353,
+"lon": -78.9699948,
 "precision": "village",
-"evidence": "카하마르카 산이그나시오 엘 코라손(치리노스) · 에프라인 카르와요클료 · 1,900m",
+"evidence": "카하마르카 산이그나시오 엘 코라손(치리노스) 마을 · 에프라인 카르와요클료 · 1,700~2,000m",
 "source": "https://cupofexcellence.org/peru-2017/",
 "id": "F|페루|핀카 엘 세로",
 "beanCount": 2,
 "producer": "에프라인 카르와요클료 살바도르 (Efraín Carhuallocllo Salvador)",
 "founded": "2005년 마을 위쪽 땅을 사 카투라 0.5헥타르로 시작",
-"elevation": "1,900m",
-"story": "페루 카하마르카 산이그나시오 엘 코라손(치리노스) 마을 위쪽에 있는 2헥타르 농장입니다. 에프라인 카르와요클료 살바도르가 2005년 땅을 사 카투라 반 헥타르를 심으며 시작했고, 자연림이 많은 자리에 있어 산을 뜻하는 \"엘 세로\"라는 이름을 붙였습니다. 2017년 컵 오브 엑설런스 페루에서 게이샤로 90.61점을 받아 2위에 올랐고, 딸 율리사가 컵핑과 수분 측정을 도우며 가족이 직접 가공하고 건조합니다.",
-"varieties": "게이샤 중심(카투라·버번 병행)",
+"elevation": "1,700~2,000m",
+"story": "페루 카하마르카 산이그나시오 엘 코라손(치리노스) 마을 위쪽에 있는 농장입니다. 에프라인 카르와요클료 살바도르가 2005년 마을 위쪽 땅을 사 카투라 반 헥타르로 시작해 2007년과 2009년에 밭을 더 넓혔고, 지금은 커피 2헥타르(농장 전체 4헥타르)에서 옐로·레드 카투라와 게이샤를 기릅니다. 자연림이 많은 자리라 산을 뜻하는 \"엘 세로\"라는 이름을 붙였습니다. 2007년부터 협동조합 센프로카페(Cenfrocafé)의 교육과 기술 지원을 받으며 품질을 끌어올렸고, 2017년 페루에서 처음 열린 컵 오브 엑설런스에서 90.61점으로 2위에 올랐습니다. 수확한 체리는 집 옆 습식 가공장에서 가족이 직접 발효와 세척을 거쳐 25일 안팎 천천히 건조합니다. 딸 율리사 카르와요클료 아레발로가 컵핑과 수분 측정을 맡고, 2025년에는 자기 이름으로 낸 게이샤로 페루 컵 오브 엑설런스 7위(89.69)와 베스트 오브 카하마르카 1위(90.25)에 올랐습니다.",
+"varieties": "카투라(옐로·레드) 중심 · 게이샤",
 "processes": "워시드 · 내추럴",
 "flavorProfile": "꽃향 · 시트러스 · 열대과일, 복합적인 산미",
 "harvest": "5월~9월 (주 수확기)",
@@ -19473,15 +19697,19 @@
 },
 {
 "t": "농장·생산자 정보",
-"u": "https://josiecoffee.com.au/products/peru-efrain-carhuallocllo-geisha-washed-process"
+"u": "https://samplecoffee.com.au/coffee/el-cerro"
+},
+{
+"t": "농장 소개",
+"u": "https://us.colonnacoffee.com/products/beans-gesha"
 }
 ],
-"trend": "2017년 타사 데 엑셀렌시아 페루 2위에 오르며 산이그나시오 소농 게이샤를 알린 농장입니다.",
+"trend": "2017년 페루 첫 컵 오브 엑설런스에서 2위에 오르며 산이그나시오 소농 게이샤를 알린 농장입니다.",
 "producerHighlight": [
 "에프라인 카르와요클료 살바도르"
 ],
-"terroir": "카하마르카 산이그나시오 · 안데스 동사면 고지 · 유기농 관행",
-"tagline": "2017 페루 CoE 2위, 치리노스 자연림 위 2헥타르 가족 게이샤 농장",
+"terroir": "카하마르카 산이그나시오 · 안데스 동사면 1,700~2,000m 고지 · 자연림이 둘러싼 경사지",
+"tagline": "2017 페루 CoE 2위, 치리노스 자연림 위 카투라·게이샤 가족 농장",
 "profileLevel": "place",
 "harvestSchedule": {
 "main": [
@@ -19501,6 +19729,23 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘 세로",
+"엘세로",
+"finca el cerro",
+"el cerro",
+"에프라인 카르와요클료",
+"카르와요클료",
+"카르와요클료 살바도르",
+"에프라인 카르와요클료 살바도르",
+"efrain carhuallocllo",
+"efraín carhuallocllo",
+"carhuallocllo",
+"carhuallocllo salvador",
+"efrain carhuallocllo salvador",
+"yulisa carhuallocllo",
+"율리사 카르와요클료"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-peru-dagobero-marin-chacra-d-dago.jpg",
@@ -19756,6 +20001,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타 파울라",
+"산타파울라",
+"finca santa paula",
+"santa paula"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-guatemala-2011-228-san-mart-n-jilotepeque-coffee-harvest.jpg",
@@ -20822,6 +21073,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카이사벨",
+"finca isabel"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-finca-isabel-caranavi-coffe1-lo.jpg",
@@ -20970,6 +21225,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"파젠다로메로",
+"로메로",
+"fazenda romero"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-cafezal-urbano-cultura-de-caf-ar-bica-54318491032.jpg",
@@ -21041,6 +21301,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타 알리나",
+"산타알리나",
+"fazenda santa alina",
+"santa alina"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-brazil-alto-capara-mg-brasil-cafezal-panoramio.jpg",
@@ -21228,6 +21494,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"파젠다카르모",
+"fazenda carmo"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-brazil-alto-capara-mg-brasil-cafezal-panoramio.jpg",
@@ -21377,6 +21647,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"인데라",
+"finca indera",
+"indera"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-vilcabamba-ecuador-1461.jpg",
@@ -21448,6 +21723,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"클라라 루스",
+"클라라루즈",
+"clara luz"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-coffee-vilcabamba-ecuador-1461.jpg",
@@ -23114,6 +23394,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"베이트야신",
+"bait yasin"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-yemen-coffee-plantation-1.jpg",
@@ -23607,6 +23891,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엔트레카미노스",
+"entre caminos"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-honduras-6219595785-6873cfb239-b.jpg",
@@ -23920,6 +24208,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘파이사헤",
+"el paisaje"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-honduras-6219595785-6873cfb239-b.jpg",
@@ -24575,6 +24867,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카마초",
+"finca macho"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-costa-rica-cafetal-en-santa-b-rbara-de-heredia.jpg",
@@ -24640,6 +24936,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘 몬테",
+"아길레라 브라더스",
+"엘몬테",
+"el monte"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-caf-de-costa-rica-grano-de-oro.jpg",
@@ -25729,6 +26031,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카라베타니아",
+"finca la betania",
+"la betania"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -25807,6 +26114,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"핀카라프라데라",
+"finca la pradera",
+"la pradera"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-22-lo-5244856244.jpg",
@@ -25995,6 +26307,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"로스 포소스",
+"로스포소스",
+"finca los pozos",
+"los pozos"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-panama-coffee-drying-panama.jpg",
@@ -26295,6 +26613,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘디아만테",
+"el diamante"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-peru-dagobero-marin-chacra-d-dago.jpg",
@@ -33939,6 +34261,13 @@
 ],
 "inherited": false
 },
+"alias": [
+"나노찰라",
+"nanochalla",
+"nano challa",
+"nano chala",
+"nanochala"
+],
 "photo": {
 "f": "photos/et-depulper.jpg",
 "g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Men_by_coffee_peeling_machine%2C_near_awassa.jpg/960px-Men_by_coffee_peeling_machine%2C_near_awassa.jpg",
@@ -48813,6 +49142,10 @@
 ],
 "inherited": false
 },
+"alias": [
+"라피후다",
+"la pijuda"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-honduras-6219595785-6873cfb239-b.jpg",
@@ -49986,6 +50319,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"산타 루시아",
+"산타루시아",
+"santa lucia"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/1-honduras-6219595785-6873cfb239-b.jpg",
@@ -56479,6 +56817,12 @@
 ],
 "inherited": false
 },
+"alias": [
+"벨라알레한드리아",
+"bella alejandria",
+"bella alejandría",
+"finca bella alejandria"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-coffee-sacks-5867722798.jpg",
@@ -59081,6 +59425,11 @@
 ],
 "inherited": false
 },
+"alias": [
+"엘실렌시오",
+"el silencio",
+"finca el silencio"
+],
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-np-2du-colombia-22-lo-5244856244.jpg",
