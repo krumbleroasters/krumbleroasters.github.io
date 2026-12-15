@@ -13687,19 +13687,19 @@
 ],
 "profileLevel": "place",
 "photo": {
-"m": "country_fallback",
-"f": "photos/up-coffee-berries.jpg",
-"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Coffee_Berries.jpg/960px-Coffee_Berries.jpg",
+"m": "exact_origin",
+"f": "photos/br-patos-de-minas-cerrado.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pasto_do_Cerrado_Mineiro_ao_p%C3%B4r_do_sol.jpg/960px-Pasto_do_Cerrado_Mineiro_ao_p%C3%B4r_do_sol.jpg",
 "c": {
-"ko": "브라질 커피 체리 (국가 대표 사진)",
-"en": "Brazil coffee cherries (country representative photo)",
-"ja": "ブラジルのコーヒーチェリー（代表写真）"
+"ko": "해질녘 세라두 미네이루의 목초지 (파투스 지 미나스 일대)",
+"en": "Pasture in the Cerrado Mineiro at sunset, around Patos de Minas",
+"ja": "夕暮れのセラード・ミネイロの牧草地（パトス・デ・ミナス周辺）"
 },
-"a": "Jonathan Wilkins",
-"l": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"a": "Rafael Ribeiro",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
 "s": "commons",
-"p": "https://commons.wikimedia.org/wiki/File:Coffee_Berries.jpg"
+"p": "https://commons.wikimedia.org/wiki/File:Pasto_do_Cerrado_Mineiro_ao_p%C3%B4r_do_sol.jpg"
 }
 },
 {
