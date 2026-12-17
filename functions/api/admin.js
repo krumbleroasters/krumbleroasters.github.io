@@ -13,6 +13,14 @@
  * 비밀값은 모두 Cloudflare Pages 환경변수(context.env)에서만 읽습니다.
  * ADMIN_PASSWORD 또는 ADMIN_PASSWORD_HASH, GITHUB_TOKEN, (선택) SESSION_SECRET
  * 이 파일에는 어떤 비밀값도 들어 있지 않습니다. 저장소에 커밋해도 안전합니다.
+ *
+ * 세션 서명 키: SESSION_SECRET(16자 이상)이 있으면 그것만 쓰고, 없으면 예전처럼
+ * ADMIN_PASSWORD(_HASH)에서 파생합니다. 나중에 SESSION_SECRET을 켜도 그 전에 발급한
+ * 쿠키가 끊기지 않도록 검증할 때만 파생 키를 한 번 더 봅니다.
+ *
+ * 로그인 시도 제한: IP 해시 기준 10분에 8회. D1(env.DB) 테이블 admin_login_attempts 에
+ * 남겨 Worker가 재시작돼도 유지하고, D1 이 없거나 오류가 나면 인메모리 기록으로 계속합니다.
+ * 테이블은 처음 쓸 때 CREATE TABLE IF NOT EXISTS 로 스스로 만듭니다(별도 마이그레이션 불필요).
  */
 
 import {
@@ -111,12 +119,27 @@ async function hmac(secret, data) {
   return b64url(sig);
 }
 
+function sessionSecretSource(env) {
+  const direct = env && env.SESSION_SECRET ? String(env.SESSION_SECRET) : "";
+  return direct.length >= 16 ? "env" : "password";
+}
+
 function sessionSecret(env) {
   const direct = env && env.SESSION_SECRET ? String(env.SESSION_SECRET) : "";
   if (direct.length >= 16) return "s1:" + direct;
   // SESSION_SECRET가 없으면 비밀번호(또는 해시)에서 파생합니다.
   const base = (env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "";
   return "d1:oncoffeelog-admin-session:" + String(base);
+}
+
+/**
+ * SESSION_SECRET 을 나중에 켰을 때, 그 전에 비밀번호 파생 키로 서명한 세션이
+ * 한 번에 끊기지 않도록 검증에만 쓰는 예전 키입니다. 서명은 항상 새 키로 합니다.
+ */
+function legacySessionSecret(env) {
+  if (sessionSecretSource(env) !== "env") return "";
+  const base = (env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "";
+  return base ? "d1:oncoffeelog-admin-session:" + String(base) : "";
 }
 
 async function passwordOk(env, input) {
@@ -183,8 +206,12 @@ async function readSession(env, request) {
   if (dot <= 0) return null;
   const payload = raw.slice(0, dot);
   const sig = raw.slice(dot + 1);
-  const expect = await hmac(sessionSecret(env), payload);
-  if (!safeEqual(sig, expect)) return null;
+  let ok = safeEqual(sig, await hmac(sessionSecret(env), payload));
+  if (!ok) {
+    const legacy = legacySessionSecret(env);
+    if (legacy) ok = safeEqual(sig, await hmac(legacy, payload));
+  }
+  if (!ok) return null;
   try {
     const data = JSON.parse(dec.decode(unb64url(payload)));
     if (!data || typeof data.exp !== "number" || data.exp < Date.now()) return null;
@@ -739,25 +766,135 @@ async function bodyJson(request) {
   }
 }
 
-const HITS = new Map();
+/* ────────────────────────── 로그인 시도 제한 ────────────────────────── */
 
-function tooManyAttempts(ip) {
-  const now = Date.now();
-  const rec = HITS.get(ip);
-  if (!rec) return false;
-  if (now - rec.at > 10 * 60 * 1000) {
-    HITS.delete(ip);
-    return false;
+const LOGIN_TABLE = "admin_login_attempts";
+const LOGIN_WINDOW_MS = 10 * 60 * 1000; // 10분
+const LOGIN_MAX = 8; // 창당 최대 8회 실패
+const LOGIN_SALT = "oncoffeelog-admin-login-v1";
+
+/** D1 테이블을 한 번만 준비합니다. 실패하면 기억해 두지 않고 다음번에 다시 시도합니다. */
+let LOGIN_TABLE_READY = null;
+
+function ensureLoginTable(env) {
+  if (!dbReady(env)) return Promise.resolve(false);
+  if (!LOGIN_TABLE_READY) {
+    try {
+      LOGIN_TABLE_READY = env.DB.prepare(
+        `CREATE TABLE IF NOT EXISTS ${LOGIN_TABLE} (
+           ip_hash      TEXT PRIMARY KEY,
+           window_start INTEGER NOT NULL,
+           count        INTEGER NOT NULL,
+           updated_at   INTEGER NOT NULL
+         )`
+      )
+        .run()
+        .then(() => true)
+        .catch((err) => {
+          console.error("admin login attempts table", err && err.message ? err.message : err);
+          LOGIN_TABLE_READY = null;
+          return false;
+        });
+    } catch (err) {
+      console.error("admin login attempts table (sync)", err && err.message ? err.message : err);
+      return Promise.resolve(false);
+    }
   }
-  return rec.n >= 8;
+  return LOGIN_TABLE_READY;
 }
 
-function noteFailure(ip) {
+/** IP 원문은 저장하지 않고, 솔트를 붙인 SHA-256 해시로만 셉니다. */
+async function loginKeyOf(request) {
+  const cf = request.headers.get("cf-connecting-ip") || "";
+  const xff = (request.headers.get("x-forwarded-for") || "").split(",")[0].trim();
+  const ip = cf || xff || "unknown";
+  const digest = await crypto.subtle.digest("SHA-256", enc.encode(ip + "|" + LOGIN_SALT));
+  return Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
+}
+
+/** D1 이 없거나 느릴 때를 위한 인메모리 보조 기록(인스턴스 안에서만 유효). */
+const HITS = new Map();
+
+function memBlocked(key, now) {
+  const rec = HITS.get(key);
+  if (!rec) return null;
+  if (now - rec.at > LOGIN_WINDOW_MS) {
+    HITS.delete(key);
+    return null;
+  }
+  return rec.n >= LOGIN_MAX ? Math.max(1, Math.ceil((rec.at + LOGIN_WINDOW_MS - now) / 1000)) : null;
+}
+
+async function loginBlocked(env, key) {
   const now = Date.now();
-  const rec = HITS.get(ip);
-  if (!rec || now - rec.at > 10 * 60 * 1000) HITS.set(ip, { at: now, n: 1 });
+  const memRetry = memBlocked(key, now);
+  if (memRetry) return { blocked: true, retryAfter: memRetry };
+
+  if (await ensureLoginTable(env)) {
+    try {
+      const row = await env.DB.prepare(
+        `SELECT window_start, count FROM ${LOGIN_TABLE} WHERE ip_hash = ?`
+      ).bind(key).first();
+      if (row) {
+        const start = Number(row.window_start) || 0;
+        const count = Number(row.count) || 0;
+        if (now - start <= LOGIN_WINDOW_MS && count >= LOGIN_MAX) {
+          return { blocked: true, retryAfter: Math.max(1, Math.ceil((start + LOGIN_WINDOW_MS - now) / 1000)) };
+        }
+      }
+    } catch (err) {
+      /* D1 오류 → 인메모리 기록으로만 판단하고 로그인은 막지 않습니다 */
+      console.error("admin login attempts read", err && err.message ? err.message : err);
+    }
+  }
+  return { blocked: false };
+}
+
+async function noteFailure(env, key) {
+  const now = Date.now();
+  const rec = HITS.get(key);
+  if (!rec || now - rec.at > LOGIN_WINDOW_MS) HITS.set(key, { at: now, n: 1 });
   else rec.n++;
   if (HITS.size > 500) HITS.clear();
+
+  /* 이미 한도를 넘긴 IP는 더 세지 않습니다(D1 쓰기 절약). 한도 도달 전까지만 기록합니다. */
+  if (rec && rec.n > LOGIN_MAX && now - rec.at <= LOGIN_WINDOW_MS) return;
+  if (!(await ensureLoginTable(env))) return;
+  try {
+    await env.DB.prepare(
+      `INSERT INTO ${LOGIN_TABLE} (ip_hash, window_start, count, updated_at)
+       VALUES (?, ?, 1, ?)
+       ON CONFLICT(ip_hash) DO UPDATE SET
+         count = CASE WHEN excluded.window_start - ${LOGIN_TABLE}.window_start >= ?
+                      THEN 1 ELSE ${LOGIN_TABLE}.count + 1 END,
+         window_start = CASE WHEN excluded.window_start - ${LOGIN_TABLE}.window_start >= ?
+                             THEN excluded.window_start ELSE ${LOGIN_TABLE}.window_start END,
+         updated_at = excluded.updated_at`
+    ).bind(key, now, now, LOGIN_WINDOW_MS, LOGIN_WINDOW_MS).run();
+
+    /* 오래된 기록은 가끔만 청소합니다(매 요청 DELETE 를 피함) */
+    if (Math.random() < 0.05) {
+      await env.DB.prepare(`DELETE FROM ${LOGIN_TABLE} WHERE updated_at < ?`)
+        .bind(now - 24 * 3600 * 1000)
+        .run()
+        .catch(() => {});
+    }
+  } catch (err) {
+    /* 기록 실패는 로그인 흐름을 막지 않습니다 */
+    console.error("admin login attempts write", err && err.message ? err.message : err);
+  }
+}
+
+async function clearFailures(env, key) {
+  HITS.delete(key);
+  if (!(await ensureLoginTable(env))) return;
+  try {
+    await env.DB.prepare(`DELETE FROM ${LOGIN_TABLE} WHERE ip_hash = ?`).bind(key).run();
+  } catch (err) {
+    console.error("admin login attempts clear", err && err.message ? err.message : err);
+  }
 }
 
 async function handle(context) {
@@ -798,17 +935,27 @@ async function handle(context) {
           configured: false
         });
       }
-      const ip = request.headers.get("cf-connecting-ip") || "unknown";
-      if (tooManyAttempts(ip)) {
-        return fail("too_many", "로그인 시도가 너무 많습니다. 10분 뒤에 다시 시도해 주세요.", 429);
+      const ipKey = await loginKeyOf(request);
+      const gate = await loginBlocked(env, ipKey);
+      if (gate.blocked) {
+        return json(
+          {
+            ok: false,
+            code: "too_many",
+            message: "로그인 시도가 너무 많습니다. 10분 뒤에 다시 시도해 주세요.",
+            retryAfter: gate.retryAfter
+          },
+          429,
+          { "retry-after": String(gate.retryAfter) }
+        );
       }
       const okPass = await passwordOk(env, body.password);
       if (!okPass) {
-        noteFailure(ip);
+        await noteFailure(env, ipKey);
         await new Promise((r) => setTimeout(r, 350));
         return fail("bad_password", "비밀번호가 맞지 않습니다.", 401);
       }
-      HITS.delete(ip);
+      await clearFailures(env, ipKey);
       const remember = body.remember === true;
       const hours = remember ? HOURS_REMEMBER : HOURS_SESSION;
       const token = await makeSession(env, hours);
@@ -965,6 +1112,8 @@ async function handle(context) {
     version: 1
   };
   if (!configured) base.message = ENV_HELP;
+  /* 로그인한 사람에게만 현재 서명 키 출처를 알려 줍니다(값 자체는 노출하지 않음). */
+  if (session) base.sessionKey = sessionSecretSource(env);
 
   if (!action || action === "status") {
     return json(base);
