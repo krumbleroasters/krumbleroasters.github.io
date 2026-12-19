@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-19 — 저수율 85°C vs 추출 후 희석, r/pourover 장비 자성, 스프러지 어워드 후보</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 19일 호. BeanBook이 12월 18일 정리한 저수율 추출 논쟁 — 랜스 헤드릭은 터보샷보다 두 배 굵게 갈고 1:2~1:8 비율, 85°C, 수율 18~19%(OXO 20%)로 SOUP를 뽑고 산미가 세면 물 알칼리도를 50~70ppm으로 올립니다. 제임스 호프만은 OXO에서 SOUP가 12~15% 수율로 나온다며 과소추출로 보고, 20g:160g 농축 추출을 1:2로 희석(37g 브루에 뜨거운 물 74g)해 단맛과 클라리티를 얻습니다. r/pourover에서는 장비병(GAS) 자성 논쟁 — 1천 달러가 넘는 일본 원두 하울 옹호 글에 141점 답글은 이 서브가 비싼 걸 사는 데 집착한다고 꼬집었고, 케멕스·타임모어 S5·구스넥 케틀·저울을 갖추고도 다음 장비를 묻는 글에 72점 답글은 물 화학은 어디 갔냐고 되물었습니다. Sprudge는 제18회 스프러지 어워드 최종 후보를 공개하고 2027년 1월 10일 11:59 PM PST까지 투표를 받습니다 — 모모스커피(부산)가 Notable Roaster·Sustainable Cafe or Coffee Roaster 두 부문, 센터커피(서울)가 Best Design/Packaging 부문에 올랐고, Best Coffee Video/Film 부문에 제임스 호프만의 A Cappuccino You Can Eat과 랜스 헤드릭의 We've Been Wrong About Moka Pots가 후보입니다.</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-18 — CremaLoop Dechaffer, Steric Systems 전자기장 정제, Lelit Elizabeth 3</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
