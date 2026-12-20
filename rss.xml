@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-20 — 드론 모터 휴대용 그라인더 Codale, DF64 vs 스컬프터 064S II, £3 온탭 카페 AUMA</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 20일 호. Codale이 드론에 쓰는 16V 아우터로터 BLDC 모터(피크 100W)를 단 US$229.99 휴대용 전동 그라인더 Motor 100을 내놨습니다. 가장 곱은 클릭 1에서도 라이트 로스트 18g을 1분 41초 동안 멈추지 않고 갈았고, 클릭 10 에스프레소 18g은 49초, 클릭 35 V60 10g은 23초, 소음 71dB, 잔량 0.1g 미만이었습니다. 모터는 드론에 쓰는 아우터로터 BLDC로 같은 부피에서 더 큰 토크를 냅니다. r/espresso 스레드 6곳의 댓글 121개 가운데 102개를 정리한 결과 $399 DF64 Gen 2와 $429 타임모어 스컬프터 064S II(예약 배송 2027년 2월 말) 사이에서 34명이 스컬프터, 6명이 DF64를 추천했습니다. 스컬프터는 조용함과 정전기 억제가, DF64는 18g 10초대 속도와 부품 시장이 강점으로 꼽혔습니다. Qima Coffee 쪽 카페 AUMA는 런던 메릴본에서 에스프레소 머신 없이 탭 4개(house·guest·special·decaf)로 £3 플랫화이트·라떼·카푸치노·코르타도를 팝니다.</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-19 — 저수율 85°C vs 추출 후 희석, r/pourover 장비 자성, 스프러지 어워드 후보</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
