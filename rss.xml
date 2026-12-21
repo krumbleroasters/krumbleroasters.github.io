@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-21 — 초음파 상온 에스프레소(3분·에너지 75%↓), 그라인더 15종 1,040회 벤치마크, DAK 14일 레스팅</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 21일 호. UNSW 시드니 연구팀이 커피 필터 바스켓 옆면에 초음파 진동자를 붙여 물을 끓이지 않고 상온에서 2.5~3분 만에 에스프레소 농도의 커피를 뽑았습니다. 같은 농도(TDS) 기준으로 기존 에스프레소 머신이 쓴 에너지의 24.3%만 써(약 75% 절감) 논문은 Journal of Food Engineering 421권에 실렸고(2026년 6월), 커피를 주 1회 이상 마시는 약 100명 블라인드 테스트에서 에스프레소는 향·맛·쓴맛·전체 선호도에 유의한 차이가 없었으며 필터 커피는 초음파 쪽이 더 선호됐습니다. 9 Bar Benchmark는 수동 9종과 전동 6종 그라인더를 DiFluid Omni 광학 분석기로 1,040회 스캔해 에스프레소 샷간 반복성은 전동 평균 4.5% vs 수동 5.6%(Gevi VelPro 400 2.7%), 푸어오버는 입도 균일도(수동 46.3% vs 전동 52.4%)·스윗스팟(40.6% vs 35.5%)·거친 입자(12.6% vs 16.4%) 모두 수동이 앞섰고 종합 1위는 수동 팀모어 밀라보 M01(3.4% CV)이었습니다. 암스테르담 DAK 커피 로스터스는 12월 15일 재고 15종을 두고 공식 FAQ에서 로스팅일 기준 최소 약 14일 레스팅을 권하며, r/pourover 이용자들은 Cream Donut·Sticky Pudding이 추출이 빨라 버 터치 직전까지 곱게 갈고 Blackberry Dust 2.0은 하리오 스위치 침출을 추천했습니다.</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-20 — 드론 모터 휴대용 그라인더 Codale, DF64 vs 스컬프터 064S II, £3 온탭 카페 AUMA</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
