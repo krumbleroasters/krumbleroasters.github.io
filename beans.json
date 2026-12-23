@@ -2,14 +2,14 @@
 "meta": {
 "title": "국내·일본 유통 생두 산지 카탈로그",
 "note": "국내와 일본에 유통되는 생두의 산지·농장 정보를 정리했습니다. 일본 유통분은 '일본 내 유통'으로 표시합니다. 가격·매입·유통사 정보는 담지 않습니다.",
-"generatedAt": "2026-12-23",
+"generatedAt": "2026-12-24",
 "counts": {
 "beans": 3108,
 "listings": 4180,
 "countries": 39,
-"places": 755,
+"places": 756,
 "regions": 245,
-"farms": 476,
+"farms": 477,
 "jpBeans": 292,
 "auctions": 723,
 "auctionPlaces": 384
@@ -28,14 +28,14 @@
 },
 "coordSource": "Photon/OpenStreetMap (ODbL), 일부 주요 산지는 관리 중심지 좌표로 보정",
 "profileFill": {
-"elevation": 459,
-"harvest": 436,
-"terroir": 438,
-"varieties": 751,
-"processes": 750,
-"flavorProfile": 435,
-"trend": 429,
-"story": 755
+"elevation": 460,
+"harvest": 437,
+"terroir": 439,
+"varieties": 752,
+"processes": 751,
+"flavorProfile": 436,
+"trend": 430,
+"story": 756
 },
 "profileFallback": 58,
 "process": {
@@ -1614,7 +1614,7 @@
 "precision": "region",
 "evidence": "Guji, Oromia Region, Ethiopia",
 "id": "R|에티오피아|구지",
-"beanCount": 34,
+"beanCount": 33,
 "story": "구지는 에티오피아 남부의 고지 산지로, 지난 십여 년 사이 스페셜티 시장에서 가장 많이 회자된 이름입니다. 해발 1,800~2,300m의 화산성 토양과 원생림 사이 소농 밭에서 재래종을 기르고, 체리를 모아 내추럴로 말린 랏이 진한 과즙을 냅니다. 샤키소·우라가·함벨라 같은 작은 행정구역별 랏이 구지 이름을 세계에 알렸습니다.",
 "varieties": "에티오피아 재래종(Heirloom)",
 "processes": "내추럴 비중 높음 · 워시드·허니",
@@ -23878,6 +23878,65 @@
 ],
 "inherited": true
 },
+"photo": {
+"m": "country_fallback",
+"f": "photos/up-sifting-good-beans-from-bad.jpg",
+"g": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sifting_good_beans_from_bad.jpg/960px-Sifting_good_beans_from_bad.jpg",
+"c": {
+"ko": "에티오피아 커피 선별 (국가 대표 사진)",
+"en": "Ethiopia coffee sorting (country representative photo)",
+"ja": "エチオピアのコーヒー選別（代表写真）"
+},
+"a": "DFID - UK Department for International Development",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"s": "commons",
+"p": "https://commons.wikimedia.org/wiki/File:Sifting_good_beans_from_bad.jpg",
+"o": "50% 62%"
+}
+},
+{
+"id": "F|에티오피아|야비토 토메",
+"kind": "farm",
+"country": "에티오피아",
+"name": "야비토 토메",
+"nameEn": "Yabitu Tome (Yabitu Tume)",
+"nameJa": "ヤビトゥ・トメ精製所",
+"lat": 6.0584553,
+"lon": 38.5113947,
+"precision": "region",
+"evidence": "구지 우라가 워레다 야비토 토메 케벨레 · 좌표는 우라가 중심(OSM Uraga)",
+"source": "https://www.belco.fr/en/cafes/012001000100000/tome",
+"alias": [
+"야비토토메",
+"야비토 투메",
+"yabitu tome",
+"yabito tome",
+"yabitu tume",
+"ヤビトゥ・トメ"
+],
+"producer": "우라가 야비토 토메 케벨레 소농 · 오볼레얀(Oboleyan) 건조장",
+"founded": "건조장 2020년 개설(오볼레얀 2018년 설립)",
+"refs": [
+{
+"t": "스테이션·생산자 소개",
+"u": "https://www.belco.fr/en/cafes/012001000100000/tome"
+},
+{
+"t": "지역·가공 소개",
+"u": "https://www.trabocca.com/our-coffees/ethiopia/guji/yabitu-tume/"
+}
+],
+"beanCount": 1,
+"elevation": "1,900~2,300m",
+"harvest": "10월~1월",
+"terroir": "구지 우라가 고지 · 엔셋·아카시아 그늘 · 비옥한 점토질 토양",
+"varieties": "재래종 (Heirloom)",
+"processes": "내추럴 · 워시드",
+"flavorProfile": "베리 · 핵과 · 플로럴 · 블랙티 · 시나몬",
+"trend": "우라가 고지의 높은 밀도와 깨끗한 단맛을 잘 보여 주는 케벨레로, 워싱·건조 스테이션별 분리 랏이 유통됩니다.",
+"story": "에티오피아 구지 존 우라가(Uraga) 워레다의 야비토 토메(Yabitu Tome · Yabitu Tume) 케벨레입니다. 해발 1,900~2,300m 고지의 비옥한 점토질 토양에서 소농들이 엔셋·알비지아·아카시아 그늘 아래 집 근처 작은 밭에 재래종을 가꿉니다. 토메 케벨레 안에는 오볼레얀(Oboleyan) 건조장을 비롯해 지역 소농 체리를 모아 가공하는 스테이션들이 있어, 선별된 체리를 아프리카 건조대에서 천천히 말린 내추럴 랏과 깔끔하게 발효·세척한 워시드 랏이 모두 나옵니다. (좌표는 확인된 우라가 행정 중심 기준입니다.)",
+"profileLevel": "place",
 "photo": {
 "m": "country_fallback",
 "f": "photos/up-sifting-good-beans-from-bad.jpg",
@@ -73905,7 +73964,7 @@
 "히비스커스",
 "시나몬스틱"
 ],
-"placeId": "R|에티오피아|구지",
+"placeId": "F|에티오피아|야비토 토메",
 "listingCount": 2,
 "processId": "natural",
 "processGroup": "natural"
