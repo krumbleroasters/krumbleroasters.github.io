@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-23 — Decent Bengle 홍콩 대면 베타, 댐퍼 개방도 로스팅 화학(LWT), 과일 노트 8,448종 분석(BeanBook)</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 23일 호. Decent Espresso는 Bengle 출시를 약 한 달 미루고 2026년 12월 17일 홍콩 공장 대면 수령 베타를 발표했습니다. 테스트에서 코팅 스틸 물탱크 상당수가 보통 2개월 이상 지나면 녹이 슬어 이미 만든 1,500개를 재활용으로 보내고, Loveramics를 만드는 같은 공장의 100% 포슬린 세라믹 물통(1월 중순 도착)과 산성에 견디는 세라믹 체크밸브 볼로 약 한 달 뒤 무상 교체합니다. 베타는 오크·실버 윙·골드 윙 3색, 홍콩 현장 수령만, 주문 뒤 15일 내 수령, 미수령 시 5% 수수료, 90일 환불, 업그레이드 전 재판매 금지 조건입니다. LWT 263권 120386 논문은 윈난 카티모르 7963을 라이트·다크와 댐퍼 4단계로 8조건 로스팅해, 라이트 로스트에서 댐퍼 개방을 줄이면 카라멜·프루티·그라시·스모키가, 크게 열면 너티·로스티드가 강화된다고 밝혔습니다. SPME-GC-MS로 131종을 동정했고 구아이아콜·푸르푸랄·푸르푸릴 알코올·피라진류가 댐퍼 조건과 밀접했습니다. BeanBook은 2026년 12월 21일 카탈로그에서 미국·유럽 로스터리 341곳의 라이브 원두 8,448종 가운데 5,197종에 과일 노트가 붙은 것을 여덟 계열(Berry·Citrus·Stone fruit·Tropical·Apple &amp; pear·Grape &amp; wine·Melon·Dried fruit)로 정리했습니다.</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-22 — DF54 vs DF64 169달러, Nuova Simonelli C-Automation 확장, JURA J10 Twin 호주 출시</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
