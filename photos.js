@@ -26,10 +26,9 @@
     return l === "en" || l === "ja" ? l : "ko";
   }
   function tr(v) { return (v && (v[lang()] || v.ko)) || ""; }
+  /* HTML 이스케이프는 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+    return window.OCL.escapeHtml(s);
   }
 
   /* 카드 상단 사진 블록. ph = beans.json places[].photo */

@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-89MN0XMENB');
 </script>
+<script src="/shared/core.js?v=20261224a"></script>
 <script>/* 진단용: 페이지에서 난 오류를 메모리에 모아 둡니다 (서버로 보내지 않음) */
 window.__ciErrors = [];
 addEventListener("error", function (e) { window.__ciErrors.push((e.message || "error") + " @ " + (e.filename || "")); });
@@ -1124,10 +1125,9 @@ window.CI_I18N.text = window.CI_I18N.text || {};
   var LS_KEY = "krumble.coffeeLog.records.v1";
   var PREC_LABEL = { farm: "농장 위치", village: "마을 단위", region: "산지 중심", country: "국가 단위", approx: "대략 위치" };
 
+  /* HTML 이스케이프는 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+    return window.OCL.escapeHtml(s);
   }
   function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
   function pad2(n) { return (n < 10 ? "0" : "") + n; }

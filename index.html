@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-89MN0XMENB');
 </script>
+<script src="/shared/core.js?v=20261224a"></script>
 <script>/* 진단용: 페이지에서 난 오류를 메모리에 모아 둡니다 (서버로 보내지 않음) */
 window.__ciErrors = [];
 addEventListener("error", function (e) { window.__ciErrors.push((e.message || "error") + " @ " + (e.filename || "")); });
@@ -1552,7 +1553,7 @@ const state = {
 var PS_ON = false;      // 사진 검색 패널이 시트에 붙어 있는지
 
 const $ = (s, el = document) => el.querySelector(s);
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const esc = (s) => window.OCL.escapeHtml(s);   /* shared/core.js (2026-12-24 모듈화 2단계) */
 const norm = (s) => String(s ?? "").toLowerCase().replace(/[\s·・,.\-_/()]/g, "");
 const qEl = $("#q");
 const sugEl = $("#sugg");

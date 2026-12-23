@@ -8,6 +8,14 @@
  *   { ok:true, source:"fallback", dbBound:false, events:[] } 를 돌려줍니다.
  *   프론트엔드는 이때 coffee-schedule-seed.json 으로 화면을 채웁니다.
  * · 제보는 IP 해시 기준 10분에 5회로 제한합니다(D1 + 인메모리 폴백).
+ * · 본문·포스터는 읽는 단계에서 조기 차단합니다(2026-12-24, 보안 Top 5):
+ *   - 본문은 스트림으로 읽으며 상한(MAX_BODY_BYTES)을 넘기 전에 연결을 끊습니다(413).
+ *   - 포스터 data URL 이 저장 상한(800KB)을 넘으면 다 받기 전에 거부합니다(413 poster_too_large).
+ *   - 예전에는 5MB 까지 받은 뒤 800KB 초과 포스터를 버렸습니다.
+ * · 주요 이상(D1 장애 폴백·쓰기 실패·차단 사유)은 비밀값 없이 JSON 한 줄로 로그를 남깁니다.
+ * · Cloudflare Turnstile 은 TURNSTILE_SECRET_KEY 환경변수가 있을 때만 검증합니다(기본 꺼짐).
+ *   켜는 법: Cloudflare 대시보드에서 Turnstile 위젯을 만들고 Pages 환경변수에 TURNSTILE_SECRET_KEY(비밀),
+ *   competitions.html 의 TURNSTILE_SITE_KEY 상수에 Site Key 를 넣으면 위젯과 서버 검증이 함께 켜집니다.
  * · oncoffeelog.com(GitHub Pages)에서 부를 수 있도록 허용 출처
  *   (oncoffeelog.com · www.oncoffeelog.com · oncoffeelog.pages.dev)에만 CORS 헤더를 붙입니다.
  * · 이 파일에는 비밀값이 없습니다. 저장소에 커밋해도 안전합니다.
@@ -20,9 +28,13 @@ const RATE_WINDOW_MS = 10 * 60 * 1000;   // 10분
 const RATE_MAX = 5;                      // 창당 최대 5회
 const RATE_SALT = "oncoffeelog-coffee-events-v1";
 
-const MAX_BODY_BYTES = 6.5 * 1024 * 1024;   // 5MB 이미지 + JSON 여유
-const MAX_POSTER_BYTES = 5 * 1024 * 1024;   // 입력 검증 상한 (5MB)
-const MAX_STORE_BYTES = 800 * 1024;         // D1 row 보호를 위한 저장 상한 (넘으면 포스터만 버림)
+const MAX_STORE_BYTES = 800 * 1024;         // D1 row 보호를 위한 포스터 저장 상한 (800KB)
+const MAX_POSTER_BYTES = MAX_STORE_BYTES;   // 입력 상한 = 저장 상한 — 넘으면 조기 거부(413)
+/* 본문 상한: 800KB 포스터의 base64(약 1.07MB) + 나머지 필드·JSON 여유 */
+const MAX_BODY_BYTES = Math.ceil((MAX_POSTER_BYTES * 4) / 3) + 128 * 1024;
+/* data URL 이 이 글자 수를 넘으면(공백 제외) 스트림 도중 조기 거부 */
+const POSTER_DATA_CHARS = Math.ceil((MAX_POSTER_BYTES * 4) / 3) + 64;
+const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
 export const CATEGORIES = ["cupping", "competition"];
 export const STATUSES = ["pending", "approved", "rejected"];
@@ -40,6 +52,7 @@ const ALLOWED_ORIGINS = [
 const BASE_HEADERS = {
   "content-type": "application/json; charset=utf-8",
   "x-content-type-options": "nosniff",
+  "x-robots-tag": "noindex, nofollow, noarchive",
   "referrer-policy": "no-referrer"
 };
 
@@ -56,6 +69,42 @@ function fail(code, message, status = 400, extra = {}) {
     status,
     { "cache-control": "no-store" }
   );
+}
+
+/* ────────────────────────── 구조화 로그 (관측성) ──────────────────────────
+ * Cloudflare Workers Logs에서 event·code로 바로 찾을 수 있게 JSON 한 줄로 남깁니다.
+ * 비밀값·토큰·쿠키·IP 원문·이메일은 절대 남기지 않습니다(cf-ray 요청 ID만 참고용). */
+
+function logEvent(level, event, fields) {
+  try {
+    const payload = Object.assign(
+      { ts: new Date().toISOString(), level, api: "coffee-events", event },
+      fields || {}
+    );
+    const line = JSON.stringify(payload);
+    if (level === "error") console.error(line);
+    else if (level === "warn") console.warn(line);
+    else console.log(line);
+  } catch (e) {
+    /* 로그 직렬화 실패가 응답을 깨뜨리지 않게 */
+  }
+}
+
+function errInfo(err) {
+  if (!err) return { errorName: "Error", errorMessage: "unknown" };
+  return {
+    errorName: String(err.name || "Error").slice(0, 40),
+    errorMessage: String(err.message || err).slice(0, 200)
+  };
+}
+
+function rayOf(context) {
+  try {
+    const req = context && context.request;
+    return (req && req.headers && req.headers.get("cf-ray")) || "";
+  } catch (e) {
+    return "";
+  }
 }
 
 /* ────────────────────────── CORS (oncoffeelog.com ↔ pages.dev) ────────────────────────── */
@@ -199,7 +248,7 @@ export function validateEventInput(input, opts = {}) {
     errors.push({
       field: "posterImageUrl",
       message: poster.reason === "size"
-        ? "포스터 이미지가 5MB를 넘습니다. 캡처를 줄여 다시 올려 주세요."
+        ? "포스터 이미지가 800KB를 넘습니다. 캡처를 줄여 다시 올려 주세요."
         : "포스터는 JPG · PNG · WEBP 이미지만 올릴 수 있습니다."
     });
   }
@@ -212,7 +261,8 @@ export function validateEventInput(input, opts = {}) {
 
   if (errors.length) return { ok: false, errors };
 
-  /* 저장 크기 보호: 5MB 까지는 받되, 800KB 를 넘는 data URL 은 저장하지 않습니다 */
+  /* 저장 크기 보호: MAX_POSTER_BYTES(=800KB)를 넘는 data URL 은 cleanPoster 가 이미 거부합니다.
+     이 블록은 그 상수들이 나중에 따로 바뀌어도 저장 상한을 넘기지 않게 하는 이중 방어입니다. */
   let posterImageUrl = poster.value;
   let posterDropped = false;
   if (posterImageUrl && /^data:/i.test(posterImageUrl) && (poster.bytes || 0) > MAX_STORE_BYTES) {
@@ -374,6 +424,7 @@ export async function checkRateLimit(env, ipHash) {
       return { limited: false, remaining: Math.max(0, RATE_MAX - count) };
     } catch (e) {
       /* 테이블이 없거나 D1 오류 → 인메모리로 계속 */
+      logEvent("warn", "rate_limit_d1_failed", Object.assign({ code: "rate_limit_memory_fallback" }, errInfo(e)));
     }
   }
 
@@ -399,11 +450,63 @@ export async function listApproved(env) {
   return rows.map(rowToEvent);
 }
 
+/* 포스터 data URL 이 저장 상한을 넘었는지 원문(JSON 문자열)에서 빠르게 봅니다. */
+const POSTER_FIELD_RE = /"posterImageUrl"\s*:\s*"data:[^"]*/i;
+
+function posterTooLargeInText(text) {
+  const m = POSTER_FIELD_RE.exec(text);
+  if (!m) return false;
+  /* 공백은 cleanPoster 가 허용하는 것이므로 글자 수에서 빼고 셉니다. */
+  return m[0].replace(/\s+/g, "").length > POSTER_DATA_CHARS;
+}
+
+/**
+ * 요청 본문을 스트림으로 읽으며 상한을 넘으면 즉시 중단합니다(2026-12-24, 보안 Top 5).
+ *  · 예전에는 request.text() 로 최대 6.5MB 를 다 읽고 나서 잘라 냈습니다.
+ *  · 800KB 초과 포스터 data URL 이 들어오는 도중이면 나머지를 받지 않고 연결을 끊습니다.
+ *  · request.body 스트림이 없는 환경(단위 테스트 목 등)은 text() 로 읽고 길이를 확인합니다.
+ */
 async function readJsonBody(request) {
   const len = parseInt(request.headers.get("content-length") || "0", 10);
-  if (len && len > MAX_BODY_BYTES) return { tooLarge: true };
-  const text = await request.text();
-  if (text.length > MAX_BODY_BYTES) return { tooLarge: true };
+  if (len && len > MAX_BODY_BYTES) return { tooLarge: true, bytes: len };
+
+  let text = "";
+  if (request.body && typeof request.body.getReader === "function") {
+    const reader = request.body.getReader();
+    const decoder = new TextDecoder();
+    let total = 0;
+    let lastScan = 0;
+    try {
+      for (;;) {
+        const step = await reader.read();
+        if (step.done) break;
+        const piece = step.value instanceof Uint8Array ? step.value : new Uint8Array(step.value);
+        total += piece.byteLength;
+        text += decoder.decode(piece, { stream: true });
+        if (text.length - lastScan >= 16 * 1024) {
+          lastScan = text.length;
+          if (posterTooLargeInText(text)) {
+            try { await reader.cancel(); } catch (e) { /* 무시 */ }
+            return { posterTooLarge: true, bytes: total };
+          }
+        }
+        if (total > MAX_BODY_BYTES) {
+          try { await reader.cancel(); } catch (e) { /* 무시 */ }
+          return { tooLarge: true, bytes: total };
+        }
+      }
+    } catch (e) {
+      return { badStream: true };
+    }
+    text += decoder.decode();
+  } else {
+    text = await request.text();
+    const bytes = new TextEncoder().encode(text).byteLength;
+    if (posterTooLargeInText(text)) return { posterTooLarge: true, bytes };
+    if (bytes > MAX_BODY_BYTES || text.length > MAX_BODY_BYTES) return { tooLarge: true, bytes };
+  }
+
+  if (posterTooLargeInText(text)) return { posterTooLarge: true };
   if (!text) return { data: {} };
   try {
     return { data: JSON.parse(text) };
@@ -412,9 +515,37 @@ async function readJsonBody(request) {
   }
 }
 
+/* ────────────────────────── Cloudflare Turnstile (환경변수 설정 시에만 켜짐) ────────────────────────── */
+
+function turnstileConfigured(env) {
+  return !!(env && typeof env.TURNSTILE_SECRET_KEY === "string" && env.TURNSTILE_SECRET_KEY.length >= 16);
+}
+
+async function verifyTurnstile(env, request, token) {
+  const value = String(token == null ? "" : token).trim();
+  if (!value) return { ok: false, reason: "missing_token" };
+  const form = new FormData();
+  form.append("secret", env.TURNSTILE_SECRET_KEY);
+  form.append("response", value.slice(0, 2048));
+  const ip = clientIp(request);
+  if (ip && ip !== "unknown") form.append("remoteip", ip);
+  try {
+    const res = await fetch(TURNSTILE_VERIFY_URL, { method: "POST", body: form });
+    let data = null;
+    try { data = await res.json(); } catch (e) { data = null; }
+    if (data && data.success === true) return { ok: true };
+    const codes = data && Array.isArray(data["error-codes"]) ? data["error-codes"].join(",") : "verify_failed";
+    return { ok: false, reason: String(codes).slice(0, 120) };
+  } catch (err) {
+    return { ok: false, reason: "network", detail: errInfo(err) };
+  }
+}
+
 async function handleGet(context) {
   const { env } = context;
+  const ray = rayOf(context);
   if (!dbReady(env)) {
+    logEvent("warn", "db_not_bound", { method: "GET", code: "fallback_no_db", ray });
     return json({
       ok: true,
       source: "fallback",
@@ -434,7 +565,7 @@ async function handleGet(context) {
       events
     }, 200, { "cache-control": "public, max-age=60" });
   } catch (err) {
-    console.error("coffee-events GET", err && err.stack ? err.stack : err);
+    logEvent("error", "d1_read_failed", Object.assign({ method: "GET", code: "get_fallback", ray }, errInfo(err)));
     return json({
       ok: true,
       source: "fallback",
@@ -448,21 +579,36 @@ async function handleGet(context) {
 
 async function handlePost(context) {
   const { request, env } = context;
+  const ray = rayOf(context);
 
   const body = await readJsonBody(request);
   if (body.tooLarge) {
-    return fail("too_large", "요청이 너무 큽니다. 포스터는 5MB 이하로 올려 주세요.", 413);
+    logEvent("warn", "body_too_large", { code: "too_large", limit: MAX_BODY_BYTES, bytes: body.bytes || null, ray });
+    return fail("too_large", "요청이 너무 큽니다. 포스터는 800KB 이하로 올려 주세요.", 413);
   }
-  if (body.badJson) return fail("bad_body", "요청 본문이 올바른 JSON이 아닙니다.", 400);
+  if (body.posterTooLarge) {
+    logEvent("warn", "poster_too_large", { code: "poster_too_large", limit: MAX_POSTER_BYTES, bytes: body.bytes || null, ray });
+    return fail("poster_too_large", "포스터 이미지가 800KB를 넘습니다. 캡처를 줄여 다시 올려 주세요.", 413);
+  }
+  if (body.badStream) {
+    logEvent("warn", "body_stream_failed", { code: "bad_body", ray });
+    return fail("bad_body", "요청 본문을 읽지 못했습니다.", 400);
+  }
+  if (body.badJson) {
+    logEvent("warn", "bad_json", { code: "bad_body", ray });
+    return fail("bad_body", "요청 본문이 올바른 JSON이 아닙니다.", 400);
+  }
 
   let ipHash = "unknown";
   try {
     ipHash = await ipHashOf(request);
   } catch (e) {
     ipHash = "fallback";
+    logEvent("warn", "ip_hash_failed", Object.assign({ ray }, errInfo(e)));
   }
   const rate = await checkRateLimit(env, ipHash);
   if (rate.limited) {
+    logEvent("warn", "rate_limited", { code: "rate_limited", retryAfter: rate.retryAfter || 600, ray });
     return json({
       ok: false,
       code: "rate_limited",
@@ -471,11 +617,22 @@ async function handlePost(context) {
     }, 429, { "cache-control": "no-store", "retry-after": String(rate.retryAfter || 600) });
   }
 
+  /* Turnstile: TURNSTILE_SECRET_KEY 가 설정된 배포에서만 토큰을 검증합니다(기본 꺼짐). */
+  if (turnstileConfigured(env)) {
+    const tv = await verifyTurnstile(env, request, body.data && body.data.turnstileToken);
+    if (!tv.ok) {
+      logEvent("warn", "turnstile_failed", { code: "captcha_failed", reason: tv.reason, ray });
+      return fail("captcha_failed", "봇 확인에 실패했습니다. 페이지를 새로고침한 뒤 다시 시도해 주세요.", 403);
+    }
+  }
+
   const checked = validateEventInput(body.data, { trusted: false });
   if (!checked.ok) {
+    logEvent("info", "validation_failed", { code: "invalid", fields: checked.errors.map((e) => e.field), ray });
     return fail("invalid", checked.errors[0].message, 400, { errors: checked.errors });
   }
   if (!dbReady(env)) {
+    logEvent("error", "db_not_bound", { code: "db_not_bound", method: "POST", ray });
     return fail(
       "db_not_bound",
       "지금은 제보를 저장할 수 없습니다(D1 바인딩 전). 관리자에게 알려 주세요.",
@@ -492,6 +649,13 @@ async function handlePost(context) {
       /* id 충돌이면 새 id 로 한 번 더 */
       saved = await insertEvent(env, Object.assign({}, event, { id: newEventId(event.startDate) }), "pending");
     }
+    logEvent("info", "event_created", {
+      eventId: saved.id,
+      category: saved.category,
+      status: "pending",
+      posterDropped: checked.posterDropped === true,
+      ray
+    });
     return json({
       ok: true,
       id: saved.id,
@@ -501,9 +665,14 @@ async function handlePost(context) {
       remaining: rate.remaining
     }, 201, { "cache-control": "no-store" });
   } catch (err) {
-    console.error("coffee-events POST", err && err.stack ? err.stack : err);
     const msg = String((err && err.message) || "");
-    if (/no such table|no such column/i.test(msg)) {
+    const noTable = /no such table|no such column/i.test(msg);
+    logEvent(
+      "error",
+      noTable ? "d1_table_missing" : "d1_write_failed",
+      Object.assign({ code: noTable ? "db_not_ready" : "db_error", ray }, errInfo(err))
+    );
+    if (noTable) {
       return fail(
         "db_not_ready",
         "지금은 제보를 저장할 수 없습니다(coffee_events 테이블 준비 전). 관리자에게 알려 주세요.",
@@ -520,13 +689,18 @@ async function handlePost(context) {
 
 export async function onRequest(context) {
   const request = context.request;
-  const method = String(request.method || "GET").toUpperCase();
-  if (method === "OPTIONS") return preflight(request);
+  try {
+    const method = String(request.method || "GET").toUpperCase();
+    if (method === "OPTIONS") return preflight(request);
 
-  let response;
-  if (method === "GET" || method === "HEAD") response = await handleGet(context);
-  else if (method === "POST") response = await handlePost(context);
-  else response = fail("method_not_allowed", "GET 또는 POST만 사용할 수 있습니다.", 405, { allow: "GET, HEAD, POST, OPTIONS" });
+    let response;
+    if (method === "GET" || method === "HEAD") response = await handleGet(context);
+    else if (method === "POST") response = await handlePost(context);
+    else response = fail("method_not_allowed", "GET 또는 POST만 사용할 수 있습니다.", 405, { allow: "GET, HEAD, POST, OPTIONS" });
 
-  return withCors(request, response);
+    return withCors(request, response);
+  } catch (err) {
+    logEvent("error", "unhandled_error", Object.assign({ ray: rayOf(context) }, errInfo(err)));
+    return withCors(request, fail("server_error", "서버에서 처리하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", 500));
+  }
 }

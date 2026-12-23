@@ -865,12 +865,11 @@
     }
   }
 
+  /* HTML 이스케이프는 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+    return window.OCL.escapeHtml(s);
   }
-  function escAttr(s) { return esc(s); }
+  function escAttr(s) { return window.OCL.escapeAttr(s); }
 
   /* 버튼 상태 동기화 (기록 0건이면 비활성 + 안내) */
   function sync() {

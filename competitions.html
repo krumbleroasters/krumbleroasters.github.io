@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-89MN0XMENB');
 </script>
+<script src="/shared/core.js?v=20261224a"></script>
 <script>/* 진단용: 페이지에서 난 오류를 메모리에 모아 둡니다 (서버로 보내지 않음) */
 window.__ciErrors = [];
 addEventListener("error", function (e) { window.__ciErrors.push((e.message || "error") + " @ " + (e.filename || "")); });
@@ -237,6 +238,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       </div>
 
       <div class="sheet-foot" id="footSubmit">
+        <div id="turnstileBox" hidden style="display:flex;justify-content:center;margin:0 0 10px"></div>
         <button type="submit" class="primarybtn" id="btnSubmit">등록 요청</button>
         <p class="submit-note" id="submitNote" role="status" aria-live="polite"></p>
         <p class="sheet-note">등록 요청은 바로 공개되지 않고 <b>검수 대기(pending)</b>로 접수됩니다. 관리자 승인 후 달력에 반영됩니다.</p>
@@ -292,7 +294,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
 <script src="i18n-data.js?v=20261215a"></script>
 <script src="i18n-pages.js?v=20261209a"></script>
-<script src="i18n-places.js?v=20261216c"></script>
+<script src="i18n-extras.js?v=20261224a"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>
 <script src="i18n-competitions.js?v=20261210a"></script>
 <script src="i18n.js?v=20261205a"></script>
@@ -320,6 +322,45 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     return "/api/coffee-events";
   })();
   var SEED = "coffee-schedule-seed.json";
+
+  /* Cloudflare Turnstile (선택, 기본 꺼짐) — 2026-12-24 보안 Top 5
+     서버(functions/api/coffee-events.js)는 Pages 환경변수 TURNSTILE_SECRET_KEY 가 있을 때만 토큰을 검증합니다.
+     켜는 법: Cloudflare 대시보드 → Turnstile 에서 위젯을 만들고 Site Key 를 아래에, Secret Key 를
+     Pages 환경변수(TURNSTILE_SECRET_KEY)에 넣으면 위젯과 서버 검증이 함께 켜집니다.
+     빈 문자열이면 턴스타일 스크립트를 불러오지 않고 지금처럼 동작합니다. */
+  var TURNSTILE_SITE_KEY = "";
+  var turnstileWidget = null;
+  var turnstileToken = "";
+
+  function turnstileLoad() {
+    if (!TURNSTILE_SITE_KEY) return;
+    var box = document.getElementById("turnstileBox");
+    if (!box) return;
+    box.hidden = false;
+    function render() {
+      if (!window.turnstile || turnstileWidget !== null) return;
+      turnstileWidget = window.turnstile.render(box, {
+        sitekey: TURNSTILE_SITE_KEY,
+        callback: function (token) { turnstileToken = token || ""; },
+        "expired-callback": function () { turnstileToken = ""; },
+        "error-callback": function () { turnstileToken = ""; }
+      });
+    }
+    if (window.turnstile) { render(); return; }
+    var s = document.createElement("script");
+    s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    s.async = true;
+    s.defer = true;
+    s.onload = render;
+    document.head.appendChild(s);
+  }
+
+  function turnstileReset() {
+    turnstileToken = "";
+    if (turnstileWidget !== null && window.turnstile && window.turnstile.reset) {
+      try { window.turnstile.reset(turnstileWidget); } catch (e) { /* 무시 */ }
+    }
+  }
 
   /* 권역 구분 — 2026-12 개편: 서울 구 단위 묶음을 없애고 시·도 권역으로 통일했습니다 */
   var DISTRICTS = ["서울", "경기", "강원", "충청", "전라", "경상", "제주", "온라인"];
@@ -362,14 +403,12 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   var EVENTS = [];     // 승인 + 형식 정리된 일정
   var SOURCE = null;   // "db" | "seed" | "none"
 
+  /* HTML 이스케이프·URL 검증은 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(s) {
-    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    return window.OCL.escapeHtml(s);
   }
   function safeUrl(u) {
-    try {
-      var url = new URL(String(u || ""));
-      return (url.protocol === "http:" || url.protocol === "https:") ? url.href : "";
-    } catch (e) { return ""; }
+    return window.OCL.sanitizeUrl(u);
   }
 
   /* ---------- 필터 ---------- */
@@ -705,6 +744,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     lastFocus = document.activeElement;
     mask.hidden = false;
     document.body.style.overflow = "hidden";
+    turnstileLoad();
     setTimeout(function () { document.getElementById("btnClose").focus(); }, 40);
   }
   function closeSheet() {
@@ -1269,7 +1309,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
       fee: v("f-fee"),
       tags: v("f-tags").split(/[,，]/).map(function (t) { return t.trim(); }).filter(Boolean).slice(0, 4),
       applyUrl: safeUrl(v("f-applyUrl")),
-      posterImageUrl: posterData || ""
+      posterImageUrl: posterData || "",
+      turnstileToken: TURNSTILE_SITE_KEY ? turnstileToken : ""
     };
   }
 
@@ -1277,6 +1318,10 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     e.preventDefault();
     var payload = collect();
     if (!payload) return;
+    if (TURNSTILE_SITE_KEY && !turnstileToken) {
+      note("봇 확인을 먼저 통과해 주세요. 확인이 끝나면 다시 눌러 주세요.");
+      return;
+    }
 
     var btn = document.getElementById("btnSubmit");
     btn.disabled = true;
@@ -1344,6 +1389,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     fileMsg.style.display = "none";
     fileEl.value = "";
     pickedFile = null; posterData = "";
+    turnstileReset();
     document.getElementById("ocrBox").hidden = true;
     document.getElementById("ocrHint").hidden = true;
     note("", false);

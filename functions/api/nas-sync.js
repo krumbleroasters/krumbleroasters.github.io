@@ -60,6 +60,15 @@ function fail(code, message, status = 400, extra) {
   return json(Object.assign({ ok: false, code, message }, extra || {}), status);
 }
 
+/* 구조화 보안 로그(2026-12-24, 보안 Top 5) — Bearer 토큰·쿠키·IP 원문은 절대 남기지 않습니다. */
+function auditLog(event, fields) {
+  try {
+    console.warn(JSON.stringify(Object.assign({ ts: new Date().toISOString(), level: "warn", api: "nas-sync", event }, fields || {})));
+  } catch (e) {
+    /* 로그 직렬화 실패가 응답을 깨지 않게 */
+  }
+}
+
 /* ────────────────────────── 공용 도우미 ────────────────────────── */
 
 function dbReady(env) {
@@ -591,7 +600,10 @@ async function handleGet(context) {
   let auth = "";
   if (await tokenMatches(env, bearerOf(request))) auth = "bearer";
   else if (await readAdminSession(env, request)) auth = "session";
-  if (!auth) return fail("unauthorized", "인증이 필요합니다.", 401);
+  if (!auth) {
+    auditLog("auth_failed", { code: "unauthorized", method: "GET", ray: request.headers.get("cf-ray") || "" });
+    return fail("unauthorized", "인증이 필요합니다.", 401);
+  }
 
   const url = new URL(request.url);
   const limitRaw = parseInt(url.searchParams.get("limit") || "", 10);
@@ -681,6 +693,7 @@ async function handlePost(context) {
   }
 
   if (!(await tokenMatches(env, bearerOf(request)))) {
+    auditLog("auth_failed", { code: "unauthorized", method: "POST", ray: request.headers.get("cf-ray") || "" });
     return fail("unauthorized", "인증이 필요합니다.", 401);
   }
 
@@ -692,6 +705,7 @@ async function handlePost(context) {
   }
   const rate = await rateCheck(env, key);
   if (rate.limited) {
+    auditLog("rate_limited", { code: "rate_limited", method: "POST", retryAfter: rate.retryAfter || 60, ray: request.headers.get("cf-ray") || "" });
     return json(
       {
         ok: false,

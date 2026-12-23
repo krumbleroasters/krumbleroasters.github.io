@@ -71,6 +71,15 @@ function fail(code, message, status = 400, extra) {
   return json(Object.assign({ ok: false, code, message }, extra || {}), status);
 }
 
+/* 구조화 보안 로그(2026-12-24, 보안 Top 5) — 비밀번호·쿠키·토큰·IP 원문은 절대 남기지 않습니다. */
+function auditLog(event, fields) {
+  try {
+    console.warn(JSON.stringify(Object.assign({ ts: new Date().toISOString(), level: "warn", api: "admin", event }, fields || {})));
+  } catch (e) {
+    /* 로그 직렬화 실패가 응답을 깨지 않게 */
+  }
+}
+
 /* ────────────────────────── 암호 도우미 ────────────────────────── */
 
 const enc = new TextEncoder();
@@ -1114,6 +1123,7 @@ async function clearFailures(env, key) {
 async function handle(context) {
   const { request, env } = context;
   const url = new URL(request.url);
+  const ray = request.headers.get("cf-ray") || "";
   const missing = missingEnv(env);
   const configured = missing.length === 0;
   const rawMethod = request.method.toUpperCase();
@@ -1126,8 +1136,12 @@ async function handle(context) {
 
   if (method === "POST") {
     const gate = checkPostSource(request, url);
-    if (!gate.ok) return fail(gate.code, gate.message, 403);
+    if (!gate.ok) {
+      auditLog("post_source_rejected", { code: gate.code, ray });
+      return fail(gate.code, gate.message, 403);
+    }
     if (!isJsonContentType(request)) {
+      auditLog("post_content_type_rejected", { code: "bad_content_type", ray });
       return fail("bad_content_type", "Content-Type: application/json 인 요청만 받습니다.", 415);
     }
   }
@@ -1142,6 +1156,7 @@ async function handle(context) {
 
     if (act === "login") {
       if (!configured) {
+        auditLog("login_unavailable", { code: "env_missing", missing: missing.join(","), ray });
         return json({
           ok: false,
           code: "env_missing",
@@ -1153,6 +1168,7 @@ async function handle(context) {
       const ipKey = await loginKeyOf(request);
       const gate = await loginBlocked(env, ipKey);
       if (gate.blocked) {
+        auditLog("login_rate_limited", { code: "too_many", retryAfter: gate.retryAfter, ray });
         return json(
           {
             ok: false,
@@ -1167,6 +1183,7 @@ async function handle(context) {
       const okPass = await passwordOk(env, body.password);
       if (!okPass) {
         await noteFailure(env, ipKey);
+        auditLog("login_failed", { code: "bad_password", ray });
         await new Promise((r) => setTimeout(r, 350));
         return fail("bad_password", "비밀번호가 맞지 않습니다.", 401);
       }
@@ -1205,12 +1222,16 @@ async function handle(context) {
       return json({ ok: false, code: "env_missing", message: ENV_HELP, missing, configured: false });
     }
     const auth = await readSession(env, request);
-    if (!auth) return fail("unauthorized", "로그인이 필요합니다.", 401);
+    if (!auth) {
+      auditLog("auth_failed", { code: "unauthorized", action: act, ray });
+      return fail("unauthorized", "로그인이 필요합니다.", 401);
+    }
 
     /* 세션에 묶인 CSRF 토큰 — GET 상태/로그인 응답의 csrfToken 과 X-CSRF-Token 헤더가 같아야 합니다. */
     const csrfExpected = await csrfTokenFor(env, auth.payload);
     const csrfGiven = request.headers.get("x-csrf-token") || "";
     if (!csrfGiven || !safeEqual(csrfGiven, csrfExpected)) {
+      auditLog("csrf_failed", { code: "bad_csrf", action: act, ray });
       return fail("bad_csrf", "보안 토큰(X-CSRF-Token)이 없거나 맞지 않습니다. 페이지를 새로고침한 뒤 다시 시도해 주세요.", 403);
     }
 

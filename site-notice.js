@@ -54,11 +54,12 @@
     var label = b.link && b.link.label ? String(b.link.label) : "";
 
     var body;
-    if (linkUrl && linkUrl.indexOf("http") !== 0 && linkUrl.charAt(0) !== "/") linkUrl = "";
+    /* http(s) 절대 주소 또는 사이트 내 상대 경로만 허용(javascript: 등 차단) — shared/core.js */
+    linkUrl = window.OCL.sanitizeUrl(linkUrl, { allowRelative: true });
     if (linkUrl) {
       body = document.createElement("a");
       body.href = linkUrl;
-      if (linkUrl.indexOf("http") === 0) { body.target = "_blank"; body.rel = "noopener"; }
+      if (/^https?:/i.test(linkUrl)) { body.target = "_blank"; body.rel = "noopener"; }
       body.style.cssText = "color:inherit;text-decoration:none;display:block;flex:1;min-width:0";
       body.innerHTML = '<span>' + esc(text) + "</span>" +
         (label ? ' <span style="text-decoration:underline;white-space:nowrap">' + esc(label) + " →</span>" : "");
@@ -87,10 +88,9 @@
     else if (document.body) document.body.insertBefore(el, document.body.firstChild);
   }
 
+  /* HTML 이스케이프는 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(s) {
-    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+    return window.OCL.escapeHtml(s);
   }
 
   function boot() {

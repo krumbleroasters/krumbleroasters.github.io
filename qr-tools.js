@@ -220,10 +220,9 @@
   }
 
   /* ── 유틸 ─────────────────────────────────────────────────────── */
+  /* HTML 이스케이프는 shared/core.js 한 곳에 있습니다(2026-12-24 모듈화 2단계). */
   function esc(v) {
-    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
+    return window.OCL.escapeHtml(v);
   }
 
   function fileSafe(v) {
