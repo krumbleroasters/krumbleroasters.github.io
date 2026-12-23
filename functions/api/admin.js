@@ -14,9 +14,16 @@
  * ADMIN_PASSWORD 또는 ADMIN_PASSWORD_HASH, GITHUB_TOKEN, (선택) SESSION_SECRET
  * 이 파일에는 어떤 비밀값도 들어 있지 않습니다. 저장소에 커밋해도 안전합니다.
  *
- * 세션 서명 키: SESSION_SECRET(16자 이상)이 있으면 그것만 쓰고, 없으면 예전처럼
- * ADMIN_PASSWORD(_HASH)에서 파생합니다. 나중에 SESSION_SECRET을 켜도 그 전에 발급한
- * 쿠키가 끊기지 않도록 검증할 때만 파생 키를 한 번 더 봅니다.
+ * 세션 서명 키: SESSION_SECRET(16자 이상)이 있으면 그것을, 없으면 ADMIN_PASSWORD(_HASH)에서
+ * 파생한 키를 씁니다. 쿠키 payload 에는 서명 키 식별자(kid)와 세션 버전(tv)이 들어가고,
+ * 인증할 때마다 D1 admin_meta 의 현재 session_version 과 비교합니다.
+ *   · 환경변수 비밀번호가 바뀌면 password_fingerprint 불일치를 감지해 session_version 을 올려
+ *     기존 세션을 모두 무효화합니다.
+ *   · 로그아웃하면 session_version 을 올려 서버 쪽에서도 세션을 폐기합니다(전체 세션 폐기).
+ *   · POST 는 Origin(또는 Sec-Fetch-Site: same-origin + Referer) 정확 일치 + JSON Content-Type +
+ *     세션에 묶인 X-CSRF-Token 을 모두 만족해야 합니다.
+ *   · 이전 형식(v:1, kid·tv 없음) 쿠키와 비밀번호 파생 키로 서명된 옛 쿠키는 받지 않습니다.
+ *     SESSION_SECRET 을 처음 켤 때·이 보안 패치 배포 때 한 번 다시 로그인하면 됩니다.
  *
  * 로그인 시도 제한: IP 해시 기준 10분에 8회. D1(env.DB) 테이블 admin_login_attempts 에
  * 남겨 Worker가 재시작돼도 유지하고, D1 이 없거나 오류가 나면 인메모리 기록으로 계속합니다.
@@ -35,6 +42,10 @@ const COOKIE_NAME = "ci_admin";
 const HOURS_SESSION = 12;
 const HOURS_REMEMBER = 24 * 30;
 const MAX_BODY_BYTES = 512 * 1024;
+const SESSION_VERSION = 2;           // 쿠키 payload 형식 버전(v:1 이전 쿠키는 받지 않음)
+const META_TABLE = "admin_meta";     // D1: 세션 버전(session_version)·비밀번호 지문(password_fingerprint)
+const TV_KEY = "session_version";
+const PW_FP_KEY = "password_fingerprint";
 
 const DEFAULT_REPO = "krumbleroasters/krumbleroasters.github.io";
 const DEFAULT_BRANCH = "main";
@@ -127,19 +138,28 @@ function sessionSecretSource(env) {
 function sessionSecret(env) {
   const direct = env && env.SESSION_SECRET ? String(env.SESSION_SECRET) : "";
   if (direct.length >= 16) return "s1:" + direct;
-  // SESSION_SECRET가 없으면 비밀번호(또는 해시)에서 파생합니다.
+  // SESSION_SECRET가 없거나 16자 미만이면 비밀번호(또는 해시)에서 파생합니다.
   const base = (env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "";
   return "d1:oncoffeelog-admin-session:" + String(base);
 }
 
+const KID_CACHE = new Map();
+
 /**
- * SESSION_SECRET 을 나중에 켰을 때, 그 전에 비밀번호 파생 키로 서명한 세션이
- * 한 번에 끊기지 않도록 검증에만 쓰는 예전 키입니다. 서명은 항상 새 키로 합니다.
+ * 서명 키 식별자(kid) — 쿠키 payload 에 함께 담고 검증할 때 현재 키의 kid 와 비교합니다.
+ * 키 회전(SESSION_SECRET 켜기·교체, 비밀번호 파생 키 변경) 시 값이 달라져 옛 쿠키가 거부됩니다.
+ * 비밀값 원문이 드러나지 않도록 키 재료의 SHA-256 지문 앞 12자리만 씁니다.
  */
-function legacySessionSecret(env) {
-  if (sessionSecretSource(env) !== "env") return "";
-  const base = (env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "";
-  return base ? "d1:oncoffeelog-admin-session:" + String(base) : "";
+async function sessionKeyId(env) {
+  const material = sessionSecret(env);
+  const hit = KID_CACHE.get(material);
+  if (hit) return hit;
+  const digest = await crypto.subtle.digest("SHA-256", enc.encode("oncoffeelog-session-kid-v1:" + material));
+  const hex = Array.from(new Uint8Array(digest)).slice(0, 6).map((b) => b.toString(16).padStart(2, "0")).join("");
+  const kid = (sessionSecretSource(env) === "env" ? "e" : "p") + "-" + hex;
+  if (KID_CACHE.size > 20) KID_CACHE.clear();
+  KID_CACHE.set(material, kid);
+  return kid;
 }
 
 async function passwordOk(env, input) {
@@ -181,8 +201,29 @@ function getCookie(request, name) {
   return "";
 }
 
-async function makeSession(env, hours) {
-  const payload = b64url(enc.encode(JSON.stringify({ u: "admin", v: 1, exp: Date.now() + hours * 3600 * 1000 })));
+function cookieParts(raw) {
+  const dot = String(raw || "").lastIndexOf(".");
+  if (dot <= 0) return null;
+  return { payload: raw.slice(0, dot), sig: raw.slice(dot + 1) };
+}
+
+/** 세션 쿠키 payload 에 묶인 CSRF 토큰(X-CSRF-Token). 로그인마다 payload 가 새로워집니다. */
+async function csrfTokenFor(env, payload) {
+  return hmac(sessionSecret(env), "csrf-v1:" + String(payload || ""));
+}
+
+async function makeSession(env, hours, tv) {
+  const now = Date.now();
+  const data = {
+    u: "admin",
+    v: SESSION_VERSION,
+    kid: await sessionKeyId(env),
+    tv: Number(tv) || 1,
+    iat: now,
+    exp: now + hours * 3600 * 1000,
+    n: b64url(crypto.getRandomValues(new Uint8Array(12)))
+  };
+  const payload = b64url(enc.encode(JSON.stringify(data)));
   const sig = await hmac(sessionSecret(env), payload);
   return payload + "." + sig;
 }
@@ -199,26 +240,159 @@ function sessionCookie(value, maxAgeSeconds, secure) {
   return bits.join("; ");
 }
 
+/** 서명·만료·kid 를 확인하고 D1 의 현재 세션 버전(tv)과 대조합니다. 통과하면 { session, payload }. */
 async function readSession(env, request) {
   const raw = getCookie(request, COOKIE_NAME);
   if (!raw) return null;
-  const dot = raw.lastIndexOf(".");
-  if (dot <= 0) return null;
-  const payload = raw.slice(0, dot);
-  const sig = raw.slice(dot + 1);
-  let ok = safeEqual(sig, await hmac(sessionSecret(env), payload));
-  if (!ok) {
-    const legacy = legacySessionSecret(env);
-    if (legacy) ok = safeEqual(sig, await hmac(legacy, payload));
-  }
-  if (!ok) return null;
+  const parts = cookieParts(raw);
+  if (!parts) return null;
+  const expected = await hmac(sessionSecret(env), parts.payload);
+  if (!safeEqual(parts.sig, expected)) return null;
+  let data;
   try {
-    const data = JSON.parse(dec.decode(unb64url(payload)));
-    if (!data || typeof data.exp !== "number" || data.exp < Date.now()) return null;
-    return data;
+    data = JSON.parse(dec.decode(unb64url(parts.payload)));
   } catch (e) {
     return null;
   }
+  if (!data || data.u !== "admin" || data.v !== SESSION_VERSION) return null;
+  if (typeof data.exp !== "number" || data.exp < Date.now()) return null;
+  if (!Number.isInteger(data.tv) || data.tv < 1) return null;
+  if (data.kid !== (await sessionKeyId(env))) return null;
+  const state = await syncSessionState(env);
+  if (state.source === "d1") {
+    /* D1 의 현재 세션 버전과 정확히 같아야 합니다(비밀번호 변경·로그아웃 시 올라감). */
+    if (state.tv !== data.tv) return null;
+  } else if (state.revokedBelow && data.tv < state.revokedBelow) {
+    /* D1 을 못 쓸 때: 이 인스턴스에서 폐기한 버전보다 오래된 쿠키는 거부합니다.
+       새 인스턴스는 D1 이 없으면 지난 폐기 기록을 모르므로, 막히지 않도록 통과시킵니다. */
+    return null;
+  }
+  return { session: data, payload: parts.payload };
+}
+
+/* ────────────────────────── 세션 버전·비밀번호 지문 (D1 admin_meta) ────────────────────────── */
+
+/** D1 을 쓸 수 없을 때만 쓰는 인메모리 대체 버전(인스턴스 안에서만 유효). */
+let MEM_TV = 1;
+let MEM_REVOKED_BELOW = 0;
+
+let META_TABLE_READY = null;
+
+/** admin_meta 테이블을 한 번만 준비합니다. 실패하면 기억해 두지 않고 다음번에 다시 시도합니다. */
+function ensureMetaTable(env) {
+  if (!dbReady(env)) return Promise.resolve(false);
+  if (!META_TABLE_READY) {
+    try {
+      META_TABLE_READY = env.DB.prepare(
+        `CREATE TABLE IF NOT EXISTS ${META_TABLE} (
+           key        TEXT PRIMARY KEY,
+           value      TEXT NOT NULL,
+           updated_at INTEGER NOT NULL
+         )`
+      )
+        .run()
+        .then(() => true)
+        .catch((err) => {
+          console.error("admin meta table", err && err.message ? err.message : err);
+          META_TABLE_READY = null;
+          return false;
+        });
+    } catch (err) {
+      console.error("admin meta table (sync)", err && err.message ? err.message : err);
+      return Promise.resolve(false);
+    }
+  }
+  return META_TABLE_READY;
+}
+
+/** session_version · password_fingerprint 를 읽습니다. D1 을 못 쓰면 null. */
+async function metaRead(env) {
+  if (!(await ensureMetaTable(env))) return null;
+  try {
+    const res = await env.DB.prepare(`SELECT key, value FROM ${META_TABLE} WHERE key IN (?, ?)`)
+      .bind(TV_KEY, PW_FP_KEY)
+      .all();
+    const out = {};
+    for (const row of (res && res.results) || []) out[String(row.key)] = String(row.value);
+    return out;
+  } catch (err) {
+    console.error("admin meta read", err && err.message ? err.message : err);
+    return null;
+  }
+}
+
+async function metaWrite(env, key, value) {
+  if (!(await ensureMetaTable(env))) return false;
+  try {
+    await env.DB.prepare(
+      `INSERT INTO ${META_TABLE} (key, value, updated_at) VALUES (?, ?, ?)
+       ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`
+    )
+      .bind(key, String(value), Date.now())
+      .run();
+    return true;
+  } catch (err) {
+    console.error("admin meta write", err && err.message ? err.message : err);
+    return false;
+  }
+}
+
+/** ADMIN_PASSWORD(_HASH) 지문 — 비밀번호 원문을 저장하지 않도록 서명 키로 HMAC 합니다. */
+async function passwordFingerprint(env) {
+  const base = String((env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "");
+  return hmac(sessionSecret(env), "oncoffeelog-pwfp-v1:" + base);
+}
+
+/**
+ * 현재 세션 버전(tv)을 구하고, 그 사이 환경변수 비밀번호가 바뀌었으면 버전을 올려
+ * 기존 세션을 즉시 무효화합니다. D1 이 없으면 인메모리 버전으로 대체합니다.
+ */
+async function syncSessionState(env) {
+  const fp = await passwordFingerprint(env);
+  const meta = await metaRead(env);
+  if (!meta) return { tv: MEM_TV, source: "memory", revokedBelow: MEM_REVOKED_BELOW };
+
+  let tv = parseInt(meta[TV_KEY], 10);
+  const hasTv = Number.isInteger(tv) && tv >= 1;
+  if (!hasTv) tv = 1;
+  const storedFp = meta[PW_FP_KEY] || "";
+
+  if (!storedFp) {
+    /* 처음 쓰는 DB(또는 이 기능을 켠 첫 요청): 지금 비밀번호를 지문으로 남깁니다. 기존 세션은 유지됩니다. */
+    if (!hasTv) await metaWrite(env, TV_KEY, "1");
+    await metaWrite(env, PW_FP_KEY, fp);
+  } else if (storedFp !== fp) {
+    /* 비밀번호가 바뀜 → 버전 +1. 버전 저장에 성공했을 때만 지문을 갱신해, 실패하면 다음 요청에 다시 시도합니다. */
+    const next = tv + 1;
+    if (await metaWrite(env, TV_KEY, String(next))) {
+      tv = next;
+      await metaWrite(env, PW_FP_KEY, fp);
+      console.log("admin session_version bumped to " + tv + " (password changed)");
+    }
+  } else if (!hasTv) {
+    await metaWrite(env, TV_KEY, String(tv));
+  }
+
+  MEM_TV = tv;
+  MEM_REVOKED_BELOW = 0;
+  return { tv, source: "d1" };
+}
+
+/** 로그아웃 등 서버 쪽 전체 세션 폐기 — 버전을 1 올려 지금까지 발급한 관리자 쿠키를 모두 무효화합니다. */
+async function bumpSessionVersion(env) {
+  const meta = await metaRead(env);
+  if (!meta) {
+    MEM_TV += 1;
+    MEM_REVOKED_BELOW = MEM_TV;
+    return MEM_TV;
+  }
+  let tv = parseInt(meta[TV_KEY], 10);
+  if (!Number.isInteger(tv) || tv < 1) tv = 1;
+  const next = tv + 1;
+  const ok = await metaWrite(env, TV_KEY, String(next));
+  MEM_TV = ok ? next : MEM_TV + 1;
+  MEM_REVOKED_BELOW = 0;
+  return MEM_TV;
 }
 
 /* ────────────────────────── 환경변수 ────────────────────────── */
@@ -766,6 +940,46 @@ async function bodyJson(request) {
   }
 }
 
+/* ────────────────────────── POST 출처·Content-Type 검증 ────────────────────────── */
+
+/**
+ * 상태를 바꾸는 POST 는 같은 출처(관리자 화면)에서만 받습니다.
+ *  · Origin 이 있으면 요청 URL 의 origin 과 정확히 같아야 합니다.
+ *  · Sec-Fetch-Site 가 있으면 same-origin 만 허용합니다(none · same-site · cross-site 거부).
+ *  · Origin 이 빠진 경우는 Sec-Fetch-Site: same-origin 과 같은 출처 Referer 가 둘 다 있을 때만 통과합니다.
+ *    (브라우저의 같은 출처 fetch 는 POST 에 Origin 을 붙입니다. 셋 다 없는 스크립트·도구 요청은 거부합니다.)
+ */
+function checkPostSource(request, url) {
+  const origin = request.headers.get("origin");
+  const fetchSite = String(request.headers.get("sec-fetch-site") || "").trim().toLowerCase();
+  if (fetchSite && fetchSite !== "same-origin") {
+    return { ok: false, code: "bad_fetch_site", message: "허용되지 않은 출처(Sec-Fetch-Site)에서의 요청입니다." };
+  }
+  if (origin) {
+    if (origin !== url.origin) {
+      return { ok: false, code: "bad_origin", message: "허용되지 않은 출처에서의 요청입니다." };
+    }
+    return { ok: true };
+  }
+  if (fetchSite === "same-origin" && sameOriginReferer(request, url)) return { ok: true };
+  return { ok: false, code: "missing_origin", message: "출처(Origin) 정보가 없는 요청은 허용하지 않습니다." };
+}
+
+function sameOriginReferer(request, url) {
+  const ref = request.headers.get("referer") || "";
+  if (!ref) return false;
+  try {
+    return new URL(ref).origin === url.origin;
+  } catch (e) {
+    return false;
+  }
+}
+
+function isJsonContentType(request) {
+  const ct = String(request.headers.get("content-type") || "").split(";")[0].trim().toLowerCase();
+  return ct === "application/json";
+}
+
 /* ────────────────────────── 로그인 시도 제한 ────────────────────────── */
 
 const LOGIN_TABLE = "admin_login_attempts";
@@ -911,9 +1125,10 @@ async function handle(context) {
   }
 
   if (method === "POST") {
-    const origin = request.headers.get("origin");
-    if (origin && origin !== url.origin) {
-      return fail("bad_origin", "허용되지 않은 출처에서의 요청입니다.", 403);
+    const gate = checkPostSource(request, url);
+    if (!gate.ok) return fail(gate.code, gate.message, 403);
+    if (!isJsonContentType(request)) {
+      return fail("bad_content_type", "Content-Type: application/json 인 요청만 받습니다.", 415);
     }
   }
 
@@ -958,16 +1173,29 @@ async function handle(context) {
       await clearFailures(env, ipKey);
       const remember = body.remember === true;
       const hours = remember ? HOURS_REMEMBER : HOURS_SESSION;
-      const token = await makeSession(env, hours);
+      const state = await syncSessionState(env);
+      const token = await makeSession(env, hours, state.tv);
+      const parts = cookieParts(token);
+      const csrfToken = await csrfTokenFor(env, parts ? parts.payload : "");
       return json(
-        { ok: true, authed: true, expiresIn: hours * 3600, remember },
+        { ok: true, authed: true, expiresIn: hours * 3600, remember, csrfToken },
         200,
         { "set-cookie": sessionCookie(token, hours * 3600, secure) }
       );
     }
 
     if (act === "logout") {
-      return json({ ok: true, authed: false }, 200, {
+      /* 쿠키를 지우는 것만이 아니라, 로그인된 세션이 있으면 D1 세션 버전을 올려
+         지금까지 발급한 관리자 쿠키를 모두 서버 쪽에서 폐기합니다(전체 로그아웃). */
+      let revoked = false;
+      if (configured) {
+        const auth = await readSession(env, request);
+        if (auth) {
+          await bumpSessionVersion(env);
+          revoked = true;
+        }
+      }
+      return json({ ok: true, authed: false, revoked }, 200, {
         "set-cookie": sessionCookie("", 0, secure)
       });
     }
@@ -976,8 +1204,15 @@ async function handle(context) {
     if (!configured) {
       return json({ ok: false, code: "env_missing", message: ENV_HELP, missing, configured: false });
     }
-    const session = await readSession(env, request);
-    if (!session) return fail("unauthorized", "로그인이 필요합니다.", 401);
+    const auth = await readSession(env, request);
+    if (!auth) return fail("unauthorized", "로그인이 필요합니다.", 401);
+
+    /* 세션에 묶인 CSRF 토큰 — GET 상태/로그인 응답의 csrfToken 과 X-CSRF-Token 헤더가 같아야 합니다. */
+    const csrfExpected = await csrfTokenFor(env, auth.payload);
+    const csrfGiven = request.headers.get("x-csrf-token") || "";
+    if (!csrfGiven || !safeEqual(csrfGiven, csrfExpected)) {
+      return fail("bad_csrf", "보안 토큰(X-CSRF-Token)이 없거나 맞지 않습니다. 페이지를 새로고침한 뒤 다시 시도해 주세요.", 403);
+    }
 
     if (act === "config") {
       const current = await readJsonFile(env, "site-config.json", CONFIG_DEFAULT);
@@ -1101,7 +1336,8 @@ async function handle(context) {
   }
 
   /* ── GET ── */
-  const session = configured ? await readSession(env, request) : null;
+  const auth = configured ? await readSession(env, request) : null;
+  const session = auth ? auth.session : null;
   const base = {
     ok: true,
     configured,
@@ -1112,8 +1348,11 @@ async function handle(context) {
     version: 1
   };
   if (!configured) base.message = ENV_HELP;
-  /* 로그인한 사람에게만 현재 서명 키 출처를 알려 줍니다(값 자체는 노출하지 않음). */
-  if (session) base.sessionKey = sessionSecretSource(env);
+  /* 로그인한 사람에게만 현재 서명 키 출처(값 자체는 노출하지 않음)와 CSRF 토큰을 알려 줍니다. */
+  if (session) {
+    base.sessionKey = sessionSecretSource(env);
+    base.csrfToken = await csrfTokenFor(env, auth.payload);
+  }
 
   if (!action || action === "status") {
     return json(base);

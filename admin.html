@@ -432,7 +432,7 @@
   "use strict";
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { status: null, config: null, extra: null, items: [], places: {}, currentPlace: null, cats: [] };
+  var state = { status: null, csrf: null, config: null, extra: null, items: [], places: {}, currentPlace: null, cats: [] };
 
   var TONES = { info: "#2F4636", warn: "#7C480E", promo: "#8E3F27" };
 
@@ -452,6 +452,10 @@
       init.body = JSON.stringify(init.body);
     }
     if (init.headers["content-type"] == null) delete init.headers["content-type"];
+    /* 상태를 바꾸는 POST 에는 서버가 세션에 묶어 준 CSRF 토큰을 함께 보냅니다. */
+    if (init.method && String(init.method).toUpperCase() === "POST" && state.csrf) {
+      init.headers["x-csrf-token"] = state.csrf;
+    }
     return fetch(url, init).then(function (res) {
       return res.text().then(function (text) {
         var data = null;
@@ -462,6 +466,15 @@
             : "이 주소에는 관리자 API가 없습니다. https://oncoffeelog.pages.dev/admin.html 로 열어 주세요.");
         }
         data.__status = res.status;
+        /* 세션이 서버에서 폐기됐으면(비밀번호 변경·로그아웃 등) 토큰을 비우고 로그인 화면으로 돌립니다. */
+        if (data.code === "unauthorized") {
+          state.csrf = null;
+          if ($("appView") && !$("appView").hidden) {
+            showLogin({ configured: true });
+            $("loginMsg").textContent = data.message || "다시 로그인해 주세요.";
+            $("loginMsg").className = "hint bad";
+          }
+        }
         return data;
       });
     });
@@ -503,6 +516,7 @@
     api("", { method: "POST", body: { action: "login", password: $("pw").value, remember: $("remember").checked } })
       .then(function (r) {
         if (r.ok) {
+          state.csrf = r.csrfToken || null;
           $("pw").value = "";
           toast("로그인했습니다.");
           startApp();
@@ -522,6 +536,7 @@
       if (!st.ok && st.code === "env_missing") { showLogin(st); return; }
       if (!st.authed) { showLogin(st); return; }
       state.status = st;
+      state.csrf = st.csrfToken || null;
       $("loginView").hidden = true;
       $("appView").hidden = false;
       var who = st.repo + " · " + st.branch;
@@ -540,6 +555,8 @@
 
   $("logoutBtn").addEventListener("click", function () {
     api("", { method: "POST", body: { action: "logout" } }).then(function () {
+      state.csrf = null;
+      state.status = null;
       toast("로그아웃했습니다.");
       showLogin({ configured: true });
     });

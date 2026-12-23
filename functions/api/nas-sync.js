@@ -34,6 +34,10 @@ const MAX_COUNT = 1000000;
 
 /* 관리자 세션 쿠키(admin.js 와 같은 이름·규칙) */
 const COOKIE_NAME = "ci_admin";
+const ADMIN_SESSION_VERSION = 2;
+const ADMIN_META_TABLE = "admin_meta";
+const TV_KEY = "session_version";
+const PW_FP_KEY = "password_fingerprint";
 
 /* ────────────────────────── 응답 도우미 ────────────────────────── */
 
@@ -174,11 +178,24 @@ function sessionSecret(env) {
   return "d1:oncoffeelog-admin-session:" + String(base);
 }
 
-function legacySessionSecret(env) {
+function sessionSecretSource(env) {
   const direct = env && env.SESSION_SECRET ? String(env.SESSION_SECRET) : "";
-  if (direct.length < 16) return "";
-  const base = (env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "";
-  return base ? "d1:oncoffeelog-admin-session:" + String(base) : "";
+  return direct.length >= 16 ? "env" : "password";
+}
+
+const KID_CACHE = new Map();
+
+/* 서명 키 식별자(kid) — admin.js 의 sessionKeyId 와 같은 규칙 */
+async function sessionKeyId(env) {
+  const material = sessionSecret(env);
+  const hit = KID_CACHE.get(material);
+  if (hit) return hit;
+  const digest = await crypto.subtle.digest("SHA-256", enc.encode("oncoffeelog-session-kid-v1:" + material));
+  const hex = Array.from(new Uint8Array(digest)).slice(0, 6).map((b) => b.toString(16).padStart(2, "0")).join("");
+  const kid = (sessionSecretSource(env) === "env" ? "e" : "p") + "-" + hex;
+  if (KID_CACHE.size > 20) KID_CACHE.clear();
+  KID_CACHE.set(material, kid);
+  return kid;
 }
 
 function getCookie(request, name) {
@@ -191,7 +208,102 @@ function getCookie(request, name) {
   return "";
 }
 
-/** 유효한 관리자 세션이면 세션 데이터, 아니면 null. */
+/* ── 관리자 세션 버전·비밀번호 지문(D1 admin_meta) — admin.js 와 같은 규칙 ──
+ * 세션 폐기(로그아웃·비밀번호 변경)가 이 API 의 관리자 세션 인증에도 적용되도록
+ * admin.js 의 syncSessionState 와 같은 계산을 합니다(테이블·키 이름까지 동일). */
+
+let MEM_TV = 1;
+let MEM_REVOKED_BELOW = 0;
+let META_TABLE_READY = null;
+
+function ensureMetaTable(env) {
+  if (!dbReady(env)) return Promise.resolve(false);
+  if (!META_TABLE_READY) {
+    try {
+      META_TABLE_READY = env.DB.prepare(
+        `CREATE TABLE IF NOT EXISTS ${ADMIN_META_TABLE} (
+           key        TEXT PRIMARY KEY,
+           value      TEXT NOT NULL,
+           updated_at INTEGER NOT NULL
+         )`
+      )
+        .run()
+        .then(() => true)
+        .catch(() => {
+          META_TABLE_READY = null;
+          return false;
+        });
+    } catch (e) {
+      return Promise.resolve(false);
+    }
+  }
+  return META_TABLE_READY;
+}
+
+async function metaRead(env) {
+  if (!(await ensureMetaTable(env))) return null;
+  try {
+    const res = await env.DB.prepare(`SELECT key, value FROM ${ADMIN_META_TABLE} WHERE key IN (?, ?)`)
+      .bind(TV_KEY, PW_FP_KEY)
+      .all();
+    const out = {};
+    for (const row of (res && res.results) || []) out[String(row.key)] = String(row.value);
+    return out;
+  } catch (e) {
+    return null;
+  }
+}
+
+async function metaWrite(env, key, value) {
+  if (!(await ensureMetaTable(env))) return false;
+  try {
+    await env.DB.prepare(
+      `INSERT INTO ${ADMIN_META_TABLE} (key, value, updated_at) VALUES (?, ?, ?)
+       ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`
+    )
+      .bind(key, String(value), Date.now())
+      .run();
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
+async function passwordFingerprint(env) {
+  const base = String((env && (env.ADMIN_PASSWORD_HASH || env.ADMIN_PASSWORD)) || "");
+  return hmac(sessionSecret(env), "oncoffeelog-pwfp-v1:" + base);
+}
+
+/** 현재 세션 버전과 비밀번호 지문을 맞춥니다(비밀번호가 바뀌었으면 버전 +1). */
+async function syncAdminSessionState(env) {
+  const fp = await passwordFingerprint(env);
+  const meta = await metaRead(env);
+  if (!meta) return { tv: MEM_TV, source: "memory", revokedBelow: MEM_REVOKED_BELOW };
+
+  let tv = parseInt(meta[TV_KEY], 10);
+  const hasTv = Number.isInteger(tv) && tv >= 1;
+  if (!hasTv) tv = 1;
+  const storedFp = meta[PW_FP_KEY] || "";
+
+  if (!storedFp) {
+    if (!hasTv) await metaWrite(env, TV_KEY, "1");
+    await metaWrite(env, PW_FP_KEY, fp);
+  } else if (storedFp !== fp) {
+    const next = tv + 1;
+    if (await metaWrite(env, TV_KEY, String(next))) {
+      tv = next;
+      await metaWrite(env, PW_FP_KEY, fp);
+    }
+  } else if (!hasTv) {
+    await metaWrite(env, TV_KEY, String(tv));
+  }
+
+  MEM_TV = tv;
+  MEM_REVOKED_BELOW = 0;
+  return { tv, source: "d1" };
+}
+
+/** 유효한 관리자 세션이면 세션 데이터, 아니면 null. (admin.js 의 readSession 과 같은 규칙) */
 async function readAdminSession(env, request) {
   if (!(env && (env.ADMIN_PASSWORD || env.ADMIN_PASSWORD_HASH))) return null;
   const raw = getCookie(request, COOKIE_NAME);
@@ -200,19 +312,24 @@ async function readAdminSession(env, request) {
   if (dot <= 0) return null;
   const payload = raw.slice(0, dot);
   const sig = raw.slice(dot + 1);
-  let ok = safeEqual(sig, await hmac(sessionSecret(env), payload));
-  if (!ok) {
-    const legacy = legacySessionSecret(env);
-    if (legacy) ok = safeEqual(sig, await hmac(legacy, payload));
-  }
-  if (!ok) return null;
+  if (!safeEqual(sig, await hmac(sessionSecret(env), payload))) return null;
+  let data;
   try {
-    const data = JSON.parse(dec.decode(unb64url(payload)));
-    if (!data || typeof data.exp !== "number" || data.exp < Date.now()) return null;
-    return data;
+    data = JSON.parse(dec.decode(unb64url(payload)));
   } catch (e) {
     return null;
   }
+  if (!data || data.u !== "admin" || data.v !== ADMIN_SESSION_VERSION) return null;
+  if (typeof data.exp !== "number" || data.exp < Date.now()) return null;
+  if (!Number.isInteger(data.tv) || data.tv < 1) return null;
+  if (data.kid !== (await sessionKeyId(env))) return null;
+  const state = await syncAdminSessionState(env);
+  if (state.source === "d1") {
+    if (state.tv !== data.tv) return null;
+  } else if (state.revokedBelow && data.tv < state.revokedBelow) {
+    return null;
+  }
+  return data;
 }
 
 /* ────────────────────────── 입력 검증 ────────────────────────── */

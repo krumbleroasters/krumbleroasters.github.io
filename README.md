@@ -172,10 +172,11 @@
 
 - **화면**: <https://oncoffeelog.pages.dev/admin.html> (Cloudflare Pages는 `.html`을 떼고 `/admin`으로 308 리다이렉트하므로 `/admin`도 같습니다). GitHub Pages(`oncoffeelog.com`)에는 Functions가 없어서 로그인할 수 없습니다 — 관리자 기능은 pages.dev에서만 동작합니다.
 - **백엔드**: `functions/api/admin.js` — Cloudflare Pages Functions. 로그인은 HMAC-SHA256 서명 HttpOnly 쿠키(12시간, '로그인 유지' 30일), 비밀번호는 `ADMIN_PASSWORD`(평문) 또는 `ADMIN_PASSWORD_HASH`(`pbkdf2$sha256$<iter>$<salt>$<hash>`, base64url)로 확인합니다.
+- **세션·CSRF 보호 (2026-12-23)**: 쿠키 payload 에 서명 키 식별자(`kid`)와 세션 버전(`tv`)을 넣고, 인증할 때마다 D1 `admin_meta.session_version` 과 비교합니다. 환경변수 비밀번호를 바꾸면 지문 불일치를 감지해 `tv`가 올라가 기존 세션이 즉시 끊기고, 로그아웃(`logout`)도 `tv`를 올려 지금까지 발급한 관리자 쿠키를 모두 폐기합니다. POST 는 `Origin` 정확 일치(빠지면 `Sec-Fetch-Site: same-origin` + 같은 출처 `Referer`), `Content-Type: application/json`, 세션에 묶인 `X-CSRF-Token` 헤더를 모두 만족해야 합니다. `admin_meta` 테이블은 첫 사용 때 자동 생성됩니다(`migrations/0004_admin_meta.sql`). 서비스 워커(`sw.js`)는 `/api/*`·`/admin.html`을 캐시하지 않습니다.
 - **필요한 환경변수** (Cloudflare 대시보드 → Workers & Pages → `oncoffeelog` → Settings → Variables and Secrets):
   - `ADMIN_PASSWORD` (Secret) — 마스터 비밀번호
   - `GITHUB_TOKEN` (Secret) — 이 저장소 Contents **Read and write** 권한의 fine-grained 토큰. 저장 시 GitHub Contents API로 커밋합니다.
-  - `SESSION_SECRET` (선택) — 없으면 `ADMIN_PASSWORD`에서 파생합니다.
+  - `SESSION_SECRET` (권장, 16자 이상) — 서명 키. 없거나 16자 미만이면 `ADMIN_PASSWORD`에서 파생합니다. 값을 바꾸면 기존 관리자 쿠키는 모두 무효화되어 다시 로그인하면 됩니다.
   값은 저장소에 절대 커밋하지 않습니다. **`functions/`에는 비밀값이 한 글자도 없습니다.**
 - **관리 항목과 저장 위치**:
   | 화면 | 저장 파일 | 사이트 반영 방법 |
