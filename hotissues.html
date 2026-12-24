@@ -18,15 +18,21 @@ addEventListener("error", function (e) { window.__ciErrors.push((e.message || "e
 addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("rejection: " + e.reason); });</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
-<title>핫이슈 — Decent Bengle 홍콩 베타, LWT 댐퍼 로스팅 화학, 과일 노트 8,448종 · 온커피로그 ONCOFFEELOG</title>
-<meta name="description" content="2026년 12월 23일. Decent Espresso가 Bengle을 홍콩 공장 대면 수령 베타로 다음 주부터 판매합니다. 테스트에서 코팅 스틸 물탱크 상당수가 보통 2개월 이상 지나면 녹이 슬어 이미 만든 1,500개를 재활용으로 보내고, 한 달 뒤 Loveramics를 만드는 같은 공장의 100% 포슬린 세라믹 물탱크와 산성에 견디는 세라믹 체크밸브 볼로 무상 교체합니다. LWT 263권 120386 논문은 윈난 카티모르를 라이트·다크로 로스팅하며 댐퍼 개방도 네 단계를 바꿔, 라이트 로스트에서 댐퍼를 줄이면 카라멜·프루티·그라시·스모키가, 열면 너티·로스티드가 강해진다고 밝혔습니다. BeanBook은 미국·유럽 로스터리 341곳의 라이브 원두 8,448종 가운데 과일 노트를 단 5,197종을 여덟 계열로 정리했습니다." />
+<title>스페셜티 커피 업계 뉴스와 주요 이슈 모음 | 온커피로그</title>
+<meta name="description" content="세계 커피 산지, 생산자, 스페셜티 커피 시장과 산업의 주요 뉴스를 모았습니다. 커피 업계의 변화와 주요 이슈를 한곳에서 확인하세요." />
 <link rel="canonical" href="https://oncoffeelog.com/hotissues.html" />
 <link rel="alternate" type="application/rss+xml" title="온커피로그 ONCOFFEELOG RSS" href="https://oncoffeelog.com/rss.xml" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="핫이슈 — Decent Bengle 홍콩 베타 · 댐퍼 개방도 로스팅 화학 · 과일 노트 8,448종" />
-<meta property="og:description" content="한 달 뒤 세라믹 물통으로. 댐퍼를 닫으면 라이트 로스트의 향이 달라진다. 8,448종 중 5,197종의 과일 노트. 12월 23일 커피 이야기 셋." />
+<meta property="og:title" content="스페셜티 커피 업계 뉴스와 주요 이슈 모음 | 온커피로그" />
+<meta property="og:description" content="세계 커피 산지, 생산자, 스페셜티 커피 시장과 산업의 주요 뉴스를 모았습니다. 커피 업계의 변화와 주요 이슈를 한곳에서 확인하세요." />
 <meta property="og:url" content="https://oncoffeelog.com/hotissues.html" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:site_name" content="온커피로그 ONCOFFEELOG" />
+<meta property="og:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" />
@@ -53,6 +59,11 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .hero{padding-bottom:24px;margin-bottom:22px}
   h1{font-family:var(--serif);font-weight:600;letter-spacing:-.035em;font-size:clamp(28px,5.2vw,40px);line-height:1.3}
   h1 em{color:var(--hot)}
+  /* 2026-12-24: 페이지 h1 은 업계 뉴스 허브 제목, 오늘의 이슈 제목은 h2 로 큰 글씨 유지 */
+  .hero .page-h1{margin:10px 0 0;font-family:var(--sans,Pretendard,"Noto Sans KR",sans-serif);font-weight:700;font-size:13px;line-height:1.45;letter-spacing:.01em;color:var(--ink-soft);word-break:keep-all}
+  .hero .page-h1 em{font-style:normal;color:var(--hot)}
+  .hero .issue-h2{margin:8px 0 0;font-family:var(--serif);font-weight:600;letter-spacing:-.035em;font-size:clamp(28px,5.2vw,40px);line-height:1.3;word-break:keep-all}
+  .hero .issue-h2 em{font-style:normal;color:var(--hot)}
   .lede{font-family:var(--serif);font-weight:500;font-size:15.5px;line-height:1.85;color:var(--ink-soft)}
   .hero .updated{font-family:var(--mono);font-size:11px;letter-spacing:.01em;color:#9A8F80}
   .toc a{font-size:12px}
@@ -380,7 +391,8 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 
   <div class="hero">
     <p class="kicker">Hot Issues · Decent Bengle Beta · Damper Chemistry · Fruit Notes · 2026.12.23</p>
-    <h1>베타로 먼저,<br><em>한 달 뒤 완성</em></h1>
+    <h1 class="page-h1">스페셜티 커피 업계 <em>주요 뉴스와 이슈</em></h1>
+    <h2 class="issue-h2">베타로 먼저,<br><em>한 달 뒤 완성</em></h2>
     <p class="lede">Decent Espresso가 Bengle 출하를 시작하려던 주에, 수석 엔지니어들이 마지막 문제 두 가지를 찾았어요. 테스트에서 <b>코팅 스틸 물탱크</b> 상당수가 결국 녹이 슬었고(보통 2개월 이상), 펌프 체크밸브 안의 <b>스테인리스 볼</b>은 구연산 5% 용액에 조금씩 식습니다. Decent는 이미 만든 물탱크 <b>1,500개</b>를 재활용으로 보내고, 12월 17일 글 기준 다음 주부터 홍콩 공장에서 <b>대면 수령 베타</b>로만 Bengle을 팝니다. 한 달 뒤 <b>100% 포슬린 세라믹 물탱크</b>와 산성에 견디는 <b>세라믹 체크밸브 볼</b>로 무상 교체해 정식판으로 만들어 줍니다. 같은 주 LWT 263권에는 윈난 카티모르로 <b>댐퍼 개방도</b> 네 단계를 바꿔 로스팅 향을 분석한 논문이 실렸고(120386), BeanBook은 미국·유럽 로스터리 341곳의 라이브 원두 <b>8,448종</b> 가운데 <b>5,197종</b>에 붙은 과일 노트를 여덟 계열로 정리했습니다.</p>
     <p class="updated">2026년 12월 23일 기준 · 2025년 수확 ~ 2026-12-22 · 이슈 3건 · 원문 18곳</p>
     <div class="toc">

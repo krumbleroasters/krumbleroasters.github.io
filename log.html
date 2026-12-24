@@ -19,7 +19,18 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
 <title>내 커피로그 — 온커피로그</title>
-<meta name="description" content="사진 한 장으로 마신 커피를 산지 지도에 남기는 개인 커피 다이어리." />
+<meta name="description" content="사진 한 장으로 마신 커피를 산지 지도에 남기는 개인 커피 다이어리. 마신 원두의 산지·농장을 기록하고, 나만의 커피 지도와 커피 패스포트를 만들어 보세요." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="온커피로그 ONCOFFEELOG" />
+<meta property="og:title" content="내 커피로그 — 온커피로그" />
+<meta property="og:description" content="사진 한 장으로 마신 커피를 산지 지도에 남기는 개인 커피 다이어리. 마신 원두의 산지·농장을 기록하고, 나만의 커피 지도와 커피 패스포트를 만들어 보세요." />
+<meta property="og:url" content="https://oncoffeelog.com/log.html" />
+<meta property="og:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
 <meta name="robots" content="index,follow" />
 <link rel="canonical" href="https://oncoffeelog.com/log.html" />
 <link rel="alternate" type="application/rss+xml" title="온커피로그 ONCOFFEELOG RSS" href="https://oncoffeelog.com/rss.xml" />
@@ -1081,7 +1092,8 @@ window.CI_I18N.text = window.CI_I18N.text || {};
     "사진·날짜·산지·별점을 한 줄씩 모았습니다. 줄을 누르면 그날의 사진과 메모가 열립니다.":
       "Every cup in one list — photo, date, origin and rating. Tap a row to open that day's photo and note.||写真・日付・産地・評価を一覧にまとめました。行を押すとその日の写真とメモが開きます。",
     "아직 남긴 기록이 없어요.": "No cups logged yet.||まだ記録がありません。",
-    "사진 한 장이면 이름과 산지를 찾아 기록할 수 있어요.": "One photo is all it takes to find the name and origin and log it.||写真1枚で名前と産地を見つけて記録できます。"
+    "사진 한 장이면 이름과 산지를 찾아 기록할 수 있어요.": "One photo is all it takes to find the name and origin and log it.||写真1枚で名前と産地を見つけて記録できます。",
+    "사진 한 장으로 마신 커피를 산지 지도에 남기는 개인 커피 다이어리. 마신 원두의 산지·농장을 기록하고, 나만의 커피 지도와 커피 패스포트를 만들어 보세요.": "A personal coffee diary that pins the cups you drink onto an origin map. Log the origins and farms of the beans you drink, and build your own coffee map and coffee passport.||写真一枚で飲んだコーヒーを産地マップに残す、個人のコーヒーダイアリー。飲んだ豆の産地・農園を記録して、自分だけのコーヒーマップとコーヒーパスポートを作ってみましょう。"
   };
   Object.keys(T).forEach(function (k) { if (!(k in window.CI_I18N.text)) window.CI_I18N.text[k] = T[k]; });
 })();

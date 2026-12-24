@@ -20,16 +20,21 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
 <meta name="theme-color" content="#000000" />
 <meta name="naver-site-verification" content="ea8d506e436c2cec2e02ec4e2ef3a9b823caa9f1" />
 <meta name="google-site-verification" content="TFD7t46niSmxDj6azZclhs_e1QPJRlDTRvqquwfB4NU" />
-<title>온커피로그 ONCOFFEELOG · 커피 산지·농장 지도</title>
-<meta name="description" content="온커피로그(ONCOFFEELOG) 커피 산지·농장 지도 — 국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다. 크럼블로스터스(KRUMBLE ROASTERS)가 운영합니다." />
+<title>커피 산지 지도 | 생두 3,108종과 생산 농장 정보 · 온커피로그</title>
+<meta name="description" content="에티오피아 게샤부터 파나마 게샤까지. 생두 3,108종과 산지 756곳을 지도에서 찾아보세요. 생산 농장, 고도, 품종과 가공 정보를 함께 확인할 수 있습니다." />
 <link rel="canonical" href="https://oncoffeelog.com/" />
 <link rel="alternate" type="application/rss+xml" title="온커피로그 ONCOFFEELOG RSS" href="https://oncoffeelog.com/rss.xml" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="온커피로그 ONCOFFEELOG" />
-<meta property="og:title" content="온커피로그 ONCOFFEELOG · 커피 산지·농장 지도" />
-<meta property="og:description" content="국내와 일본에 유통되는 생두 3,000여 종이 어디서 자랐는지 지도에서 보여줍니다." />
+<meta property="og:title" content="커피 산지 지도 | 생두 3,108종과 생산 농장 정보 · 온커피로그" />
+<meta property="og:description" content="에티오피아 게샤부터 파나마 게샤까지. 생두 3,108종과 산지 756곳을 지도에서 찾아보세요. 생산 농장, 고도, 품종과 가공 정보를 함께 확인할 수 있습니다." />
 <meta property="og:url" content="https://oncoffeelog.com/" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
 <link rel="alternate" type="application/xml" title="사이트맵" href="sitemap.xml" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
@@ -87,8 +92,19 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   .brand-txt span{color:var(--terra)}
   .lede{margin:10px 0 0;font-size:22px;line-height:1.28;font-weight:700;letter-spacing:-.02em}
   .lede em{font-style:normal;color:var(--terra)}
-  /* 영어·일본어 제목은 마침표 없이 ("Where your cup began") */
-  html[lang="en"] .lede em,html[lang="ja"] .lede em{display:none}
+  /* 2026-12-24: 감성 문구는 키커로 올리고, h1 은 검색어와 맞는 문장으로 */
+  .lede-kicker{margin:0 0 4px;font-size:12px;line-height:1.3;font-weight:700;letter-spacing:.01em;color:var(--ink-soft)}
+  .lede-kicker em{font-style:normal;color:var(--terra)}
+  /* 2026-12-24: 히어로 아래 인스타그램 맥락형 CTA — 담백한 한 줄 링크 카드 */
+  .igcta{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:#FFFDF9;color:var(--ink-soft);font-size:12.5px;line-height:1.45;font-weight:600;text-decoration:none;word-break:keep-all}
+  .igcta:hover{border-color:var(--terra);color:var(--ink)}
+  .igcta-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:var(--green);color:#FFF8EF}
+  .igcta-tx{flex:1 1 auto;min-width:0}
+  .igcta-tx b{color:var(--terra);font-weight:800}
+  .igcta-arw{flex:none;color:var(--terra);font-weight:800}
+  @media(max-width:600px){.igcta{font-size:11.5px;padding:8px 10px;gap:8px}}
+  /* 영어·일본어에서는 감성 문구 뒤 마침표를 빼고("Where your cup began"), h1 강조어(at a glance)는 그대로 보입니다 */
+  html[lang="en"] .lede-kicker em,html[lang="ja"] .lede-kicker em{display:none}
   .lede small{display:block;margin-top:6px;font-size:12.5px;font-weight:500;color:var(--ink-soft);letter-spacing:0}
 
   /* ---------- 페이지 오른쪽 위 도구 (KO/EN/JA · 농장 추가 요청 · 홈 화면 추가) ---------- */
@@ -1250,7 +1266,7 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
     "name": "크럼블로스터스",
     "alternateName": "KRUMBLE ROASTERS",
     "url": "https://oncoffeelog.com/about.html",
-    "sameAs": ["https://github.com/krumbleroasters"]
+    "sameAs": ["https://github.com/krumbleroasters", "https://www.instagram.com/oncoffeelog/"]
   }
 }
 </script>
@@ -1400,9 +1416,17 @@ addEventListener("unhandledrejection", function (e) { window.__ciErrors.push("re
   </section>
 
   <div class="browse" id="browse">
-    <h1 class="lede">한 잔이 시작된 곳<em>.</em>
+    <p class="lede-kicker">한 잔이 시작된 곳<em>.</em></p>
+    <h1 class="lede">세계 커피 산지와 생산 농장을 <em>한눈에</em>
       <small id="ledeSub">마시거나 사 간 원두의 산지·농장을 지도에서 만나보세요.</small>
     </h1>
+
+    <!-- 인스타그램 맥락형 CTA — 지도·검색을 가리지 않도록 히어로 바로 아래 한 줄 (2026-12-24) -->
+    <a class="igcta" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener noreferrer" data-ig-cta="home_hero">
+      <span class="igcta-ic" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg></span>
+      <span class="igcta-tx"><span class="igcta-copy">온커피로그의 새로운 농장 기록과 커피 이야기는 인스타그램에서도 만나보실 수 있습니다.</span> <b>@oncoffeelog</b></span>
+      <span class="igcta-arw" aria-hidden="true">→</span>
+    </a>
 
     <!-- 첫 방문 1회 안내 — 닫으면 다시 뜨지 않습니다 (localStorage) -->
     <aside class="onboard" id="onboard" hidden aria-label="처음 오신 분께">
@@ -4359,7 +4383,9 @@ boot();
 <script src="i18n-pages.js?v=20261209a"></script>
 <script src="i18n-places.js?v=20261216c"></script>
 <script src="i18n-research-nav.js?v=20261201a"></script>
+<script src="/shared/i18n-growth.js?v=20261224a"></script>
 <script src="i18n.js?v=20261205a"></script>
+<script src="/shared/ig-cta.js?v=20261224a"></script>
 
 <script src="v2-preview.js?v=20261209b"></script>
 <nav class="v2tabbar" aria-label="주요 메뉴">

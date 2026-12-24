@@ -14,16 +14,21 @@
 <script src="/shared/core.js?v=20261224a"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#000000" />
-<title>로스팅 곡선 읽는 법 — 세 구간과 숫자들 · 온커피로그 칼럼</title>
-<meta name="description" content="생두가 원두가 되는 동안 무슨 일이 일어나는지, 건조·마이야르·디벨롭먼트 세 구간과 1차 크랙, DTR, RoR, 배출 온도를 로스터 실무 눈높이에서 정리했습니다. 색과 시간, 프로파일에 대한 학술자료의 결론도 함께 담았습니다." />
+<title>커피 로스팅 원리와 배전도 이해 | 스페셜티 커피 가이드</title>
+<meta name="description" content="커피 로스팅 과정에서 일어나는 변화와 배전도에 따른 향미 차이를 이해합니다. 로스터와 커피 애호가를 위한 로스팅 원리와 실전 지식." />
 <link rel="canonical" href="https://oncoffeelog.com/columns/roasting.html" />
 <link rel="alternate" type="application/rss+xml" title="온커피로그 ONCOFFEELOG RSS" href="https://oncoffeelog.com/rss.xml" />
 <meta property="og:type" content="article" />
-<meta property="og:title" content="로스팅 곡선 읽는 법 — 세 구간과 숫자들" />
-<meta property="og:description" content="건조·마이야르·디벨롭먼트 세 구간, 1차 크랙, DTR, RoR. 로스팅 중 원두 안에서 벌어지는 일을 숫자와 함께 읽습니다." />
+<meta property="og:title" content="커피 로스팅 원리와 배전도 이해 | 스페셜티 커피 가이드" />
+<meta property="og:description" content="커피 로스팅 과정에서 일어나는 변화와 배전도에 따른 향미 차이를 이해합니다. 로스터와 커피 애호가를 위한 로스팅 원리와 실전 지식." />
 <meta property="og:url" content="https://oncoffeelog.com/columns/roasting.html" />
 <meta property="og:site_name" content="온커피로그 ONCOFFEELOG" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://oncoffeelog.com/assets/og-oncoffeelog.png" />
 <link rel="alternate" hreflang="ko" href="https://oncoffeelog.com/columns/roasting.html" />
 <link rel="alternate" hreflang="x-default" href="https://oncoffeelog.com/columns/roasting.html" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -33,9 +38,19 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/ocl-fav-32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="../assets/ocl-fav-16.png" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"로스팅 곡선 읽는 법 — 세 구간과 숫자들","description":"생두가 원두가 되는 동안 벌어지는 화학 변화와 1차 크랙, DTR, RoR, 배출 온도를 정리한 칼럼.","url":"https://oncoffeelog.com/columns/roasting.html","mainEntityOfPage":"https://oncoffeelog.com/columns/roasting.html","inLanguage":"ko","datePublished":"2026-12-07","dateModified":"2026-12-07","author":{"@type":"Organization","name":"온커피로그 편집 (ONCOFFEELOG)","url":"https://oncoffeelog.com/about.html"},"publisher":{"@type":"Organization","name":"크럼블로스터스 (KRUMBLE ROASTERS)","url":"https://oncoffeelog.com/"},"isAccessibleForFree":true}
+{"@context":"https://schema.org","@type":"Article","headline":"커피 로스팅의 원리와 배전도에 따른 향미 변화","description":"커피 로스팅 과정에서 일어나는 변화와 배전도에 따른 향미 차이를 이해합니다. 로스터와 커피 애호가를 위한 로스팅 원리와 실전 지식.","url":"https://oncoffeelog.com/columns/roasting.html","mainEntityOfPage":"https://oncoffeelog.com/columns/roasting.html","inLanguage":"ko","datePublished":"2026-12-07","dateModified":"2026-12-24","author":{"@type":"Organization","name":"온커피로그 편집 (ONCOFFEELOG)","url":"https://oncoffeelog.com/about.html"},"publisher":{"@type":"Organization","name":"크럼블로스터스 (KRUMBLE ROASTERS)","url":"https://oncoffeelog.com/"},"isAccessibleForFree":true}
 </script>
 <link rel="stylesheet" href="../app-shell.css?v=20261209e" />
+<style>
+/* 2026-12-24: 칼럼 하단 인스타그램 맥락형 CTA */
+.igcta{display:flex;align-items:center;gap:10px;margin:16px 0 0;padding:10px 13px;border:1px solid var(--line);border-radius:12px;background:#FFFDF9;color:var(--ink-soft);font-size:13px;line-height:1.45;font-weight:600;text-decoration:none;word-break:keep-all}
+.igcta:hover{border-color:var(--terra,#C2603C);color:var(--ink)}
+.igcta-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:#2F4636;color:#FFF8EF}
+.igcta-tx{flex:1 1 auto;min-width:0}
+.igcta-tx b{color:var(--terra,#C2603C);font-weight:800}
+.igcta-arw{flex:none;color:var(--terra,#C2603C);font-weight:800}
+@media(max-width:600px){.igcta{font-size:12px;padding:9px 11px;gap:8px}}
+</style>
 </head>
 <body>
 
@@ -70,7 +85,7 @@
 
   <div class="hero">
     <p class="kicker">Column 01 · Roasting</p>
-    <h1>로스팅 곡선을 읽는 법<br><em>세 구간과 숫자들</em></h1>
+    <h1>커피 로스팅의 원리와 <em>배전도에 따른 향미 변화</em></h1>
     <p class="lede">생두를 넣고 불을 올리면, 원두 안에서는 수분이 빠지고 당과 아미노산이 반응합니다. 로스터가 보는 숫자는 그 변화를 뒤늦게 따라가는 표시일 뿐입니다. 숫자가 무엇을 가리키는지 알면, 다른 로스터의 프로파일을 그대로 베끼지 않아도 됩니다.</p>
     <p class="updated">2026년 12월 7일 · 온커피로그 편집 · 읽는 시간 약 9분</p>
     <nav class="toc" aria-label="이 글의 목차">
@@ -170,6 +185,12 @@
     <a class="btn ghost" href="acidity.html">다음 글 · 산미의 정체</a>
     <a class="btn ghost" href="../">지도 열기</a>
   </div>
+
+  <a class="igcta" href="https://www.instagram.com/oncoffeelog/" target="_blank" rel="noopener noreferrer" data-ig-cta="roasting_footer">
+    <span class="igcta-ic" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5.2" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" stroke="currentColor" stroke-width="1.9"/><circle cx="17.1" cy="6.9" r="1.25" fill="currentColor"/></svg></span>
+    <span class="igcta-tx"><span class="igcta-copy">온커피로그의 커피 기록은 인스타그램에서도 이어집니다.</span> <b>@oncoffeelog</b></span>
+    <span class="igcta-arw" aria-hidden="true">→</span>
+  </a>
 </main>
 
 <footer class="pagefoot">
@@ -209,5 +230,6 @@
   <a href="../qr.html" data-v2tab="biz" data-ci-skip><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/><path d="M14 14h3v3h-3z"/><path d="M18 18h3v3h-3z"/></svg><span data-ci-skip>카페·로스터</span></a>
 </nav>
 <script src="../app-shell.js?v=20261210a"></script>
+<script src="/shared/ig-cta.js?v=20261224a"></script>
 </body>
 </html>

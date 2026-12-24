@@ -6,7 +6,7 @@
  * 서비스 워커가 가로채지 않은 것처럼 네트워크로만 보냅니다(오프라인 캐시 폴백 포함 금지).
  * 응답에 Cache-Control: no-store / private 가 있으면 역시 캐시에 넣지 않습니다.
  */
-const CACHE = "oncoffeelog-v190";
+const CACHE = "oncoffeelog-v191";
 const NETWORK_ONLY_PREFIXES = ["/api/"];
 const NETWORK_ONLY_PATHS = ["/api", "/admin", "/admin.html"];
 
@@ -25,7 +25,7 @@ function isUncacheable(fresh) {
   return cc.indexOf("no-store") >= 0 || cc.indexOf("private") >= 0;
 }
 
-const SHELL = ["/", "/index.html", "/farms.html", "/competitions.html", "/schedule.css?v=20261210a", "/coffee-schedule-seed.json", "/process-data.js?v=20261209a", "/shared/core.js?v=20261224a", "/site.css?v=20261205d", "/site-tools.css?v=20261205a", "/site-tools.js?v=20261209a", "/app-shell.css?v=20261209e", "/app-shell.js?v=20261210a", "/i18n-qr.js?v=20261209a", "/site-notice.js?v=20261130a", "/site-config.json", "/i18n-data.js?v=20261215a", "/i18n-pages.js?v=20261209a", "/i18n-places.js?v=20261216c", "/i18n-research-nav.js?v=20261201a", "/i18n-competitions.js?v=20261210a", "/i18n-extras.js?v=20261224a", "/i18n.js?v=20261205a", "/photos.js?v=20261215a", "/qrcode.min.js?v=20261122e", "/qr-tools.js?v=20261205a", "/story-map-land.js?v=20261126a", "/story-card.js?v=20261127a", "/log.html", "/passport-card.js?v=20261208b", "/passport-map-data.js?v=20261208a", "/research.html", "/importers.html", "/hotissues.html", "/qr.html", "/places-lite.json", "/research.js?v=20261202a", "/i18n-research.js?v=20261209a", "/llms.txt", "/icon-192.png", "/favicon.ico", "/assets/ocl-mark-64.png", "/assets/ocl-fav-32.png", "/v2-preview.css?v=20261208b", "/v2-preview.js?v=20261209b"];
+const SHELL = ["/", "/index.html", "/farms.html", "/competitions.html", "/schedule.css?v=20261210a", "/coffee-schedule-seed.json", "/process-data.js?v=20261209a", "/shared/core.js?v=20261224a", "/shared/i18n-growth.js?v=20261224a", "/shared/ig-cta.js?v=20261224a", "/site.css?v=20261205d", "/site-tools.css?v=20261205a", "/site-tools.js?v=20261209a", "/app-shell.css?v=20261209e", "/app-shell.js?v=20261210a", "/i18n-qr.js?v=20261209a", "/site-notice.js?v=20261130a", "/site-config.json", "/i18n-data.js?v=20261215a", "/i18n-pages.js?v=20261209a", "/i18n-places.js?v=20261216c", "/i18n-research-nav.js?v=20261201a", "/i18n-competitions.js?v=20261210a", "/i18n-extras.js?v=20261224a", "/i18n.js?v=20261205a", "/photos.js?v=20261215a", "/qrcode.min.js?v=20261122e", "/qr-tools.js?v=20261205a", "/story-map-land.js?v=20261126a", "/story-card.js?v=20261127a", "/log.html", "/passport-card.js?v=20261208b", "/passport-map-data.js?v=20261208a", "/research.html", "/importers.html", "/hotissues.html", "/qr.html", "/places-lite.json", "/research.js?v=20261202a", "/i18n-research.js?v=20261209a", "/llms.txt", "/icon-192.png", "/favicon.ico", "/assets/ocl-mark-64.png", "/assets/ocl-fav-32.png", "/v2-preview.css?v=20261208b", "/v2-preview.js?v=20261209b"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
