@@ -6,7 +6,7 @@
  * 서비스 워커가 가로채지 않은 것처럼 네트워크로만 보냅니다(오프라인 캐시 폴백 포함 금지).
  * 응답에 Cache-Control: no-store / private 가 있으면 역시 캐시에 넣지 않습니다.
  */
-const CACHE = "oncoffeelog-v191";
+const CACHE = "oncoffeelog-v192";
 const NETWORK_ONLY_PREFIXES = ["/api/"];
 const NETWORK_ONLY_PATHS = ["/api", "/admin", "/admin.html"];
 

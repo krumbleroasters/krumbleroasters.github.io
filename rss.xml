@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-24 — OXO Souperbowl II(같은 장비·원두로 홈 엔투지어스트 우승), 리베리카 유산균 발효 커핑 87.57점(Heliyon), MAVO Phantox Pro 60회 스캔</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 24일 호. 브루클린 HYUNAH Coffee Club이 OXO와 함께 연 OXO Souperbowl II에서 홈 엔투지어스트 Jasper Hu가 1위, 커피 프로페셔널 Lucas Pimentel이 2위에 올랐습니다. 아마추어와 프로가 같은 수동 OXO Rapid Brewer, 같은 원두 4종(H&amp;S, September, Ash, Sey)으로 겨뤘고, Drank It!이 12월 18일 13개 대회 레시피를 공개했습니다. 도즈 10~30g, 비율 1:3.9~1:10.8, 온도 80~92°C, 분쇄 300~875µm, 58/63mm 필터 샌드위치와 바이패스, 두 온도를 섞은 우승 레시피가 담겼습니다. Daily Coffee News는 우니버시타스 잠비 연구팀이 잠비 자연법 리베리카 생두 1kg을 Lactiplantibacillus plantarum과 Leuconostoc mesenteroides로 72시간 함께 발효해 커핑 점수를 77.71에서 87.57로 끌어올린 Heliyon 12권 e45531 논문을 전했습니다(커퍼 3명, 한 농가, 실험실 추출액 기준 카페인 0.858→0.117 µg/mL, 용매 추출 향 분석의 한계). 9 Bar Benchmark는 Data Drop #03에서 MAVO Phantox Pro(45mm Star-Tooth 버, 160 스파이크)의 60회 광학 스캔 초기 데이터를 공개해, 이메일 기준 에스프레소 스윕(&lt;500µm)에서 반복성 CV 2.2%·균일도 40.5%·스윗스팟 45.4%로 전동 포함 16종 중 1위라고 밝혔습니다(전체 반복성 5.0%로 4위, 세팅당 5회·한 유닛).</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-23 — Decent Bengle 홍콩 대면 베타, 댐퍼 개방도 로스팅 화학(LWT), 과일 노트 8,448종 분석(BeanBook)</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
