@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-25 — 제임스 호프만 남인도 필터 커피 7~10분, Sanremo D8 One Pro 실측 70점, Fine Robusta 7분 vs 13분 로스팅</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 25일 호. 제임스 호프만이 벵갈루루에서 ARAMSE의 라구나트와 남인도 필터 커피를 마신 17분 12초 영상(South Indian Filter Coffee)이 공개 이틀 만에 Trari 기준 851,032뷰, 12월 25일 13시 기준 1,162,165뷰를 기록했습니다. 에스프레소처럼 곱게 간 원두에 물을 한 방울씩 떨어뜨려 7~10분 동안 내리는 제로 바이패스 방식이고, 잔별 차이는 채널링에서 오며 스푼·멜로드립으로 물을 고루 뿌리면 일관성이 올라간다고 영상은 전합니다. Kaffeemacher는 Sanremo D8 One Pro(4L 보일러, 34kg, €4,600)를 직접 사서 KM 프로토콜 2.4.1로 실측해 5샷 92.0~92.4°C(0.4°C 안), 우유 300mL 8→60°C 16초, 종합 70점을 줬습니다(실측 2026-07, 밀크 게인 미측정). Daily Coffee News는 2026 상업용 장비의 방향을 ‘Tight, flight, out of sight’로 정리하며 Victoria Arduino Record(언더카운터), Visual Engineering Pipp(보일러리스), Sanremo D8 One+Link를 꼽았습니다. Research Square 프리프린트(2026-12-16, 동료심사 전)는 Grade 1 Fine Robusta를 7분·195°C(FR)와 13분·227°C(SR)로 로스팅해 아크릴아마이드 0.295 vs 0.325 µg/g(둘 다 EU 기준 0.400 µg/g 미만), 40명 패널 기호도와 De Garmo 지수 0.58 vs 0.53을 보고했지만 처리당 1회 로스팅·샘플당 1회 측정이고 시간·최종 온도·승온 속도가 함께 달라 통계적 결론이 아니라고 명시했습니다.</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-24 — OXO Souperbowl II(같은 장비·원두로 홈 엔투지어스트 우승), 리베리카 유산균 발효 커핑 87.57점(Heliyon), MAVO Phantox Pro 60회 스캔</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
