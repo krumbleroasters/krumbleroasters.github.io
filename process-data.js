@@ -2988,10 +2988,10 @@ window.CI_PROCESS = {
 ]
 },
 "counts": {
-"beans": 3117,
+"beans": 3114,
 "groups": {
 "natural": 752,
-"washed": 1364,
+"washed": 1361,
 "decaf": 117,
 "anaerobic": 321,
 "honey": 263,
@@ -3001,7 +3001,7 @@ window.CI_PROCESS = {
 },
 "processes": {
 "natural": 741,
-"washed": 1155,
+"washed": 1152,
 "decaf-ea": 39,
 "full-washed": 134,
 "wet-polished": 11,
