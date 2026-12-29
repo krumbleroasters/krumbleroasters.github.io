@@ -2555,7 +2555,7 @@ function cardForBean(b) {
     ${b.cupNotes && b.cupNotes.length ? `<div class="notes">${b.cupNotes.map((n) => `<span class="note">${esc(n)}</span>`).join("")}</div>` : ""}
     <div class="src">
       <div class="row"><span class="k">안내</span><span>가격·매입 정보는 넣지 않습니다.</span></div>
-      ${b.attribution ? `<div class="row"><span class="k">출처</span><span>이 생두 정보는 <a href="${esc(b.attribution.url)}" target="_blank" rel="noopener noreferrer">${esc(b.attribution.label)}</a>의 사전 허락을 받아 싣습니다.</span></div>` : ""}
+      ${b.attribution ? `<div class="row"><span class="k">출처</span><span>이 생두 정보는 <a href="${esc(b.attribution.url)}" target="_blank" rel="noopener noreferrer">${esc(b.attribution.label)}</a>의 사전 허락을 받아 싣습니다. 공식 온라인몰 <a href="${esc(b.attribution.url)}" target="_blank" rel="noopener noreferrer">gsc.coffee</a></span></div>` : ""}
     </div>
     ${p && p.precision === "country" ? refineBlock(b) : ""}
     ${p ? auctionsBlock(p) : ""}
