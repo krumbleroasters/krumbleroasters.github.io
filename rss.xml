@@ -5,9 +5,16 @@
     <link>https://oncoffeelog.com/</link>
     <description>전 세계 스페셜티 커피 산지·농장 지도, 명문 농장 아카이브, 커피행사달력, 로스팅 연구·칼럼 및 데일리 커피 핫이슈</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:00:00 +0900</lastBuildDate>
     <generator>oncoffeelog rss builder</generator>
     <atom:link href="https://oncoffeelog.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>핫이슈 2026-12-30 — 이마트 피코크 페루산 게이샤 200g 29,800원(100g당 14,900원, 약 900개 한정), 베트남 로부스타 추출 실험(90°C·10분, 100°C·20분보다 Ni·Pb·Cd 용출 33.5~38.6% 적어), 독일 온라인샵 로스터리 647곳 중 578곳(89.3%) 가격 변경 없음</title>
+      <link>https://oncoffeelog.com/hotissues.html</link>
+      <guid isPermaLink="true">https://oncoffeelog.com/hotissues.html</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0900</pubDate>
+      <description>2026년 12월 30일 호. 이마트 PB 피코크가 12월 25일 페루산 게이샤 홀빈 200g을 29,800원(100g당 14,900원)에 약 900개 한정으로 출시했습니다(매일경제 12-22 보도, 리미티드 로스트 19번째). Journal of Food Composition and Analysis 161 (2027-01) 109821 논문(온라인 12-23)은 미디엄 로스트 로부스타 2g을 물 100mL에 60~100°C로 추출해 원소 10종을 쟀고, 90°C·10분 커피는 칼륨 용출량이 100°C·20분 최대치의 91.3%, Ni·Pb·Cd 용출은 33.5~38.6% 적었습니다(1:50 실험실 조건, 관능 평가 없음, 프리프루프). Seelbinder Kursblatt 12-29판은 공개 온라인샵이 있는 독일 로스터리 647곳 중 578곳(89.3%)이 30일간 확인된 가격 변경이 없었다고 봤습니다(인상 58곳·인하 26곳, 인상 647건 중앙 +5.9%, 비대표 표본·진열 데이터).</description>
+    </item>
     <item>
       <title>핫이슈 2026-12-29 — ICO 2025/26 생두 수출 사상 최대 1억 2,391만 포대·로부스타 첫 5,000만 돌파, 라보뱅크 미나스제라이스 저활력 목초지 162,038 ha, 같은 에스프레소 퍽 6회 연속 추출 연구</title>
       <link>https://oncoffeelog.com/hotissues.html</link>
