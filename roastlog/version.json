@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.1.exe",
-  "sha256": "e82ea6b3e7debf4b99a62e4acca20f6d7e08c07c0a0d00a1eb1e5703f7ac5028",
-  "size": 9994437,
-  "notes": "v1.3.1 — 차트 상단 이벤트 필 폭주 수정(가스·댐퍼는 하단 열원 레인) · 1차 크랙 수동 전용 · 투입·배출 자동 감지 · 시뮬레이션 모드 제거 · KRL 아이콘 · RoR 스파이크 완화 · 중복 실행 안정화",
-  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.1.exe"
+  "version": "1.3.2",
+  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.2.exe",
+  "sha256": "4fc25d89e6fe2d37e1e03ccfa815a8a37fb34ae02ee686de12b5956cb0261594",
+  "size": 9995039,
+  "notes": "v1.3.2 — UI 테마 다듬기(웜 차콜 + 테라코타 · 라이트 테마 유지) · 가스 색 토큰 분리 · 자동 체크포인트 표 행 경계 정렬(잘림 방지) · 테마 전환 뒤 정렬 재계산",
+  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.2.exe"
 }
