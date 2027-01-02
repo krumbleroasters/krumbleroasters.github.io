@@ -1,8 +1,8 @@
 {
-  "version": "1.3.3",
-  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.3.exe",
-  "sha256": "8ef8ec631d65a36669aa94fee0d86507bce41d78c1b7b774c667b54a8ef24c6d",
-  "size": 10003807,
-  "notes": "v1.3.3 — 화면 문구 '옐로잉' · 가스·댐퍼 0~150 입력·상한(빠른 선택 150/120/100/80/60 · −5/+5 버튼) · 가스·댐퍼 표기에서 % 제거 · 버튼 위계·시인성 정리",
-  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.3.exe"
+  "version": "1.4.0",
+  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.0.exe",
+  "sha256": "03b32d092bc610220947e9a125db0ed3b3972455555e43cbd74781044e75d8e0",
+  "size": 10015868,
+  "notes": "v1.4.0 — 하단 가스·댐퍼 계단 차트 분리(선 위 숫자) · 숫자키 0~9 가스 바로 입력 · 차트 우클릭 기록 메뉴(가스·댐퍼·메모) · 고스트 ΔBT · 연속 배치 BBP 타이머 · 오른쪽 조작|배치·QC 탭 · BT 테라코타·ET 스틸블루·가스 틸 색 통일 · 이벤트 상단 짧은 눈금",
+  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.0.exe"
 }
