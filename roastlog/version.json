@@ -1,8 +1,8 @@
 {
-  "version": "1.3.2",
-  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.2.exe",
-  "sha256": "4fc25d89e6fe2d37e1e03ccfa815a8a37fb34ae02ee686de12b5956cb0261594",
-  "size": 9995039,
-  "notes": "v1.3.2 — UI 테마 다듬기(웜 차콜 + 테라코타 · 라이트 테마 유지) · 가스 색 토큰 분리 · 자동 체크포인트 표 행 경계 정렬(잘림 방지) · 테마 전환 뒤 정렬 재계산",
-  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.2.exe"
+  "version": "1.3.3",
+  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.3.exe",
+  "sha256": "8ef8ec631d65a36669aa94fee0d86507bce41d78c1b7b774c667b54a8ef24c6d",
+  "size": 10003807,
+  "notes": "v1.3.3 — 화면 문구 '옐로잉' · 가스·댐퍼 0~150 입력·상한(빠른 선택 150/120/100/80/60 · −5/+5 버튼) · 가스·댐퍼 표기에서 % 제거 · 버튼 위계·시인성 정리",
+  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.3.3.exe"
 }
