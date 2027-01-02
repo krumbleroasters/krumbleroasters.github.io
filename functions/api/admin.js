@@ -8,7 +8,7 @@
  *   GET  /api/admin?action=place&id=...  → 산지·농장 하나 + 적용 중인 수정
  *   GET  /api/admin?action=coffee_events → 커피행사달력(D1 coffee_events) 전체 목록
  *   POST /api/admin  {action:"login"|"logout"|"config"|"competitions"|"place"|"place-clear"
- *                     |"coffee_event_status"|"coffee_event_create"}
+ *                     |"coffee_event_status"|"coffee_event_create"|"coffee_event_update"}
  *
  * 비밀값은 모두 Cloudflare Pages 환경변수(context.env)에서만 읽습니다.
  * ADMIN_PASSWORD 또는 ADMIN_PASSWORD_HASH, GITHUB_TOKEN, (선택) SESSION_SECRET
@@ -1332,6 +1332,48 @@ async function handle(context) {
       } catch (err) {
         console.error("admin coffee_event_create", err && err.stack ? err.stack : err);
         return fail("db_error", "일정을 등록하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", 500);
+      }
+    }
+
+    /* ── 커피행사달력: 관리자 일정 수정(기존 행의 바뀐 필드만 넘기면 나머지는 그대로) ── */
+    if (act === "coffee_event_update") {
+      if (!dbReady(env)) {
+        return fail(
+          "db_not_bound",
+          "D1(coffee_events) 바인딩이 없습니다. Cloudflare Pages → Settings → Functions → D1 database bindings 에서 변수 이름 DB 로 연결해 주세요.",
+          503
+        );
+      }
+      const id = s(body.id, 60);
+      if (!id) return fail("bad_id", "일정 id가 없습니다.", 400);
+      const patch = body.event && typeof body.event === "object" ? body.event : {};
+      try {
+        const cur = await env.DB.prepare(`SELECT * FROM coffee_events WHERE id = ?`).bind(id).first();
+        if (!cur) return fail("not_found", "그 일정을 찾지 못했습니다.", 404);
+        const merged = Object.assign({}, rowToEvent(cur), patch);
+        const checked = validateEventInput(merged, { trusted: true });
+        if (!checked.ok) return fail("invalid", checked.errors[0].message, 400, { errors: checked.errors });
+        const v = checked.value;
+        const res = await env.DB.prepare(
+          `UPDATE coffee_events
+              SET category = ?, title = ?, host_name = ?, roaster_id = ?, district = ?, venue = ?,
+                  start_date = ?, end_date = ?, time = ?, fee = ?, tags_json = ?, apply_url = ?, poster_image_url = ?
+            WHERE id = ?`
+        )
+          .bind(
+            v.category, v.title, v.hostName, v.roasterId == null ? null : v.roasterId, v.district, v.venue,
+            v.startDate, v.endDate, v.time, v.fee, JSON.stringify(v.tags || []), v.applyUrl || "",
+            v.posterImageUrl || "", id
+          )
+          .run();
+        const changed = res && res.meta ? Number(res.meta.changes || 0) : 0;
+        if (!changed) return fail("not_found", "그 일정을 찾지 못했습니다.", 404);
+        const saved = Object.assign({}, v, { id, status: cur.status, createdAt: cur.created_at });
+        const counts = await eventCounts(env);
+        return json({ ok: true, event: saved, counts, posterDropped: checked.posterDropped === true });
+      } catch (err) {
+        console.error("admin coffee_event_update", err && err.stack ? err.stack : err);
+        return fail("db_error", "일정을 수정하지 못했습니다. 잠시 뒤 다시 시도해 주세요.", 500);
       }
     }
 

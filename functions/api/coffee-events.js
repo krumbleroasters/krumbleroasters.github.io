@@ -281,8 +281,9 @@ export function validateEventInput(input, opts = {}) {
       venue,
       startDate,
       endDate,
-      time: str(src.time, 80),
-      fee: str(src.fee, 80),
+      /* 관리자 등록(trusted)은 주의·비고를 길게 남길 수 있게 320/160자, 공개 제보는 80자 그대로 */
+      time: str(src.time, trusted ? 320 : 80),
+      fee: str(src.fee, trusted ? 160 : 80),
       tags: tagsOf(src.tags),
       applyUrl: url.value,
       posterImageUrl
