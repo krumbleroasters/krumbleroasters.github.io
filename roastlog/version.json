@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.0.exe",
-  "sha256": "03b32d092bc610220947e9a125db0ed3b3972455555e43cbd74781044e75d8e0",
-  "size": 10015868,
-  "notes": "v1.4.0 — 하단 가스·댐퍼 계단 차트 분리(선 위 숫자) · 숫자키 0~9 가스 바로 입력 · 차트 우클릭 기록 메뉴(가스·댐퍼·메모) · 고스트 ΔBT · 연속 배치 BBP 타이머 · 오른쪽 조작|배치·QC 탭 · BT 테라코타·ET 스틸블루·가스 틸 색 통일 · 이벤트 상단 짧은 눈금",
-  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.0.exe"
+  "version": "1.4.1",
+  "url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.1.exe",
+  "sha256": "97b399ef9d662d37d352bd05d00bfd79abd5b769d0357cfe90189a611d2521c8",
+  "size": 10021739,
+  "notes": "v1.4.1 — 준비(예열 온도 체크) 버튼·최근 3분 롤링 곡선 → 투입·시작 때 t=0 자동 트리밍 · 가스·댐퍼 소수 1자리(기본 0.5 스텝·0.1 직접 입력·기기별 스텝 설정) · 고스트 선택 시 현재 로스터 필터",
+  "manual_url": "https://oncoffeelog.com/roastlog/KrumbleRoastLog-Setup-v1.4.1.exe"
 }
